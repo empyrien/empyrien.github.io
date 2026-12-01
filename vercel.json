@@ -3,5 +3,11 @@
   "cleanUrls": true,
   "framework": null,
   "buildCommand": "",
-  "outputDirectory": "holding"
+  "outputDirectory": "holding",
+  "rewrites": [
+    {
+      "source": "/wordofgod/:rest(.*)",
+      "destination": "https://empyrien.github.io/wordofgod/:rest"
+    }
+  ]
 }
