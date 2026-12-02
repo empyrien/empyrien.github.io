@@ -9,5 +9,12 @@
       "source": "/wordofgod/:rest(.*)",
       "destination": "https://empyrien.github.io/wordofgod/:rest"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/principles",
+      "destination": "/codification/",
+      "permanent": true
+    }
   ]
 }

@@ -1,0 +1,1353 @@
+{
+  "title": "Codification of the Bahá’í Faith",
+  "canonical_url": "https://www.empyrien.com/codification/",
+  "edition": "2026-12-02",
+  "attribution": "Independent editorial study by Empyrien. Entries paraphrase the cited sources. The Bahá’í Reference Library supplies the authoritative texts. Community reports document particular experiences.",
+  "provenance": {
+    "workbook": "Codification of the Bahá’í Faith",
+    "sheet": "Sheet1",
+    "scope": "Covers all 76 workbook rows with individual subjects and four additional entries drawn from the 25-theme working outline in row 22. Empty templates and drafting reminders are omitted. The original row numbers are retained. Classifications and summaries are editorial.",
+    "outline_row": 22,
+    "outline_topics": [
+      "Oneness of God",
+      "Oneness of Religion / Unity in Religion",
+      "Progressive Revelation",
+      "Oneness of Humanity",
+      "Independent Investigation of Truth",
+      "Harmony of Science and Religion",
+      "Equality of Men and Women",
+      "Elimination of All Prejudice",
+      "Universal Education",
+      "Spiritual Solution to Economic Problems / Economic Justice",
+      "Universal Auxiliary Language",
+      "Collective Decision-Making / Consultation",
+      "Non-involvement in Partisan Politics",
+      "Obedience to Government / Rule of Law",
+      "Voluntary Service / Selfless Service",
+      "Truthfulness / Integrity",
+      "Trustworthiness / Fidelity",
+      "Justice",
+      "Moderation / Temperance",
+      "Detachment",
+      "Purity of Heart / Piety",
+      "Enjoining Virtue / Encouraging Good",
+      "Fostering Fellowship & Unity in Diversity",
+      "Progressive Growth / Continuous Improvement",
+      "Consultation & Collective Agency"
+    ]
+  },
+  "quick_start": [
+    {
+      "title": "Who are the Báb and Bahá’u’lláh?",
+      "text": "The Báb announced His mission in Iran in 1844. Bahá’ís believe He prepared the way for Bahá’u’lláh, whose public ministry called humanity to recognize its oneness. Both are revered as Manifestations of God. Shoghi Effendi relates the biblical title “Lord of Hosts” to Bahá’u’lláh in God Passes By.",
+      "entries": [
+        "r3",
+        "r5",
+        "r13"
+      ]
+    },
+    {
+      "title": "What does revelation mean?",
+      "text": "Bahá’ís understand revelation as God’s continuing education of humanity. The Manifestations disclose divine attributes and bring teachings suited to the age in which they appear.",
+      "entries": [
+        "r23",
+        "r24",
+        "r25"
+      ]
+    },
+    {
+      "title": "What is a human life for?",
+      "text": "Knowing and worshipping God, cultivating the qualities of the soul, and serving others belong together. Bahá’ís believe the soul’s development continues after death.",
+      "entries": [
+        "r29",
+        "r40",
+        "r49",
+        "r50"
+      ]
+    },
+    {
+      "title": "How does a community make decisions?",
+      "text": "Bahá’í communities elect councils and use consultation to bring differing observations into a common decision. Bahá’ís distinguish individual insight, authoritative interpretation and the guidance of their institutions.",
+      "entries": [
+        "r10",
+        "r61",
+        "r62",
+        "r63"
+      ]
+    },
+    {
+      "title": "What changes if humanity is one?",
+      "text": "The oneness of humanity has implications for who gets an education, whose experience is heard, and how wealth and opportunity are shared. Communities can investigate local conditions, act together and check what changed.",
+      "entries": [
+        "r27",
+        "r30",
+        "r55",
+        "economic-justice"
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "id": "education",
+      "problem": "Who gets to learn?",
+      "place": "Katuyola, Zambia",
+      "year": 2022,
+      "principles": [
+        "r30",
+        "r55",
+        "r62",
+        "r77"
+      ],
+      "case": "Education providers formed a village education team. At another gathering, 120 women discussed barriers to schooling and agreed to organize literacy classes with graduates of a local education program.",
+      "evidence": "The report records the decision. It gives no attendance figures or measured literacy gains for the proposed classes.",
+      "inquiry": "Ask learners which costs or schedules keep them away. Then follow enrollment, attendance and reading progress with the families concerned.",
+      "sources": [
+        "zam"
+      ]
+    },
+    {
+      "id": "community-building",
+      "problem": "How can villages build a school facility together?",
+      "place": "Namawanga, Kenya",
+      "year": 2020,
+      "principles": [
+        "r40",
+        "r55",
+        "r62"
+      ],
+      "case": "With a government-provided brick press, volunteers from neighboring communities made about 40,000 interlocking bricks and built an 800-square-metre education facility. A committee member described the role of daily consultation during construction.",
+      "evidence": "The report documents the opening and gives the organizers’ figures. It reports no measured change in student learning.",
+      "inquiry": "Ask who shares the work, who gets to use the building, and what resources are needed to teach and maintain it over time.",
+      "sources": [
+        "ken"
+      ]
+    },
+    {
+      "id": "flood-response",
+      "problem": "What can neighbors offer after a flood?",
+      "place": "Llíria, Spain",
+      "year": 2025,
+      "principles": [
+        "r27",
+        "r50",
+        "r74"
+      ],
+      "case": "After the 2024 Valencia floods, volunteers opened the Bahá’í Centre to emergency responders and organized meals and laundry. The community reported housing 476 responding police officers over seven weeks.",
+      "evidence": "These are community-reported figures about shelter and services. The report does not measure the program’s effect on regional recovery.",
+      "inquiry": "Identify an unmet request with responders and residents, record what is delivered and ask which neighborhoods are still underserved.",
+      "sources": [
+        "esp"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "r3",
+      "workbook_row": 3,
+      "domain": "History and authority",
+      "title": "The Báb and Bahá’u’lláh",
+      "summary": "Bahá’ís recognize two Manifestations of God at the origin of their Faith. The Báb founded the Bábí religion and prepared His followers for the One to come. Bahá’u’lláh founded the Bahá’í Faith.",
+      "editorial_status": "Historical or textual account",
+      "sources": [
+        "bab",
+        "baha"
+      ]
+    },
+    {
+      "id": "r4",
+      "workbook_row": 4,
+      "domain": "History and authority",
+      "title": "Expectation in Iran and America",
+      "summary": "Shaykh Aḥmad and Siyyid Káẓim helped prepare a circle of seekers in Iran. In the United States, Millerites expected Christ’s return. Their anticipation provides a historical parallel. It does not establish that they recognized the Báb.",
+      "editorial_status": "Historical or textual account",
+      "sources": [
+        "hist",
+        "bab"
+      ]
+    },
+    {
+      "id": "r5",
+      "workbook_row": 5,
+      "domain": "History and authority",
+      "title": "Two declarations",
+      "summary": "In 1844 the Báb declared His mission in Shiraz. In 1863, before leaving Baghdad, Bahá’u’lláh announced His mission to companions in the garden of Riḍván.",
+      "editorial_status": "Historical or textual account",
+      "sources": [
+        "bab",
+        "baha"
+      ]
+    },
+    {
+      "id": "r6",
+      "workbook_row": 6,
+      "domain": "History and authority",
+      "title": "A dispensation and a cycle",
+      "summary": "The Kitáb-i-Aqdas places a minimum of a thousand years before a further divine Revelation. In Bahá’í usage, the much longer cycle of at least five hundred thousand years encompasses many dispensations.",
+      "editorial_status": "Historical or textual account",
+      "sources": [
+        "aq",
+        "cycle"
+      ]
+    },
+    {
+      "id": "r7",
+      "workbook_row": 7,
+      "domain": "History and authority",
+      "title": "The geography of the beginnings",
+      "summary": "The Báb declared His mission in Shiraz, Iran. Bahá’u’lláh traced the first intimation of His mission to imprisonment in Tehran and later declared it in Baghdad, now in Iraq.",
+      "editorial_status": "Historical or textual account",
+      "sources": [
+        "bab",
+        "baha"
+      ]
+    },
+    {
+      "id": "r8",
+      "workbook_row": 8,
+      "domain": "History and authority",
+      "title": "The languages of revelation",
+      "summary": "The Báb and Bahá’u’lláh wrote in Arabic and Persian. A translation gives readers access to a work, while questions about its exact wording call for the original text.",
+      "editorial_status": "Historical or textual account",
+      "sources": [
+        "bab",
+        "baha",
+        "trans"
+      ]
+    },
+    {
+      "id": "r9",
+      "workbook_row": 9,
+      "domain": "History and authority",
+      "title": "Languages of interpretation",
+      "summary": "Bahá’ís recognize ‘Abdu’l-Bahá and Shoghi Effendi as authorized interpreters. Their authority follows their appointment, regardless of the language in which a particular explanation was given.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "auth",
+        "trans"
+      ]
+    },
+    {
+      "id": "r10",
+      "workbook_row": 10,
+      "domain": "History and authority",
+      "title": "Who interprets the Writings?",
+      "summary": "Bahá’u’lláh appointed His son ‘Abdu’l-Bahá as the Centre of His Covenant. ‘Abdu’l-Bahá designated His grandson Shoghi Effendi as Guardian. Both left interpretations that carry authority for Bahá’ís.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "covenantbook",
+        "testament",
+        "auth"
+      ]
+    },
+    {
+      "id": "r11",
+      "workbook_row": 11,
+      "domain": "History and authority",
+      "title": "Unity and historical division",
+      "summary": "Bahá’ís understand the Covenant as the basis for continuity and unity. Historical accounts also record attempts at schism. Broad claims about every group that ever identified as Bahá’í require a defined scope.",
+      "editorial_status": "Qualified workbook claim",
+      "sources": [
+        "covenant"
+      ]
+    },
+    {
+      "id": "r12",
+      "workbook_row": 12,
+      "domain": "History and authority",
+      "title": "The Letters of the Living",
+      "summary": "The first eighteen disciples of the Báb are called the Letters of the Living. Together with the Báb they formed the first Váḥid, a group of nineteen. A separate comparison with Bahá’u’lláh’s followers requires its own source.",
+      "editorial_status": "Qualified workbook claim",
+      "sources": [
+        "gp"
+      ]
+    },
+    {
+      "id": "r13",
+      "workbook_row": 13,
+      "domain": "History and authority",
+      "title": "Twin Manifestations",
+      "summary": "The Báb and Bahá’u’lláh each claimed a divine mission. Bahá’ís read the Báb’s promise of Him Whom God shall make manifest in light of Bahá’u’lláh’s later declaration. In God Passes By, Shoghi Effendi connects the biblical title “Lord of Hosts” with Bahá’u’lláh.",
+      "editorial_status": "Historical or textual account",
+      "sources": [
+        "bab",
+        "baha",
+        "hosts"
+      ]
+    },
+    {
+      "id": "r14",
+      "workbook_row": 14,
+      "domain": "History and authority",
+      "title": "Continuity of leadership",
+      "summary": "A reader can trace succession through Bahá’u’lláh’s Book of the Covenant, ‘Abdu’l-Bahá’s Will and Testament, and the constitution of the elected Universal House of Justice. The offices carry distinct responsibilities.",
+      "editorial_status": "Historical or textual account",
+      "sources": [
+        "covenantbook",
+        "testament",
+        "uhj"
+      ]
+    },
+    {
+      "id": "r15",
+      "workbook_row": 15,
+      "domain": "History and authority",
+      "title": "An international order",
+      "summary": "Bahá’u’lláh addressed the rulers of His time on peace and collective responsibility. Shoghi Effendi later described institutions through which a world commonwealth might function.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "maqsud",
+        "world"
+      ]
+    },
+    {
+      "id": "r16",
+      "workbook_row": 16,
+      "domain": "History and authority",
+      "title": "Qualities sought in elections",
+      "summary": "In Bahá’í elections voters individually consider the qualities needed for service. Ballots are secret and there are no nominations or campaigns. The institutions operate through consultation.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "secret",
+        "elect",
+        "assembly"
+      ]
+    },
+    {
+      "id": "r17",
+      "workbook_row": 17,
+      "domain": "History and authority",
+      "title": "Relationships among religions",
+      "summary": "Bahá’ís see successive divine Messengers as sharing a source. This is a Bahá’í theological understanding of other traditions, whose adherents describe their own beliefs in different terms.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "iqan"
+      ]
+    },
+    {
+      "id": "r18",
+      "workbook_row": 18,
+      "domain": "History and authority",
+      "title": "Shoghi Effendi’s English writings",
+      "summary": "The Guardian translated works of Bahá’u’lláh into English and addressed many English-speaking readers. The wider claim in the workbook about precedence among all religions would require a comparative historical study.",
+      "editorial_status": "Qualified workbook claim",
+      "sources": [
+        "trans",
+        "auth"
+      ]
+    },
+    {
+      "id": "r19",
+      "workbook_row": 19,
+      "domain": "History and authority",
+      "title": "The Centre of the Covenant",
+      "summary": "In the Book of the Covenant Bahá’u’lláh directs His followers to ‘Abdu’l-Bahá. Bahá’ís understand that direction as a written provision for the unity of the community.",
+      "editorial_status": "Historical or textual account",
+      "sources": [
+        "covenantbook",
+        "covenant"
+      ]
+    },
+    {
+      "id": "r20",
+      "workbook_row": 20,
+      "domain": "History and authority",
+      "title": "Bahá’u’lláh’s testament",
+      "summary": "Read the Kitáb-i-‘Ahd itself for Bahá’u’lláh’s counsel to His family and His appointment of ‘Abdu’l-Bahá. The text places succession alongside a call to overcome enmity.",
+      "editorial_status": "Historical or textual account",
+      "sources": [
+        "covenantbook"
+      ]
+    },
+    {
+      "id": "r21",
+      "workbook_row": 21,
+      "domain": "History and authority",
+      "title": "‘Abdu’l-Bahá’s testament",
+      "summary": "‘Abdu’l-Bahá’s Will and Testament appoints the Guardian and sets out provisions for the Universal House of Justice. It is a foundational document of Bahá’í administration.",
+      "editorial_status": "Historical or textual account",
+      "sources": [
+        "testament",
+        "uhj"
+      ]
+    },
+    {
+      "id": "r23",
+      "workbook_row": 23,
+      "domain": "Spiritual life",
+      "title": "The oneness of God",
+      "summary": "Bahá’ís believe there is one God. They understand the great divine Messengers as revealing the attributes and will of the same God to different peoples.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "iqan2"
+      ]
+    },
+    {
+      "id": "r24",
+      "workbook_row": 24,
+      "domain": "Spiritual life",
+      "title": "Knowing an unknowable God",
+      "summary": "In Bahá’u’lláh’s account, God’s essence lies beyond human comprehension. People can know divine attributes through the Manifestations of God.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "essence"
+      ]
+    },
+    {
+      "id": "r25",
+      "workbook_row": 25,
+      "domain": "Spiritual life",
+      "title": "Progressive revelation",
+      "summary": "Bahá’ís believe God guides humanity through successive Manifestations. The Kitáb-i-Íqán asks readers to consider how each new Messenger was received by the followers of earlier ones.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "iqan",
+        "iqan2"
+      ]
+    },
+    {
+      "id": "r26",
+      "workbook_row": 26,
+      "domain": "Spiritual life",
+      "title": "Revelation and human capacity",
+      "summary": "Bahá’u’lláh relates differences in the measure of revelation to the capacity of its hearers. The Manifestations share a spiritual station while carrying distinct missions in history.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "iqan2",
+        "cycle"
+      ]
+    },
+    {
+      "id": "r27",
+      "workbook_row": 27,
+      "domain": "Spiritual life",
+      "title": "The oneness of humanity",
+      "summary": "Humanity is one family. ‘Abdu’l-Bahá asks what follows for race, nationality and religion when people recognize that they belong to one another.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "hague",
+        "one"
+      ]
+    },
+    {
+      "id": "r28",
+      "workbook_row": 28,
+      "domain": "Spiritual life",
+      "title": "The Covenant",
+      "summary": "Bahá’ís speak of God’s enduring promise to guide humanity and, more specifically, of Bahá’u’lláh’s provision for who would guide His community after His passing.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "iqan",
+        "covenantbook",
+        "covenant"
+      ]
+    },
+    {
+      "id": "r29",
+      "workbook_row": 29,
+      "domain": "Spiritual life",
+      "title": "The purpose of human life",
+      "summary": "The short obligatory prayer identifies knowing and worshipping God as a purpose of life. Bahá’u’lláh also situates each generation’s work within the longer development of civilization.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "prayer",
+        "gadvance"
+      ]
+    },
+    {
+      "id": "r30",
+      "workbook_row": 30,
+      "domain": "Spiritual life",
+      "title": "The equality of women and men",
+      "summary": "‘Abdu’l-Bahá links the equality of women and men to education, participation and peace. The principle bears on who learns, who speaks and who takes part in decisions.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "hague",
+        "women"
+      ]
+    },
+    {
+      "id": "r31",
+      "workbook_row": 31,
+      "domain": "Spiritual life",
+      "title": "Overcoming prejudice",
+      "summary": "‘Abdu’l-Bahá identifies religious, racial, national, economic and political prejudices as obstacles to peace. The principle asks individuals and institutions to examine habits that sustain division.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "hague",
+        "peace"
+      ]
+    },
+    {
+      "id": "r32",
+      "workbook_row": 32,
+      "domain": "Spiritual life",
+      "title": "Science and religion",
+      "summary": "Bahá’í teaching expects a harmony between reasoned scientific inquiry and religion. The House of Justice describes how believers can reconsider inherited readings when examining scientific questions.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "hague",
+        "evolution"
+      ]
+    },
+    {
+      "id": "r33",
+      "workbook_row": 33,
+      "domain": "Spiritual life",
+      "title": "Religion and fellowship",
+      "summary": "‘Abdu’l-Bahá makes fellowship a test of religious practice. When the practice of religion breeds hatred, He asks what good its continued influence can serve.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "hague"
+      ]
+    },
+    {
+      "id": "r34",
+      "workbook_row": 34,
+      "domain": "Spiritual life",
+      "title": "The soul and bodily illness",
+      "summary": "Bahá’u’lláh distinguishes the soul from the bodily conditions through which its powers are expressed. This passage answers a question about consciousness, sickness and survival after death.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "g80"
+      ]
+    },
+    {
+      "id": "r35",
+      "workbook_row": 35,
+      "domain": "Spiritual life",
+      "title": "Enduring spiritual teachings and changing laws",
+      "summary": "In Bahá’í accounts of revelation, spiritual truths recur while social teachings can change with the circumstances of a people and an age.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "iqan2"
+      ]
+    },
+    {
+      "id": "r37",
+      "workbook_row": 37,
+      "domain": "Spiritual life",
+      "title": "The Primal Will",
+      "summary": "Bahá’í texts speak of the Primal Will in explaining creation’s dependence on God. In chapter 53 of Some Answered Questions, ‘Abdu’l-Bahá describes it as the first emanation from God.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "will",
+        "primal"
+      ]
+    },
+    {
+      "id": "r38",
+      "workbook_row": 38,
+      "domain": "Spiritual life",
+      "title": "Humility in a search for truth",
+      "summary": "In His portrait of a seeker, Bahá’u’lláh asks readers to abandon pride, refrain from exalting themselves above others and exercise patience in speech.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "gseek"
+      ]
+    },
+    {
+      "id": "r39",
+      "workbook_row": 39,
+      "domain": "Spiritual life",
+      "title": "Human origins and evolution",
+      "summary": "The Universal House of Justice distinguishes questions about the spiritual reality of a human being from scientific inquiry into biological origins. It explains why accepting evolutionary science is compatible with Bahá’í belief.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "evolution"
+      ]
+    },
+    {
+      "id": "r40",
+      "workbook_row": 40,
+      "domain": "Spiritual life",
+      "title": "Work as worship",
+      "summary": "The Kitáb-i-Aqdas enjoins engagement in a trade, craft or other occupation and gives such work a spiritual station. Bahá’í accounts of service connect devotion with useful work in the world.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "aq",
+        "path"
+      ]
+    },
+    {
+      "id": "r41",
+      "workbook_row": 41,
+      "domain": "Spiritual life",
+      "title": "Backbiting and the inner life",
+      "summary": "In the passage often called the Tablet of the True Seeker, Bahá’u’lláh describes the injury backbiting does to the speaker’s own spiritual life.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "gseek"
+      ]
+    },
+    {
+      "id": "r42",
+      "workbook_row": 42,
+      "domain": "Spiritual life",
+      "title": "Marriage and mutual well-being",
+      "summary": "Bahá’í texts describe marriage as a spiritual and physical union in which two people attend to one another’s character and well-being.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "family"
+      ]
+    },
+    {
+      "id": "r43",
+      "workbook_row": 43,
+      "domain": "Spiritual life",
+      "title": "Faultfinding and self-knowledge",
+      "summary": "The Hidden Words asks a person who notices another’s faults to attend to their own. The workbook’s further suggestion that a vice thereby becomes visible in the speaker remains a question for closer textual study.",
+      "editorial_status": "Qualified workbook claim",
+      "sources": [
+        "hidden",
+        "gseek"
+      ]
+    },
+    {
+      "id": "r44",
+      "workbook_row": 44,
+      "domain": "Spiritual life",
+      "title": "Physical images in spiritual teaching",
+      "summary": "The Writings draw on physical experience to explain spiritual ideas. One example is Bahá’u’lláh’s comparison of the sun obscured by clouds to the soul whose powers are obscured by bodily illness.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "g80"
+      ]
+    },
+    {
+      "id": "r45",
+      "workbook_row": 45,
+      "domain": "Spiritual life",
+      "title": "Spiritual reality",
+      "summary": "Bahá’ís understand each person as having a spiritual identity that continues beyond death. That conviction gives ethical choices in this life lasting significance.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "g80",
+        "life"
+      ]
+    },
+    {
+      "id": "r46",
+      "workbook_row": 46,
+      "domain": "Spiritual life",
+      "title": "The worlds of God",
+      "summary": "Bahá’u’lláh speaks of the soul’s continuing progress after death and of worlds beyond the limits of present understanding.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "g80",
+        "life"
+      ]
+    },
+    {
+      "id": "r47",
+      "workbook_row": 47,
+      "domain": "Spiritual life",
+      "title": "Drawing nearer to God",
+      "summary": "Bahá’í texts use nearness to God to describe spiritual development. ‘Abdu’l-Bahá explains that people can grow in the perfections proper to the human soul.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "saq66"
+      ]
+    },
+    {
+      "id": "r48",
+      "workbook_row": 48,
+      "domain": "Spiritual life",
+      "title": "Growth through action",
+      "summary": "Prayer, reflection, service, and the deliberate practice of virtues are ways a person can cultivate spiritual capacities during life.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "hidden",
+        "path"
+      ]
+    },
+    {
+      "id": "r49",
+      "workbook_row": 49,
+      "domain": "Spiritual life",
+      "title": "Progress after death",
+      "summary": "Asked how a soul can progress after death, ‘Abdu’l-Bahá names divine grace, the prayers and intercession of others, and charitable contributions made in the person’s name.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "saq66"
+      ]
+    },
+    {
+      "id": "r50",
+      "workbook_row": 50,
+      "domain": "Spiritual life",
+      "title": "Personal growth and service",
+      "summary": "Bahá’í community life gives personal transformation and service to others a common purpose. Study, prayer and practical efforts are ways to pursue both together.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "path",
+        "gadvance"
+      ]
+    },
+    {
+      "id": "r51",
+      "workbook_row": 51,
+      "domain": "Spiritual life",
+      "title": "Divine grace and human response",
+      "summary": "The Hidden Words repeatedly addresses the reader as the recipient of divine love and asks for a freely chosen response. It uses the language of turning, listening and remembering.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "hidden"
+      ]
+    },
+    {
+      "id": "r52",
+      "workbook_row": 52,
+      "domain": "Spiritual life",
+      "title": "Life before birth as an analogy",
+      "summary": "Bahá’í explanations compare this life to the womb. Just as a child develops capacities before it needs them, a person can develop spiritual qualities whose full purpose is still unknown.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "life"
+      ]
+    },
+    {
+      "id": "r53",
+      "workbook_row": 53,
+      "domain": "Spiritual life",
+      "title": "The purpose of divine law",
+      "summary": "The opening of the Kitáb-i-Aqdas connects recognizing the Manifestation with observing His ordinances. The passage asks the reader to approach divine law through love and understanding.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "aq"
+      ]
+    },
+    {
+      "id": "r54",
+      "workbook_row": 54,
+      "domain": "Society and practice",
+      "title": "Independent investigation",
+      "summary": "‘Abdu’l-Bahá asks each person to examine truth for themselves. In His letter to The Hague, He connects freedom from inherited prejudice to the possibility of peace.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "hague",
+        "iqan"
+      ]
+    },
+    {
+      "id": "r55",
+      "workbook_row": 55,
+      "domain": "Society and practice",
+      "title": "Education for every child",
+      "summary": "The Kitáb-i-Aqdas charges parents with educating daughters and sons and assigns the community a responsibility when a family lacks the means. ‘Abdu’l-Bahá includes universal education among the foundations of peace.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "educ",
+        "hague"
+      ]
+    },
+    {
+      "id": "r56",
+      "workbook_row": 56,
+      "domain": "Society and practice",
+      "title": "An auxiliary language",
+      "summary": "Bahá’u’lláh calls for the choice of a common language and script. Shoghi Effendi describes children learning an auxiliary tongue alongside their mother tongue.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "lang",
+        "world"
+      ]
+    },
+    {
+      "id": "r57",
+      "workbook_row": 57,
+      "domain": "Society and practice",
+      "title": "A common currency",
+      "summary": "Shoghi Effendi envisions common currency as one feature of a future world commonwealth, in a passage that also deals with political and economic relations.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "world"
+      ]
+    },
+    {
+      "id": "r58",
+      "workbook_row": 58,
+      "domain": "Society and practice",
+      "title": "Common weights and measures",
+      "summary": "Uniform weights and measures appear in Shoghi Effendi’s description of a world commonwealth. Standardization is one practical element in a wider vision of cooperation.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "world"
+      ]
+    },
+    {
+      "id": "r59",
+      "workbook_row": 59,
+      "domain": "Society and practice",
+      "title": "Attending to the needs of the age",
+      "summary": "In the Tablet of Maqṣúd, Bahá’u’lláh asks readers to take an active interest in the needs of their age and to deliberate on what can benefit humanity.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "maqsud"
+      ]
+    },
+    {
+      "id": "r60",
+      "workbook_row": 60,
+      "domain": "Society and practice",
+      "title": "The first educator",
+      "summary": "Bahá’í writings give particular attention to the mother’s role in early education. Parents and the wider community also carry obligations to children.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "women",
+        "educ"
+      ]
+    },
+    {
+      "id": "r61",
+      "workbook_row": 61,
+      "domain": "Society and practice",
+      "title": "The Universal House of Justice",
+      "summary": "The international elected body guides the Bahá’í community and can legislate on matters left open in the Sacred Text. Its constitution sets out its remit and electoral arrangements.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "uhj",
+        "auth"
+      ]
+    },
+    {
+      "id": "r62",
+      "workbook_row": 62,
+      "domain": "Society and practice",
+      "title": "Consultation",
+      "summary": "Participants seek facts, offer views candidly and hear others with respect. A proposal can be revised in light of what the group learns. The decision then calls for united effort.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "consult"
+      ]
+    },
+    {
+      "id": "r63",
+      "workbook_row": 63,
+      "domain": "Society and practice",
+      "title": "Bahá’í elections",
+      "summary": "Voters cast a secret ballot without nominations or campaigning. Individuals preserve the confidentiality of their vote. Electoral choices are a matter of personal judgment.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "secret",
+        "elect"
+      ]
+    },
+    {
+      "id": "r64",
+      "workbook_row": 64,
+      "domain": "Society and practice",
+      "title": "Bahá’í administration",
+      "summary": "Local and National Spiritual Assemblies and the Universal House of Justice have elected responsibilities at different levels. Consultation is central to the work of these institutions.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "assembly",
+        "uhj"
+      ]
+    },
+    {
+      "id": "r65",
+      "workbook_row": 65,
+      "domain": "Society and practice",
+      "title": "Speech in community life",
+      "summary": "Bahá’u’lláh’s prohibition on backbiting bears on everyday relationships as well as individual character. Consultation depends on learning to speak frankly while protecting people’s dignity.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "gseek",
+        "consult"
+      ]
+    },
+    {
+      "id": "r66",
+      "workbook_row": 66,
+      "domain": "Society and practice",
+      "title": "Daily prayer and meditation",
+      "summary": "Bahá’ís choose among three prescribed obligatory prayers and observe the instructions for the one chosen. Meditation is encouraged and has no prescribed technique.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "prayer",
+        "med"
+      ]
+    },
+    {
+      "id": "r67",
+      "workbook_row": 67,
+      "domain": "Society and practice",
+      "title": "The Badí‘ calendar",
+      "summary": "The Bahá’í calendar has nineteen months of nineteen days. Four or five intercalary days, Ayyám-i-Há, bring the calendar into step with the solar year.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "r68",
+      "workbook_row": 68,
+      "domain": "Society and practice",
+      "title": "The Nineteen Day Feast",
+      "summary": "At the beginning of each Bahá’í month, the local community gathers for devotional, consultative and social portions of the Feast.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "calendar",
+        "assembly"
+      ]
+    },
+    {
+      "id": "r69",
+      "workbook_row": 69,
+      "domain": "Society and practice",
+      "title": "The fast",
+      "summary": "During the last month of the Bahá’í year, those to whom the law applies abstain from food and drink from sunrise to sunset. The text and its synopsis identify exemptions, including for illness and travel.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "aq",
+        "aqsum"
+      ]
+    },
+    {
+      "id": "r70",
+      "workbook_row": 70,
+      "domain": "Society and practice",
+      "title": "The age of maturity",
+      "summary": "Fifteen is the age at which individual religious responsibilities such as obligatory prayer and fasting begin, subject to the exemptions for each law.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "aqsum"
+      ]
+    },
+    {
+      "id": "r71",
+      "workbook_row": 71,
+      "domain": "Society and practice",
+      "title": "Ḥuqúqu’lláh",
+      "summary": "The Right of God is a specific religious obligation concerning eligible accumulated wealth. The authoritative compilation explains its spiritual purpose and the conditions governing payment.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "huq"
+      ]
+    },
+    {
+      "id": "r72",
+      "workbook_row": 72,
+      "domain": "Society and practice",
+      "title": "Alcohol, drugs and medical use",
+      "summary": "The Kitáb-i-Aqdas and its explanatory notes address intoxicating drink and opium. The authorized synopsis records provision for a physician’s prescription. The workbook’s further questions about particular substances need specific guidance.",
+      "editorial_status": "Qualified workbook claim",
+      "sources": [
+        "aqend",
+        "aqsum"
+      ]
+    },
+    {
+      "id": "r73",
+      "workbook_row": 73,
+      "domain": "Society and practice",
+      "title": "Gambling",
+      "summary": "Bahá’u’lláh prohibits gambling in the Kitáb-i-Aqdas. The synopsis identifies it among the prohibitions addressed in the book.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "aqend",
+        "aqsum"
+      ]
+    },
+    {
+      "id": "r74",
+      "workbook_row": 74,
+      "domain": "Society and practice",
+      "title": "Nonpartisanship and civic life",
+      "summary": "Bahá’ís abstain from political partisanship while contributing to public discussion and social action. The House of Justice explains how these obligations fit together in its message to the Bahá’ís of Iran.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "civic"
+      ]
+    },
+    {
+      "id": "r75",
+      "workbook_row": 75,
+      "domain": "Society and practice",
+      "title": "The Bahá’í Funds",
+      "summary": "Financial contributions to Bahá’í Funds are voluntary and are a privilege of members of the Faith. The rules for the Funds and the law of Ḥuqúqu’lláh serve distinct purposes.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "fund",
+        "huq"
+      ]
+    },
+    {
+      "id": "r76",
+      "workbook_row": 76,
+      "domain": "Society and practice",
+      "title": "Bahá’í marriage",
+      "summary": "Bahá’í law provides for marriage between a woman and a man. The texts address mutual choice, parental consent, companionship, spiritual growth and the raising of children.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "family",
+        "aqsum"
+      ]
+    },
+    {
+      "id": "r77",
+      "workbook_row": 77,
+      "domain": "Society and practice",
+      "title": "Girls’ education when resources are scarce",
+      "summary": "The Bahá’í writings call for both daughters and sons to be educated. Where resources force a choice, guidance gives priority to girls and explains the consequences for the next generation.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "educ",
+        "women"
+      ]
+    },
+    {
+      "id": "r91",
+      "workbook_row": 91,
+      "domain": "Christian themes",
+      "title": "The birth of Jesus",
+      "summary": "In Some Answered Questions, ‘Abdu’l-Bahá affirms the virgin birth of Jesus and discusses the question of His greatness. This is a Bahá’í theological affirmation.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "virg"
+      ]
+    },
+    {
+      "id": "r92",
+      "workbook_row": 92,
+      "domain": "Christian themes",
+      "title": "The resurrection of Christ",
+      "summary": "‘Abdu’l-Bahá interprets Christ’s resurrection in spiritual terms, explaining the change in the disciples and the renewal of the community after His death. This account has a distinct place among readings of the Christian tradition.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "res"
+      ]
+    },
+    {
+      "id": "r94",
+      "workbook_row": 94,
+      "domain": "Society and practice",
+      "title": "A community without clergy",
+      "summary": "The Bahá’í Faith has no clergy. Individuals learn, teach and serve, while elected institutions carry responsibility for community affairs. No individual believer’s interpretation binds another.",
+      "editorial_status": "Teaching or interpretation",
+      "sources": [
+        "path",
+        "auth",
+        "assembly"
+      ]
+    },
+    {
+      "id": "economic-justice",
+      "workbook_row": 22,
+      "domain": "Society and practice",
+      "title": "Justice in economic life",
+      "summary": "The Universal House of Justice links the elimination of extremes of wealth and poverty to the choices people make as workers, employers and consumers. It asks communities to examine how their economic arrangements affect others.",
+      "editorial_status": "Editorial synthesis of workbook outline",
+      "sources": [
+        "econ",
+        "hague"
+      ]
+    },
+    {
+      "id": "trustworthiness",
+      "workbook_row": 22,
+      "domain": "Spiritual life",
+      "title": "Truthfulness and trustworthiness",
+      "summary": "Bahá’u’lláh presents trustworthiness as an obligation owed to everyone. Keeping a promise or giving an honest account matters for public institutions as well as for friendships.",
+      "editorial_status": "Editorial synthesis of workbook outline",
+      "sources": [
+        "trust"
+      ]
+    },
+    {
+      "id": "detachment",
+      "workbook_row": 22,
+      "domain": "Spiritual life",
+      "title": "Detachment and moderation",
+      "summary": "The Hidden Words asks the reader to examine what commands their affection and attention. In the Tablet of Maqṣúd, moderation also bears on civilization and the exercise of power.",
+      "editorial_status": "Editorial synthesis of workbook outline",
+      "sources": [
+        "hidden",
+        "maqsud"
+      ]
+    },
+    {
+      "id": "citizenship",
+      "workbook_row": 22,
+      "domain": "Society and practice",
+      "title": "Lawful citizenship and public service",
+      "summary": "The House of Justice asks Bahá’ís to obey just authority, resist prejudice, and work constructively with others. Its guidance considers what to do if obedience to a demand would violate religious conviction.",
+      "editorial_status": "Editorial synthesis of workbook outline",
+      "sources": [
+        "civic"
+      ]
+    }
+  ],
+  "sources": {
+    "iqan": {
+      "title": "Bahá’u’lláh, The Kitáb-i-Íqán",
+      "kind": "Sacred writing",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-iqan/2"
+    },
+    "iqan2": {
+      "title": "Bahá’u’lláh, The Kitáb-i-Íqán, on the twofold station of the Manifestations",
+      "kind": "Sacred writing",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-iqan/6#611901660"
+    },
+    "aq": {
+      "title": "Bahá’u’lláh, The Kitáb-i-Aqdas",
+      "kind": "Sacred writing",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/5"
+    },
+    "aqend": {
+      "title": "Bahá’u’lláh, The Kitáb-i-Aqdas, concluding paragraphs",
+      "kind": "Sacred writing",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/7"
+    },
+    "lang": {
+      "title": "Bahá’u’lláh, The Kitáb-i-Aqdas, ¶189",
+      "kind": "Sacred writing",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/7#262982422"
+    },
+    "educ": {
+      "title": "Bahá’u’lláh, The Kitáb-i-Aqdas, ¶48",
+      "kind": "Sacred writing",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/5#413495905"
+    },
+    "g80": {
+      "title": "Bahá’u’lláh, Gleanings, LXXX–LXXXI",
+      "kind": "Sacred writing",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/4#240578767"
+    },
+    "gseek": {
+      "title": "Bahá’u’lláh, Gleanings, CXXV",
+      "kind": "Sacred writing",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/7#186611355"
+    },
+    "hidden": {
+      "title": "Bahá’u’lláh, The Hidden Words",
+      "kind": "Sacred writing",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/hidden-words/2"
+    },
+    "will": {
+      "title": "The Báb, Selections from His Writings",
+      "kind": "Sacred writing",
+      "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/5"
+    },
+    "gadvance": {
+      "title": "Bahá’u’lláh, Gleanings, CIX",
+      "kind": "Sacred writing",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/6#994085186"
+    },
+    "maqsud": {
+      "title": "Bahá’u’lláh, Tablet of Maqṣúd",
+      "kind": "Sacred writing",
+      "url": "https://reference.bahai.org/en/t/b/TB/tb-12.html"
+    },
+    "covenantbook": {
+      "title": "Bahá’u’lláh, Kitáb-i-‘Ahd (Book of the Covenant)",
+      "kind": "Sacred writing",
+      "url": "https://reference.bahai.org/en/t/b/TB/tb-16.html"
+    },
+    "hague": {
+      "title": "‘Abdu’l-Bahá, First Tablet to The Hague (1919)",
+      "kind": "Authoritative interpretation or exposition",
+      "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/tablets-hague-abdul-baha/2"
+    },
+    "saq66": {
+      "title": "‘Abdu’l-Bahá, Some Answered Questions, chapters 64–66",
+      "kind": "Authoritative interpretation or exposition",
+      "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/some-answered-questions/11#226638164"
+    },
+    "res": {
+      "title": "‘Abdu’l-Bahá, Some Answered Questions, chapter 23",
+      "kind": "Authoritative interpretation or exposition",
+      "url": "https://reference.bahai.org/en/t/ab/SAQ/saq-23.html"
+    },
+    "virg": {
+      "title": "‘Abdu’l-Bahá, Some Answered Questions, chapter 17",
+      "kind": "Authoritative interpretation or exposition",
+      "url": "https://reference.bahai.org/en/t/ab/SAQ/saq-17.html"
+    },
+    "cycle": {
+      "title": "Shoghi Effendi, The Dispensation of Bahá’u’lláh",
+      "kind": "Authoritative interpretation or exposition",
+      "url": "https://reference.bahai.org/en/t/se/WOB/wob-37.html"
+    },
+    "gp": {
+      "title": "Shoghi Effendi, God Passes By, on the first Váḥid",
+      "kind": "Authoritative interpretation or exposition",
+      "url": "https://www.bahai.org/library/authoritative-texts/shoghi-effendi/god-passes-by/4"
+    },
+    "world": {
+      "title": "Shoghi Effendi, The Unfoldment of World Civilization",
+      "kind": "Authoritative interpretation or exposition",
+      "url": "https://www.bahai.org/library/authoritative-texts/shoghi-effendi/world-order-bahaullah/11#213721999"
+    },
+    "testament": {
+      "title": "‘Abdu’l-Bahá, Will and Testament",
+      "kind": "Authoritative interpretation or exposition",
+      "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/will-testament-abdul-baha/2"
+    },
+    "auth": {
+      "title": "Universal House of Justice, 27 August 1998",
+      "kind": "Institutional guidance",
+      "url": "https://www.bahai.org/library/authoritative-texts/the-universal-house-of-justice/messages/19980827_001/1"
+    },
+    "evolution": {
+      "title": "Universal House of Justice, 21 February 2016",
+      "kind": "Institutional guidance",
+      "url": "https://www.bahai.org/library/authoritative-texts/the-universal-house-of-justice/messages/20160221_001/1"
+    },
+    "uhj": {
+      "title": "Constitution of the Universal House of Justice",
+      "kind": "Institutional guidance",
+      "url": "https://www.bahai.org/documents/the-universal-house-of-justice/constitution-universal-house-justice"
+    },
+    "civic": {
+      "title": "Universal House of Justice, 2 March 2013",
+      "kind": "Institutional guidance",
+      "url": "https://www.bahai.org/documents/the-universal-house-of-justice/bahais-iran-20130302_001"
+    },
+    "peace": {
+      "title": "Universal House of Justice, The Promise of World Peace",
+      "kind": "Institutional guidance",
+      "url": "https://www.bahai.org/documents/the-universal-house-of-justice/promise-world-peace"
+    },
+    "elect": {
+      "title": "Universal House of Justice, 6 October 2024",
+      "kind": "Institutional guidance",
+      "url": "https://www.bahai.org/library/authoritative-texts/the-universal-house-of-justice/messages/20241006_001/1#308636400"
+    },
+    "family": {
+      "title": "Family Life, on marriage and family",
+      "kind": "Compilation or authorized reference",
+      "url": "https://www.bahai.org/library/authoritative-texts/compilations/family-life/3"
+    },
+    "women": {
+      "title": "Women, on the education of girls",
+      "kind": "Compilation or authorized reference",
+      "url": "https://www.bahai.org/library/authoritative-texts/compilations/women/3#469003795"
+    },
+    "med": {
+      "title": "Prayer and Devotional Life, on meditation",
+      "kind": "Compilation or authorized reference",
+      "url": "https://www.bahai.org/library/authoritative-texts/compilations/prayer-devotional-life/5"
+    },
+    "prayer": {
+      "title": "Bahá’í Prayers, obligatory prayers",
+      "kind": "Compilation or authorized reference",
+      "url": "https://www.bahai.org/library/authoritative-texts/prayers/bahai-prayers/2"
+    },
+    "aqsum": {
+      "title": "Synopsis and Codification of the Laws and Ordinances of the Kitáb-i-Aqdas",
+      "kind": "Compilation or authorized reference",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/11"
+    },
+    "huq": {
+      "title": "Ḥuqúqu’lláh, The Right of God",
+      "kind": "Compilation or authorized reference",
+      "url": "https://www.bahai.org/library/authoritative-texts/compilations/huququllah-right-god/3"
+    },
+    "fund": {
+      "title": "Bahá’í Funds and Contributions",
+      "kind": "Compilation or authorized reference",
+      "url": "https://www.bahai.org/library/authoritative-texts/compilations/bahai-funds-contributions/2"
+    },
+    "consult": {
+      "title": "Consultation, selections from the Writings",
+      "kind": "Compilation or authorized reference",
+      "url": "https://www.bahai.org/library/authoritative-texts/compilations/consultation/2#947165266"
+    },
+    "secret": {
+      "title": "The Sanctity and Nature of Bahá’í Elections",
+      "kind": "Compilation or authorized reference",
+      "url": "https://www.bahai.org/library/authoritative-texts/compilations/sanctity-nature-bahai-elections/4#153622614"
+    },
+    "bab": {
+      "title": "The life of the Báb",
+      "kind": "Official introduction or commentary",
+      "url": "https://www.bahai.org/the-bab/life-the-bab"
+    },
+    "baha": {
+      "title": "The life of Bahá’u’lláh",
+      "kind": "Official introduction or commentary",
+      "url": "https://www.bahai.org/bahaullah/life-bahaullah"
+    },
+    "hist": {
+      "title": "Bahá’í International Community, Bahá’u’lláh (1992)",
+      "kind": "Official introduction or commentary",
+      "url": "https://www.bahai.org/library/other-literature/official-statements-commentaries/bahaullah/2"
+    },
+    "covenant": {
+      "title": "Bahá’u’lláh and His Covenant",
+      "kind": "Official introduction or commentary",
+      "url": "https://www.bahai.org/beliefs/bahaullah-covenant"
+    },
+    "one": {
+      "title": "One Human Family",
+      "kind": "Official introduction or commentary",
+      "url": "https://www.bahai.org/beliefs/essential-relationships/one-human-family/"
+    },
+    "life": {
+      "title": "The Human Soul, Life and Death",
+      "kind": "Official introduction or commentary",
+      "url": "https://www.bahai.org/beliefs/life-spirit/human-soul/life-death"
+    },
+    "trans": {
+      "title": "Shoghi Effendi, Guidance and Translations",
+      "kind": "Official introduction or commentary",
+      "url": "https://www.bahai.org/shoghi-effendi/guidance-translations"
+    },
+    "path": {
+      "title": "Walking a Spiritual Path",
+      "kind": "Official introduction or commentary",
+      "url": "https://www.bahai.org/action/response-call-bahaullah/walking-spiritual-path"
+    },
+    "assembly": {
+      "title": "Local Spiritual Assemblies",
+      "kind": "Official introduction or commentary",
+      "url": "https://www.bahai.org/beliefs/essential-relationships/administrative-order/local-spiritual-assembly"
+    },
+    "calendar": {
+      "title": "The Bahá’í Calendar",
+      "kind": "Official introduction or commentary",
+      "url": "https://www.bahai.org/action/devotional-life/calendar"
+    },
+    "zam": {
+      "title": "Zambia, organizing village education (2022)",
+      "kind": "Bahá’í News Service field report",
+      "url": "https://news.bahai.org/story/1629/zambia-group-villages-awaken-possibilities-raising-local-educational-system"
+    },
+    "ken": {
+      "title": "Kenya, building an education facility (2020)",
+      "kind": "Bahá’í News Service field report",
+      "url": "https://news.bahai.org/story/1400/communities-build-educational-facility-environmentally-sustainable"
+    },
+    "esp": {
+      "title": "Spain, responding to floods in Valencia (2025)",
+      "kind": "Bahá’í News Service field report",
+      "url": "https://news.bahai.org/story/1799/community-building-spain-enhances-resilience-floods"
+    },
+    "econ": {
+      "kind": "Institutional guidance",
+      "title": "Universal House of Justice, 1 March 2017",
+      "url": "https://www.bahai.org/library/authoritative-texts/the-universal-house-of-justice/messages/20170301_001/1"
+    },
+    "trust": {
+      "kind": "Sacred writing",
+      "title": "Bahá’u’lláh, Ṭarázát (Ornaments)",
+      "url": "https://reference.bahai.org/en/t/b/TB/tb-5.html"
+    },
+    "primal": {
+      "kind": "Authoritative interpretation or exposition",
+      "title": "‘Abdu’l-Bahá, Some Answered Questions, chapter 53",
+      "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/some-answered-questions/10#691762342"
+    },
+    "essence": {
+      "title": "Bahá’u’lláh, The Kitáb-i-Íqán, on the unknowable divine essence",
+      "kind": "Sacred writing",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-iqan/5#647258180"
+    },
+    "hosts": {
+      "title": "Shoghi Effendi, God Passes By, on the prophetic titles of Bahá’u’lláh",
+      "kind": "Authoritative interpretation or exposition",
+      "url": "https://www.bahai.org/library/authoritative-texts/shoghi-effendi/god-passes-by/8#147907118"
+    }
+  }
+}

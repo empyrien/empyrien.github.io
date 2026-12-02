@@ -3,49 +3,44 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Empyrien</title>
-  <meta name="description" content="Independent projects and research by Empyrien.">
-  <meta name="theme-color" content="#f4f3ef">
+  <meta name="theme-color" content="#f5f3ed">
+  <title>Empyrien · An independent Bahá’í study</title>
+  <meta name="description" content="Explore the Bahá’í Faith through a guided journey, a source-linked guide to its teachings and their social applications, and open research into its Writings.">
   <link rel="canonical" href="https://www.empyrien.com/">
-  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Empyrien">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta property="og:title" content="Empyrien">
-  <meta property="og:description" content="Independent projects and research by Empyrien.">
+  <meta property="og:description" content="Independent study of the Bahá’í Faith and its Writings.">
   <meta property="og:url" content="https://www.empyrien.com/">
-  <meta name="twitter:card" content="summary">
   <style>
-    :root { color-scheme: light; --paper: #f4f3ef; --ink: #2e3231; --muted: #626966; --line: #d7dad5; }
-    * { box-sizing: border-box; }
-    html { min-width: 280px; background: var(--paper); }
-    body { margin: 0; min-height: 100svh; display: grid; grid-template-rows: 1fr auto; padding: 0 clamp(24px, 5.5vw, 88px); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
-    a { color: inherit; text-decoration: none; }
-    a:focus-visible { outline: 2px solid var(--ink); outline-offset: 8px; border-radius: 1px; }
-    main p { margin: .75rem 0 0; font-size: 1rem; color: var(--muted); }
-    main { min-height: 440px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 72px 0 88px; text-align: center; }
-    h1 { margin: 0; font-family: "Baskerville", "Palatino Linotype", Georgia, serif; font-size: clamp(64px, 10vw, 156px); font-weight: 400; line-height: 1.14; letter-spacing: -.055em; padding-right: .055em; }
-    .footer { min-height: 94px; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; color: var(--muted); font-size: .8rem; }
-    .footer p { margin: 0; }
-    .footer nav { display: flex; flex-wrap: wrap; gap: 1.2rem; }
-    .footer a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: .22em; }
-    .footer a:hover { color: var(--ink); }
-    @media (max-width: 540px) {
-      main { min-height: 400px; padding: 64px 0 80px; }
-      .footer { min-height: 80px; }
-    }
+    * { box-sizing: border-box }
+    html { color-scheme: light; background: #f5f3ed; color: #222c28 }
+    body { max-width: 85rem; min-height: 100svh; margin: auto; padding: 0 clamp(1.4rem,6vw,6rem); display: flex; flex-direction: column; font: 1rem/1.6 system-ui,sans-serif }
+    main { width: 100%; margin: auto 0; padding: clamp(3rem,9vw,8rem) 0 }
+    h1,h2 { font-family: Baskerville,'Iowan Old Style',Georgia,serif; font-weight: 400; margin: 0 }
+    h1 { font-size: clamp(4rem,13vw,11rem); letter-spacing: -.068em; line-height: 1 }
+    .intro { margin: 1rem 0 clamp(2.5rem,6vw,5rem); font-family: Georgia,serif; font-size: clamp(1.12rem,2.15vw,1.65rem); color: #4b5850 }
+    nav { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(1rem,3vw,3rem) }
+    .entry { display: block; color: inherit; text-decoration: none; padding: 1.2rem .1rem 1rem; border-top: 1px solid #819186 }
+    h2 { display: flex; align-items: baseline; justify-content: space-between; gap:.5rem; font-size: clamp(1.65rem,2.7vw,2.5rem); line-height:1.25; letter-spacing:-.035em }
+    h2 span { font: 1.15rem system-ui,sans-serif; color:#506758 }
+    .entry p { margin:.7rem 0 0; max-width:35ch; color:#46554b }
+    .entry:hover h2 { color:#2b614c; text-decoration:underline; text-underline-offset:.16em; text-decoration-thickness:1px }
+    footer { display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; align-items:center; padding:1.4rem 0; border-top:1px solid #cbd0c7; color:#48564d; font-size:.85rem }
+    footer a { color:inherit; text-underline-offset:.2em }
+    a:focus-visible { outline:2px solid #335e49; outline-offset:5px }
+    @media (max-width: 680px) { nav { grid-template-columns: 1fr; gap:.3rem } .entry { padding:1rem 0 } .entry p { max-width:50ch;margin-top:.3rem } }
   </style>
 </head>
 <body>
   <main>
     <h1>Empyrien</h1>
-    <p>Independent projects and research.</p>
-  </main>
-  <footer class="footer">
-    <p>© 2026 Empyrien</p>
-    <nav aria-label="Links">
-      <a href="/wordofgod/">Research archive</a>
-      <a href="https://x.com/empyrien" aria-label="Empyrien on X">@empyrien</a>
+    <p class="intro">Independent study of the Bahá’í Faith and its Writings.</p>
+    <nav aria-label="Explore Empyrien">
+      <a class="entry" href="/journey/"><h2>The Journey <span aria-hidden="true">→</span></h2><p>Meet the Báb and Bahá’u’lláh through a story you can explore at your own pace.</p></a>
+      <a class="entry" href="/codification/"><h2>Codification <span aria-hidden="true">→</span></h2><p>Look up a teaching, read its source, and see how communities put it into practice.</p></a>
+      <a class="entry" href="/wordofgod/"><h2>Word of God <span aria-hidden="true">→</span></h2><p>Examine manuscripts and contribute to open research on letters, numbers, and form in the Writings.</p></a>
     </nav>
-  </footer>
+  </main>
+  <footer><span>© 2026 Empyrien</span><a href="https://x.com/empyrien">@empyrien</a></footer>
 </body>
 </html>
