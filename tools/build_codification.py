@@ -10,7 +10,14 @@ sources = guide["sources"]
 columns = ("Domain", "Category", "Property", "Notes", "References")
 domains = list(dict.fromkeys(row["domain"] for row in entries))
 assert len({row["id"] for row in entries}) == len(entries), "Row IDs must be unique"
-assert all(row["sources"] and row["property"] for row in entries)
+assert all(row["sources"] and row["property"] and row["notes"].strip() for row in entries)
+starting_points = (
+    ("r16", "Merit and service"),
+    ("r62", "Constructive disagreement"),
+    ("r25", "Progressive revelation"),
+    ("r32", "Science and religion"),
+    ("economic-justice", "Economic justice"),
+)
 
 
 def link(url, title):
@@ -28,23 +35,29 @@ def references(entry):
             + "".join(f"<li>{item}</li>" for item in rest) + "</ul></details>")
 
 
+def note_paragraphs(entry):
+    return entry["notes"].split("\n\n")
+
+
 def table_row(entry):
     domain = escape(entry["domain"])
     category = escape(entry["category"])
-    note = escape(entry["notes"])
+    notes_html = "".join(f"<p>{escape(paragraph)}</p>" for paragraph in note_paragraphs(entry))
     sources_html = references(entry)
     row_label = f'Row {entry["workbook_row"]}'
     if entry["workbook_row"] == guide["provenance"]["outline_row"]:
         row_label += " · outline"
     title_link = link("#" + entry["id"], entry["title"])
-    mobile_label = "Notes and sources" if note else "Sources"
-    mobile_note = f'<p>{note}</p>' if note else ""
     return f'''<tr id="{escape(entry["id"])}" data-domain="{domain}">
   <td class="domain-col">{domain}</td>
   <td class="category-col"><span class="small-screen domain-label">{domain}</span>{category}<small class="origin">{row_label}</small></td>
-  <th scope="row" class="property-col"><span class="topic">{title_link}</span><span class="statement">{escape(entry["property"])}</span>
-    <details class="small-screen mobile-details"><summary>{mobile_label}</summary>{mobile_note}<div>{sources_html}</div></details></th>
-  <td class="note-col">{note}</td>
+  <th scope="row" class="property-col">
+    <small class="compact-context">{domain} · {category} · {row_label}</small>
+    <span class="topic">{title_link}</span><span class="statement">{escape(entry["property"])}</span>
+    <div class="small-screen expanded-notes">{notes_html}</div>
+    <details class="small-screen mobile-details"><summary>References</summary><div>{sources_html}</div></details>
+  </th>
+  <td class="note-col">{notes_html}</td>
   <td class="ref-col">{sources_html}</td>
 </tr>'''
 
@@ -52,6 +65,8 @@ def table_row(entry):
 base = guide["canonical_url"]
 title = escape(guide["title"])
 table_rows = "\n".join(table_row(row) for row in entries)
+start_links = "".join(f'<li>{link("#" + entry_id, label)}</li>'
+                      for entry_id, label in starting_points)
 domain_options = "".join(f'<option>{escape(name)}</option>' for name in domains)
 classes = ("domain-col", "category-col", "property-col", "note-col", "ref-col")
 table_head = "".join(f'<th scope="col" class="{css_class}">{title}</th>'
@@ -63,7 +78,7 @@ html = f'''<!doctype html>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f9f8f4">
   <title>{title} · Empyrien</title>
-  <meta name="description" content="A searchable table of Bahá’í history, teachings and practices, with notes, workbook row numbers and references.">
+  <meta name="description" content="What distinguishes the Bahá’í Faith, which long-standing problems its teachings address, and how they apply today. A searchable table with sources.">
   <link rel="canonical" href="{base}">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="text/markdown" href="brief.md" title="Markdown table">
@@ -78,7 +93,8 @@ html = f'''<!doctype html>
 <header><a class="brand" href="/">Empyrien</a><nav aria-label="Explore Empyrien"><a href="/journey/">The Journey</a><a href="/wordofgod/">Research</a></nav></header>
 <main id="main">
   <h1>{title}</h1>
-  <p class="intro">An independent reference table of Bahá’í history, teachings, and practices. Each entry links to its sources.</p>
+  <p class="intro">What distinguishes the Bahá’í Faith? This workbook-based guide explores the teachings and institutions Bahá’u’lláh brought, the long-standing problems they address, and what they can look like in practice today.</p>
+  <nav class="starting-points" aria-label="Suggested starting points"><ul>{start_links}</ul></nav>
   <div class="toolbar">
     <div id="filters" hidden>
       <div class="control"><label for="query">Search</label><input id="query" type="search" autocomplete="off" placeholder="Search the table"></div>
@@ -95,7 +111,10 @@ html = f'''<!doctype html>
     </tbody>
   </table>
   <p id="no-results" hidden>No entries match. <button type="button" id="clear">Clear filters</button></p>
-  <p id="edition"><strong>Edition note.</strong> The table follows the workbook’s row order. Wording and category names have been edited for clarity. Row 22 contains an outline from which four entries were drawn. The references link to the texts used for this edition.</p>
+  <div id="edition">
+    <p><strong>Edition note.</strong> {escape(guide["provenance"]["scope"])}</p>
+    <p>The Notes column contains Empyrien’s editorial analysis and illustrative applications. References link to the Bahá’í writings, institutional guidance, and other sources used for each entry.</p>
+  </div>
 </main>
 <footer><a href="/">Empyrien</a><a href="#main">Back to top ↑</a></footer>
 </body>
@@ -115,8 +134,9 @@ md = [f'# {guide["title"]}', '', guide["attribution"], '',
 for row in entries:
     citations = ' · '.join(f'[{md_cell(sources[key]["title"])}][{key}]' for key in row["sources"])
     prop = f'**{md_cell(row["title"])}.** {md_cell(row["property"])}'
+    notes = "<br><br>".join(md_cell(paragraph) for paragraph in note_paragraphs(row))
     cells = [str(row["workbook_row"]), md_cell(row["domain"]), md_cell(row["category"]),
-             prop, md_cell(row["notes"]), citations]
+             prop, notes, citations]
     md.append('| ' + ' | '.join(cells) + ' |')
 md += ['', guide["provenance"]["scope"], '']
 for key, source in sources.items():
