@@ -1,6 +1,6 @@
 # empyrien.com
 
-> **Current publication (2026-11-01):** Vercel serves only `holding/`, a minimal Empyrien placeholder with no subtitle. The former faith website below is preserved in source for a future move, but its pages and assets are excluded from the production output. The original site is also preserved at commit `6a01fb657e447d31d67983b85b9d5be617fa8c6c`.
+The custom domain serves its homepage from `holding/`. Its footer links to the [research archive](https://www.empyrien.com/wordofgod/), which publishes from the [Word of God repository](https://github.com/empyrien/wordofgod). The earlier faith website remains available on GitHub Pages, including [The Journey](https://empyrien.github.io/journey/).
 
 Static site — no framework, no build step. Pushing to `main` deploys (Vercel).
 
