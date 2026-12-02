@@ -1,114 +1,124 @@
-"""Build the static study guide and short AI reader from the public edition."""
+"""Render the public codification as an HTML table and a Markdown table."""
 from html import escape
 import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1] / "holding" / "codification"
 guide = json.loads((ROOT / "guide.json").read_text())
-entries = {entry["id"]: entry for entry in guide["entries"]}
+entries = guide["entries"]
 sources = guide["sources"]
-base = guide["canonical_url"]
-groups = {"History and authority": "history", "Spiritual life": "spiritual-life",
-          "Society and practice": "society", "Christian themes": "christian-themes"}
+columns = ("Domain", "Category", "Property", "Notes", "References")
+domains = list(dict.fromkeys(row["domain"] for row in entries))
+assert len({row["id"] for row in entries}) == len(entries), "Row IDs must be unique"
+assert all(row["sources"] and row["property"] for row in entries)
 
 
 def link(url, title):
     return f'<a href="{escape(url, quote=True)}">{escape(title)}</a>'
 
 
-def cited(keys):
-    return '<ul class="sources">' + ''.join(
-        '<li>' + link(sources[key]["url"], sources[key]["title"])
-        + f' <small>({escape(sources[key]["kind"])})</small></li>' for key in keys) + '</ul>'
+def references(entry):
+    links = [link(sources[key]["url"], sources[key]["title"]) for key in entry["sources"]]
+    first, *rest = links
+    if not rest:
+        return first
+    count = len(rest)
+    label = f"{count} more " + ("source" if count == 1 else "sources")
+    return (first + f'<details class="other-sources"><summary>{label}</summary><ul>'
+            + "".join(f"<li>{item}</li>" for item in rest) + "</ul></details>")
 
 
-def related(ids):
-    return ' · '.join(link('#'+key, entries[key]["title"]) for key in ids)
+def table_row(entry):
+    domain = escape(entry["domain"])
+    category = escape(entry["category"])
+    note = escape(entry["notes"])
+    sources_html = references(entry)
+    row_label = f'Row {entry["workbook_row"]}'
+    if entry["workbook_row"] == guide["provenance"]["outline_row"]:
+        row_label += " · outline"
+    title_link = link("#" + entry["id"], entry["title"])
+    mobile_label = "Notes and sources" if note else "Sources"
+    mobile_note = f'<p>{note}</p>' if note else ""
+    return f'''<tr id="{escape(entry["id"])}" data-domain="{domain}">
+  <td class="domain-col">{domain}</td>
+  <td class="category-col"><span class="small-screen domain-label">{domain}</span>{category}<small class="origin">{row_label}</small></td>
+  <th scope="row" class="property-col"><span class="topic">{title_link}</span><span class="statement">{escape(entry["property"])}</span>
+    <details class="small-screen mobile-details"><summary>{mobile_label}</summary>{mobile_note}<div>{sources_html}</div></details></th>
+  <td class="note-col">{note}</td>
+  <td class="ref-col">{sources_html}</td>
+</tr>'''
 
 
-def quick_html(item):
-    return (f'<article><h3>{escape(item["title"])}</h3><p>{escape(item["text"])}</p>'
-            f'<p class="related">{related(item["entries"])}</p></article>')
-
-
-def case_html(case):
-    return (f'<article class="case" id="{case["id"]}"><p class="eyebrow">{escape(case["place"])} · {case["year"]}</p>'
-            f'<h3>{escape(case["problem"])}</h3><p>{escape(case["case"])}</p>'
-            f'<p><strong>What the report establishes</strong> {escape(case["evidence"])}</p>'
-            f'<p><strong>A question for local use</strong> {escape(case["inquiry"])}</p>'
-            f'<p class="related">{related(case["principles"])}</p>{cited(case["sources"])}</article>')
-
-
-def entry_html(entry):
-    ident = entry['id']
-    return (f'<article class="item" id="{ident}"><h4>{link("#"+ident,entry["title"])}</h4>'
-            f'<p>{escape(entry["summary"])}</p>'
-            f'<details><summary>Sources and workbook row {entry["workbook_row"]}</summary>'
-            f'<p class="byline">{escape(entry["editorial_status"])} · Empyrien’s summary</p>'
-            f'{cited(entry["sources"])}</details></article>')
-
-
-def section_html(domain, slug):
-    group = [entry for entry in entries.values() if entry['domain'] == domain]
-    return (f'<section class="domain" id="{slug}"><h3>{escape(domain)} <small>{len(group)}</small></h3>'
-            + ''.join(map(entry_html, group)) + '</section>')
-
-
-def md_sources(ids):
-    keys = dict.fromkeys(s for i in ids for s in entries[i]["sources"])
-    return ' · '.join(f'[{sources[k]["title"]}]({sources[k]["url"]})' for k in keys)
-
-
-assert len(entries) == len(guide['entries']), "Entry IDs must be unique"
-assert all(e['domain'] in groups and e['sources'] for e in entries.values())
-
-sections = ''.join(section_html(domain, slug) for domain,slug in groups.items())
-nav = ''.join('<li>'+link('#'+slug,domain)+'</li>' for domain,slug in groups.items())
+base = guide["canonical_url"]
+title = escape(guide["title"])
+table_rows = "\n".join(table_row(row) for row in entries)
+domain_options = "".join(f'<option>{escape(name)}</option>' for name in domains)
+classes = ("domain-col", "category-col", "property-col", "note-col", "ref-col")
+table_head = "".join(f'<th scope="col" class="{css_class}">{title}</th>'
+                     for css_class, title in zip(classes, columns))
 html = f'''<!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Codification of the Bahá’í Faith · Empyrien</title>
-<meta name="theme-color" content="#f8f5ed">
-<meta name="description" content="An independent, source-linked guide to Bahá’í teachings and their application to social questions. Read a short introduction, browse {len(entries)} topics, or download the structured guide.">
-<link rel="canonical" href="{base}"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="alternate" type="text/markdown" href="brief.md" title="Short reading guide">
-<link rel="alternate" type="application/json" href="guide.json" title="Complete structured guide">
-<meta property="og:title" content="Codification of the Bahá’í Faith"><meta property="og:url" content="{base}">
-<meta property="og:description" content="A guide to the teachings, their sources, and their use in community life.">
-<link rel="stylesheet" href="index.css"><script src="index.js" defer></script></head>
-<body><a class="skip" href="#main">Skip to guide</a>
-<header class="mast"><a class="brand" href="/">Empyrien</a><nav aria-label="Empyrien"><a href="/journey/">The Journey</a><a href="/wordofgod/">Research</a></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f8f4">
+  <title>{title} · Empyrien</title>
+  <meta name="description" content="A searchable table of Bahá’í history, teachings and practices, with notes, workbook row numbers and references.">
+  <link rel="canonical" href="{base}">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="text/markdown" href="brief.md" title="Markdown table">
+  <link rel="alternate" type="application/json" href="guide.json" title="Structured table">
+  <meta property="og:title" content="{title}">
+  <meta property="og:url" content="{base}">
+  <link rel="stylesheet" href="index.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#directory">Skip to table</a>
+<header><a class="brand" href="/">Empyrien</a><nav aria-label="Explore Empyrien"><a href="/journey/">The Journey</a><a href="/wordofgod/">Research</a></nav></header>
 <main id="main">
-<div class="hero"><div><p class="eyebrow">An independent study guide</p><h1>Codification <i>of the Bahá’í Faith</i></h1>
-<p class="lede">What do Bahá’ís believe, and how might those beliefs change the way a community responds to a shared problem?</p></div>
-<aside class="formats" aria-labelledby="reader"><h2 id="reader">For readers and AI</h2><p>Start with the short guide. The full index gives each topic a stable ID, a source, and its place in the original workbook.</p>
-<a href="brief.md">Read the brief <small>Markdown</small></a><a href="guide.json">Open the full index <small>JSON</small></a></aside></div>
-<div class="layout"><nav class="contents" aria-label="Guide sections"><p class="eyebrow">Contents</p><ol><li><a href="#orientation">Start here</a></li><li><a href="#in-practice">Society in practice</a></li><li><a href="#directory">Topic index</a><ul>{nav}</ul></li><li><a href="#edition">About this edition</a></li></ol></nav>
-<div class="reading">
-<section id="orientation"><h2>Start here</h2><div class="quick">{''.join(map(quick_html,guide["quick_start"]))}</div></section>
-<section id="in-practice"><h2>Society in practice</h2><p class="deck">How would you know whether a principle was helping? These community reports describe what people did. The questions after each case suggest evidence a local community could gather.</p>
-{''.join(map(case_html,guide["applications"]))}</section>
-<section id="directory"><h2>Topic index</h2><p class="deck">Browse {len(entries)} topics adapted from the workbook. Each entry links to the reading behind its summary.</p>
-<div id="filter" hidden><label for="q">Find a topic</label><input id="q" type="search" placeholder="Try education, prayer, or consultation" autocomplete="off"><div role="status" aria-live="polite" id="count"></div></div>
-{sections}</section>
-<section id="edition"><h2>About this edition</h2>
-<p>This independent guide grew from the workbook <cite>Codification of the Bahá’í Faith</cite>. It covers all 76 rows with individual subjects. Four additional entries develop themes from the 25-topic, AI-assisted outline in row 22. The original row numbers follow each topic. Empty templates and drafting reminders have been left out.</p>
-<p>The summaries are Empyrien’s editorial wording. Source notes distinguish sacred Writings, authoritative interpretation, institutional guidance, compilations, introductory commentary, and community reporting. The Universal House of Justice explains the scope of personal and authoritative interpretation in its <a href="{sources["auth"]["url"]}">letter of 27 August 1998</a>.</p>
-<p><a href="https://www.bahai.org/library/">Read the Bahá’í Reference Library</a> · <a href="/journey/">Explore the Journey</a></p></section></div></div>
-</main><footer><a href="/">Empyrien</a><a href="#main">Back to top ↑</a></footer></body></html>
+  <h1>{title}</h1>
+  <p class="intro">An independent reference table of Bahá’í history, teachings, and practices. Each entry links to its sources.</p>
+  <div class="toolbar">
+    <div id="filters" hidden>
+      <div class="control"><label for="query">Search</label><input id="query" type="search" autocomplete="off" placeholder="Search the table"></div>
+      <div class="control"><label for="domain">Domain</label><select id="domain"><option value="">All domains</option>{domain_options}</select></div>
+    </div>
+    <p class="formats">Download <a href="brief.md">Markdown</a> <span aria-hidden="true">/</span> <a href="guide.json">JSON</a></p>
+  </div>
+  <div class="table-heading"><p id="count" role="status">{len(entries)} entries</p><a href="#edition">Edition note</a></div>
+  <table id="directory" tabindex="-1"><caption class="visually-hidden">{title}. Entries in workbook order.</caption>
+    <colgroup>{''.join(f'<col class="{c}">' for c in classes)}</colgroup>
+    <thead><tr>{table_head}</tr></thead>
+    <tbody>
+{table_rows}
+    </tbody>
+  </table>
+  <p id="no-results" hidden>No entries match. <button type="button" id="clear">Clear filters</button></p>
+  <p id="edition"><strong>Edition note.</strong> The table follows the workbook’s row order. Wording and category names have been edited for clarity. Row 22 contains an outline from which four entries were drawn. The references link to the texts used for this edition.</p>
+</main>
+<footer><a href="/">Empyrien</a><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>
 '''
-(ROOT/'index.html').write_text(html)
-md = ['# Codification of the Bahá’í Faith', guide['attribution'],
-      f'[Human-readable edition]({base}) · [Full index with {len(entries)} entries, workbook rows, sources, and editorial status]({base}guide.json)',
-      '## A first reading']
-for item in guide['quick_start']:
-    md += ['### '+item['title'], item['text'], md_sources(item['entries'])]
-md += ['## Applying teachings to societal problems']
-for case in guide['applications']:
-    md += ['### '+case['problem'], f'{case["place"]} · {case["year"]}', case['case'], case['evidence'],
-           'Local inquiry. '+case['inquiry'], md_sources(case['principles']),
-           'Field report. '+ ' · '.join(f'[{sources[k]["title"]}]({sources[k]["url"]})' for k in case['sources'])]
-md += ['## Reading and attribution',
-       'For a doctrinal claim, follow the entry’s source and cite its author or institution. Identify an application or personal inference as such. For an outcome claim, retain the report’s place, date and evidential limits.',
-       '[Bahá’í Reference Library](https://www.bahai.org/library/)']
-(ROOT/'brief.md').write_text('\n\n'.join(md)+'\n')
+(ROOT / "index.html").write_text(html)
+
+
+def md_cell(value):
+    return value.replace("|", r"\|").replace("\n", " ")
+
+
+md = [f'# {guide["title"]}', '', guide["attribution"], '',
+      f'[Web table]({base}) · [JSON]({base}guide.json)', '',
+      '| Workbook row | ' + ' | '.join(columns) + ' |',
+      '| --- | --- | --- | --- | --- | --- |']
+for row in entries:
+    citations = ' · '.join(f'[{md_cell(sources[key]["title"])}][{key}]' for key in row["sources"])
+    prop = f'**{md_cell(row["title"])}.** {md_cell(row["property"])}'
+    cells = [str(row["workbook_row"]), md_cell(row["domain"]), md_cell(row["category"]),
+             prop, md_cell(row["notes"]), citations]
+    md.append('| ' + ' | '.join(cells) + ' |')
+md += ['', guide["provenance"]["scope"], '']
+for key, source in sources.items():
+    md.append(f'[{key}]: {source["url"]}')
+(ROOT / "brief.md").write_text('\n'.join(md) + '\n')

@@ -2,7 +2,7 @@
 
 The custom domain serves the homepage, [The Journey](https://www.empyrien.com/journey/) and [Codification](https://www.empyrien.com/codification/) from `holding/`. The [Word of God research archive](https://www.empyrien.com/wordofgod/) publishes from its [own repository](https://github.com/empyrien/wordofgod). The older GitHub Pages site uses the top-level directories documented below.
 
-The Codification edition is in `holding/codification/guide.json`. Edit its entries and run `python3 tools/build_codification.py` to regenerate the public HTML and Markdown reading guide. Commit all three formats together.
+The Codification edition is in `holding/codification/guide.json`. Edit its entries and run `python3 tools/build_codification.py` to regenerate the public HTML and Markdown tables. Commit all three formats together.
 
 Static site — no framework, no build step. Pushing to `main` deploys (Vercel).
 
