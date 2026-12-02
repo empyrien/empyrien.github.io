@@ -87,35 +87,48 @@ footer { border-top: 1px solid var(--rule); border-bottom: 0; margin-bottom: .5r
 .graph-toolbar p { margin: 0; color: var(--muted); font-size: .91rem; }
 .graph-toolbar .control { width: min(100%, 23rem); }
 .graph-toolbar select { width: 100%; }
+.graph-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(15rem, 26%); grid-template-areas: "map info" "legend info"; align-items: start; gap: .7rem 1rem; }
+.graph-figure { grid-area: map; position: relative; min-width: 0; }
 .graph-map {
   position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1fr);
-  grid-template-areas: "left focus right";
-  align-items: center;
-  gap: clamp(1.25rem, 4vw, 4.6rem);
-  padding: clamp(1rem, 2.7vw, 2.6rem);
-  background: radial-gradient(#b9c9b9 1px, transparent 1px) #f0f3eb;
-  background-size: 1rem 1rem;
+  height: clamp(18rem, min(50vw, 54vh), 36rem);
+  overflow: clip;
+  touch-action: pan-y;
+  background: radial-gradient(#bdcaba .65px, transparent .65px) #f0f3eb;
+  background-size: 1.15rem 1.15rem;
   border: 1px solid #c2d0c3;
   border-radius: .4rem;
 }
-#graph-lines { pointer-events: none; position: absolute; inset: 0; width: 100%; height: 100%; }
-.graph-focus, .graph-branches { position: relative; margin: 0; min-width: 0; }
-.graph-focus { grid-area: focus; color: #fff; background: #254b3d; border: 1px solid #254b3d; border-radius: .35rem; padding: clamp(1rem, 2.1vw, 1.8rem); overflow-wrap: anywhere; }
-.graph-focus h3 { font: 400 clamp(1.7rem, 3.2vw, 2.7rem)/1.04 var(--serif); margin: 0 0 .65rem; }
+.graph-map.is-zoomed { cursor: grab; touch-action: none; }
+.graph-map.over-dot { cursor: pointer; }
+.graph-map.is-panning { cursor: grabbing; }
+#graph-lines, #graph-nodes { position: absolute; inset: 0; width: 100%; height: 100%; }
+#graph-lines { pointer-events: none; }
+.graph-dot { position: absolute; display: grid; place-items: center; pointer-events: none; width: 26px; height: 26px; padding: 0; border: 0; border-radius: 50%; background: transparent; transform: translate(-50%, -50%); }
+.graph-dot::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--node-color); box-shadow: 0 0 0 1.5px #f9fbf6; }
+.graph-dot.is-related { z-index: 1; }
+.graph-dot[aria-pressed="true"] { z-index: 2; }
+.graph-dot[aria-pressed="true"]::before { width: 13px; height: 13px; box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--node-color); }
+.graph-dot:is(.is-hovered, :focus-visible) { z-index: 3; }
+.graph-dot:is(.is-hovered, :focus-visible)::after { position: absolute; top: calc(100% + .15rem); left: 50%; transform: translateX(-50%); width: max-content; max-width: 10.5rem; background: #fff; color: var(--ink); padding: .26rem .42rem; border: 1px solid var(--rule); border-radius: .23rem; font: 600 .75rem/1.2 system-ui, sans-serif; text-align: center; pointer-events: none; content: attr(aria-label); }
+.graph-zoom { position: absolute; display: flex; z-index: 4; top: .65rem; right: .65rem; gap: .25rem; }
+.graph-zoom button { background: #fcfdf9; border: 1px solid #a7b9aa; color: var(--accent); border-radius: .28rem; min-height: 2.45rem; min-width: 2.45rem; padding: .2rem .5rem; font: 600 .8rem/1.2 system-ui, sans-serif; }
+.graph-zoom button:disabled { color: var(--muted); background: #f0f3eb; cursor: default; }
+.graph-zoom button:hover:not(:disabled) { background: #e1ebe0; }
+#graph-legend { grid-area: legend; display: flex; flex-wrap: wrap; gap: .35rem .8rem; margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: .75rem; }
+#graph-legend li { display: flex; align-items: center; gap: .3rem; }
+#graph-legend li::before { content: ""; width: .56rem; height: .56rem; flex: 0 0 .56rem; border-radius: 50%; background: var(--node-color); }
+.graph-focus { grid-area: info; min-width: 0; color: #fff; background: #254b3d; border-radius: .35rem; padding: clamp(1rem, 2.1vw, 1.6rem); overflow-wrap: anywhere; }
+.graph-focus h3 { font: 400 clamp(1.6rem, 2.7vw, 2.35rem)/1.08 var(--serif); margin: 0 0 .65rem; }
 .graph-focus p { margin: 0 0 .75rem; font-size: .94rem; }
 .graph-focus .graph-theme { color: #d0e4d6; font-size: .78rem; font-weight: 600; margin-bottom: .35rem; }
 .graph-focus a { color: #fff; font-size: .82rem; }
 .graph-focus :focus-visible { outline-color: #ffcf9c; }
-.graph-branches { padding: 0; list-style: none; }
-.graph-branches li + li { margin-top: .55rem; }
-.graph-left { grid-area: left; }
-.graph-right { grid-area: right; }
-.graph-node { display: grid; gap: .2rem; width: 100%; font: inherit; text-align: left; color: var(--ink); padding: .65rem .8rem; border: 1px solid #90a898; border-radius: .3rem; background: #fcfdf9; overflow-wrap: anywhere; }
-.graph-node:hover { border-color: var(--accent); background: #e5efe4; }
-.graph-node strong { color: var(--accent); font-weight: 650; font-size: .92rem; line-height: 1.25; }
-.graph-node span { color: var(--muted); font-size: .81rem; line-height: 1.36; }
+.graph-connections { margin-top: .95rem; border-top: 1px solid #6c8b7d; padding-top: .75rem; font-size: .82rem; }
+.graph-connections summary { color: #e1eee5; }
+.graph-connections ul { padding-left: 1rem; margin: .55rem 0 0; }
+.graph-connections li + li { margin-top: .5rem; }
+.graph-connections li p { margin: .12rem 0 0; color: #d7e8dc; font-size: .79rem; }
 @media screen and (max-width: 900px) {
   body { width: 92%; }
   .intro { font-size: .95rem; margin-bottom: 1.1rem; }
@@ -138,12 +151,11 @@ footer { border-top: 1px solid var(--rule); border-bottom: 0; margin-bottom: .5r
   .mobile-details div { font-size: .87rem; margin: .35rem 0; }
   .highlights ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-@media screen and (max-width: 760px) {
-  .graph-map { grid-template-columns: minmax(0, 1fr); grid-template-areas: "focus" "left" "right"; gap: 0; }
-  #graph-lines { display: none; }
-  .graph-branches { margin-left: .7rem; padding-left: 1rem; border-left: 1px solid #76947f; }
-  .graph-branches li { position: relative; margin-top: .55rem; }
-  .graph-branches li::before { position: absolute; left: -1rem; top: 50%; width: 1rem; border-top: 1px solid #76947f; content: ""; }
+@media screen and (max-width: 850px) {
+  .graph-layout { grid-template-columns: minmax(0, 1fr); grid-template-areas: "map" "info" "legend"; }
+  .graph-map { height: clamp(18rem, 70vw, 32rem); }
+  .graph-dot { width: 20px; height: 20px; }
+  .graph-dot::before { width: 7px; height: 7px; }
 }
 @media screen and (max-width: 520px) {
   .category-col { display: none; }

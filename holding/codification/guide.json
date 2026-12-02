@@ -6,7 +6,7 @@
   "provenance": {
     "workbook": "Codification of the Bahá’í Faith",
     "sheet": "Sheet1",
-    "scope": "The reading order groups the topics by theme. Workbook row numbers trace each entry to its source. All 76 individually populated topics and six topics drawn from the working outline in row 22 are included.",
+    "scope": "The reading order groups the topics by theme. Workbook row numbers trace each entry to its source. The guide includes all 76 individually populated workbook topics, six topics from the working outline in row 22, and 16 researched additions on prophetic fulfillment.",
     "outline_row": 22,
     "outline_topics": [
       "Oneness of God",
@@ -605,6 +605,294 @@
       "category": "Spiritual principles",
       "property": "Fundamental spiritual teachings endure. Social laws can change from one dispensation to another.",
       "notes": "Enduring spiritual purposes can require a change in social arrangements. The Bahá’í distinction between enduring spiritual teachings and time-specific ordinances explains why fidelity to earlier revelations does not require reproducing every social rule of an earlier age. New social laws can carry principles such as justice and fellowship into settings with substantially different ways of living together."
+    },
+    {
+      "id": "christ-return",
+      "workbook_row": null,
+      "domain": "Prophetic",
+      "title": "Elijah and the meaning of Christ’s return",
+      "summary": "Bahá’ís understand Christ’s promised return as the reappearance of the same divine light and authority in Bahá’u’lláh. ‘Abdu’l-Bahá explains the principle of spiritual return through Elijah and John the Baptist.",
+      "editorial_status": "Bahá’í interpretation and source comparison",
+      "sources": [
+        "matt-elijah",
+        "john1",
+        "malachi-elijah",
+        "return-saq",
+        "hosts"
+      ],
+      "category": "Christianity",
+      "property": "Bahá’ís understand Christ’s promised return as the reappearance of the same divine light and authority in Bahá’u’lláh. ‘Abdu’l-Bahá explains the principle of spiritual return through Elijah and John the Baptist.",
+      "notes": "Malachi announces Elijah’s coming before the day of the Lord. In Matthew 17:10–13, Jesus identifies John the Baptist with the Elijah who had to come. In John 1:19–21, John denies being Elijah. ‘Abdu’l-Bahá reads the two accounts together: John is a distinct person and can embody the qualities, power, and mission associated with Elijah. He illustrates the point with a lamp lit again. The light returns.\n\nThis is the principle Bahá’ís apply to the Second Coming. Bahá’u’lláh was a distinct historical person who claimed to bring the same divine light that Christ brought. Shoghi Effendi identifies Him as Christ returned in the glory of the Father. The Elijah example gives a reader a biblical case to examine before asking what kind of event a “return” might describe."
+    },
+    {
+      "id": "christ-clouds",
+      "workbook_row": null,
+      "domain": "Prophetic",
+      "title": "The Son of Man coming in the clouds",
+      "summary": "Bahá’u’lláh reads the clouds and darkened heavenly lights in Matthew 24:29–30 as images of what happens when a new revelation appears and people struggle to recognize it.",
+      "editorial_status": "Bahá’í interpretation and source comparison",
+      "sources": [
+        "matt24",
+        "iqan-clouds",
+        "iqan-lights",
+        "reason-unsealed",
+        "reason-eye",
+        "reason-site"
+      ],
+      "category": "Christianity",
+      "property": "Bahá’u’lláh reads the clouds and darkened heavenly lights in Matthew 24:29–30 as images of what happens when a new revelation appears and people struggle to recognize it.",
+      "notes": "Matthew joins the darkening of the sun and moon and the falling of stars to the Son of Man coming in the clouds. In the Kitáb-i-Íqán, Bahá’u’lláh gives these signs several related meanings. The old religious lights can lose their influence when laws change or leaders reject a new revelation. Clouds can signify the human conditions of the new Messenger, including poverty and abasement, or the challenge His teachings pose to established customs. The same image of a cloud that obscures the sun describes how familiar expectations can obscure recognition.\n\nDavid Yamartino takes up this interpretation in The Second Coming. He also puts Revelation’s “every eye” alongside Luke’s description of all flesh seeing God’s salvation at the first coming. His comparison asks how scriptural language about universal vision can describe an event that many of its contemporaries scarcely noticed."
+    },
+    {
+      "id": "spirit-of-truth",
+      "workbook_row": null,
+      "domain": "Prophetic",
+      "title": "The Advocate and the Spirit of Truth",
+      "summary": "In John 14 and 16, Jesus promises the Advocate and Spirit of Truth. Bahá’u’lláh explicitly invokes this promise in the Most Holy Tablet and identifies His revelation with its fulfillment.",
+      "editorial_status": "Bahá’í interpretation and source comparison",
+      "sources": [
+        "john16",
+        "john14",
+        "most-holy-tablet",
+        "catholic-advocate",
+        "hosts"
+      ],
+      "category": "Christianity",
+      "property": "In John 14 and 16, Jesus promises the Advocate and Spirit of Truth. Bahá’u’lláh explicitly invokes this promise in the Most Holy Tablet and identifies His revelation with its fulfillment.",
+      "notes": "Jesus says that He has more to tell His disciples than they can then bear, and that the Spirit of Truth will guide them and glorify Him. Bahá’u’lláh addresses Christians in the Most Holy Tablet, announces that the Spirit of Truth has come, and presents what Jesus’ hearers could not yet bear as now disclosed. The Bahá’í reading connects this promise of further teaching with progressive revelation. The later message honors Christ and speaks to needs that have emerged since His ministry.\n\nThe Catholic catechism identifies the Advocate in these passages with the Holy Spirit. That longstanding Christian reading makes the interpretive question clear: how should the promised guidance be understood and where should one look for its fulfillment?"
+    },
+    {
+      "id": "daniel-2300",
+      "workbook_row": null,
+      "domain": "Prophetic",
+      "title": "Daniel’s 2,300 evenings and mornings",
+      "summary": "‘Abdu’l-Bahá interprets Daniel 8:13–14 as a period of 2,300 years ending in 1844, the year the Báb declared His mission in Shiraz.",
+      "editorial_status": "Bahá’í interpretation and source comparison",
+      "sources": [
+        "daniel8",
+        "daniel9",
+        "ezra7",
+        "saq-daniel",
+        "matt24",
+        "reason-dates",
+        "miller",
+        "bab"
+      ],
+      "category": "Hebrew Bible and Christianity",
+      "property": "‘Abdu’l-Bahá interprets Daniel 8:13–14 as a period of 2,300 years ending in 1844, the year the Báb declared His mission in Shiraz.",
+      "notes": "Daniel’s vision asks how long the sanctuary will be profaned and answers with 2,300 evenings and mornings. ‘Abdu’l-Bahá applies a day-for-a-year reading, uses the Artaxerxes decree associated with Ezra 7 as His starting point, and dates it to 457 BCE. The elapsed time to 1844 CE is 2,300 years when the chronology is reckoned without a year zero. He relates Daniel’s vision to Jesus’ reference to Daniel in Matthew 24. Yamartino presents this as one of the signs leading to 1844.\n\nMillerites in the United States also arrived at 1844 through biblical chronology and expected Christ’s Second Advent. The Bahá’í reading connects that year with the Báb’s declaration in Persia. The historical notes to Daniel 8 in the New American Bible place the sanctuary crisis in the time of Antiochus IV. The chosen starting point and the treatment of the evenings and mornings as years are essential to understanding how the Bahá’í reading reaches its date."
+    },
+    {
+      "id": "revelation-1260",
+      "workbook_row": null,
+      "domain": "Prophetic",
+      "title": "Revelation’s 1,260 days and the Báb",
+      "summary": "‘Abdu’l-Bahá connects Revelation’s 1,260 days and forty-two months with 1260 AH, the Islamic year in which the Báb declared His mission in 1844.",
+      "editorial_status": "Bahá’í interpretation and source comparison",
+      "sources": [
+        "rev11",
+        "luke21",
+        "daniel12",
+        "saq-revelation",
+        "saq-daniel",
+        "reason-dates",
+        "bab"
+      ],
+      "category": "Christianity and Islam",
+      "property": "‘Abdu’l-Bahá connects Revelation’s 1,260 days and forty-two months with 1260 AH, the Islamic year in which the Báb declared His mission in 1844.",
+      "notes": "Revelation 11 gives forty-two months for the trampling of the holy city and 1,260 days for the two witnesses’ testimony. Daniel 12:7 expresses a period as a time, two times, and half a time. With twelve months to a year and thirty days to a symbolic month, the periods come to the same number. ‘Abdu’l-Bahá reads the days as years and relates them to the calendar beginning with the Hijra, Muḥammad’s migration from Mecca to Medina.\n\nThe Báb’s declaration on the evening of 22 May 1844 took place in 1260 AH. Yamartino connects this reading with Jesus’ reference to the times of the Gentiles in Luke 21:24. The numerical connection concerns the year of the declaration. Yamartino’s wider argument about Jerusalem is his own application of the passages."
+    },
+    {
+      "id": "daniel-1290",
+      "workbook_row": null,
+      "domain": "Prophetic",
+      "title": "Daniel’s 1,290 days and Riḍván",
+      "summary": "‘Abdu’l-Bahá reads Daniel 12:11 as a lunar interval from the public proclamation of Muḥammad’s mission to Bahá’u’lláh’s declaration at Riḍván in 1863.",
+      "editorial_status": "Bahá’í interpretation and source comparison",
+      "sources": [
+        "daniel12",
+        "saq-daniel",
+        "baha"
+      ],
+      "category": "Hebrew Bible and Islam",
+      "property": "‘Abdu’l-Bahá reads Daniel 12:11 as a lunar interval from the public proclamation of Muḥammad’s mission to Bahá’u’lláh’s declaration at Riḍván in 1863.",
+      "notes": "After the period expressed as a time, two times, and half a time, Daniel 12 gives a further reckoning of 1,290 days. In Some Answered Questions, ‘Abdu’l-Bahá takes these as lunar years and places the starting point at Muḥammad’s public proclamation, three years after the beginning of His revelation. In His reading, the interval reaches Bahá’u’lláh’s proclamation in the Garden of Riḍván.\n\nThe two Bahá’í calculations use different starting points. The 1,260 is numbered from the Hijra and points to the Báb. The 1,290 is reckoned from Muḥammad’s public proclamation and points to Bahá’u’lláh. This distinction matters when comparing their dates or looking up 1290 in an Islamic calendar."
+    },
+    {
+      "id": "book-unsealed",
+      "workbook_row": null,
+      "domain": "Prophetic",
+      "title": "Daniel’s sealed book and the Book of Certitude",
+      "summary": "Shoghi Effendi identifies Bahá’u’lláh’s Kitáb-i-Íqán, or Book of Certitude, with the opening of the book Daniel was told to seal.",
+      "editorial_status": "Bahá’í interpretation and source comparison",
+      "sources": [
+        "daniel12",
+        "rev5",
+        "gp-unsealed",
+        "iqan",
+        "reason-unsealed"
+      ],
+      "category": "Hebrew Bible and Christianity",
+      "property": "Shoghi Effendi identifies Bahá’u’lláh’s Kitáb-i-Íqán, or Book of Certitude, with the opening of the book Daniel was told to seal.",
+      "notes": "Daniel 12:4 and 12:9 speak of words sealed until the time of the end. Revelation 5 presents a separate vision of a scroll with seven seals that the Lamb is worthy to open. Yamartino reads these images together. Shoghi Effendi’s specific identification concerns Daniel: he describes Bahá’u’lláh’s Book of Certitude as disclosing the meaning of words that had been sealed.\n\nBahá’u’lláh revealed the book in Baghdad in response to questions from a maternal uncle of the Báb. Its discussion of prophetic imagery, the recurring rejection of Messengers, and the common origin of religions makes the claim about unsealing concrete. The book itself gives a reader the evidence to examine for what this fulfillment means."
+    },
+    {
+      "id": "ezekiel-east-gate",
+      "workbook_row": null,
+      "domain": "Prophetic",
+      "title": "Ezekiel’s glory from the east",
+      "summary": "Yamartino reads Ezekiel 43:1–5 in light of Bahá’u’lláh’s title, “the Glory of God,” His journey from Iran, and His herald’s title, the Báb, meaning “the Gate.”",
+      "editorial_status": "Individual Bahá’í interpretation",
+      "sources": [
+        "ezekiel43",
+        "reason-hebrew",
+        "bab",
+        "baha"
+      ],
+      "category": "Hebrew Bible",
+      "property": "Yamartino reads Ezekiel 43:1–5 in light of Bahá’u’lláh’s title, “the Glory of God,” His journey from Iran, and His herald’s title, the Báb, meaning “the Gate.”",
+      "notes": "Ezekiel’s temple vision describes the glory of the God of Israel approaching from the east and entering by an east-facing gate. The house fills with glory. Yamartino sees a pattern spanning a name, a place, and a relationship. Bahá’u’lláh’s title names divine glory. His journey to ‘Akká began in Iran, east of the Holy Land. The Báb, whose title means “the Gate,” had already prepared people to recognize Him.\n\nThis is Yamartino’s Bahá’í reading of the vision. In Ezekiel itself the immediate setting is the restoration of God’s presence to the temple. Keeping both settings in view lets the reader see what the later interpretation draws from the original image."
+    },
+    {
+      "id": "mount-carmel",
+      "workbook_row": null,
+      "domain": "Prophetic",
+      "title": "Micah, Isaiah, and Mount Carmel",
+      "summary": "Yamartino relates Micah’s images of a journey and pilgrimage, and Isaiah’s vision of divine glory at Carmel, to Bahá’u’lláh’s exile and the establishment of the Bahá’í World Centre.",
+      "editorial_status": "Individual Bahá’í interpretation",
+      "sources": [
+        "micah7",
+        "micah4",
+        "isaiah35",
+        "reason-hebrew",
+        "baha",
+        "carmel-tablet",
+        "carmel-seat"
+      ],
+      "category": "Hebrew Bible",
+      "property": "Yamartino relates Micah’s images of a journey and pilgrimage, and Isaiah’s vision of divine glory at Carmel, to Bahá’u’lláh’s exile and the establishment of the Bahá’í World Centre.",
+      "notes": "In the wording Yamartino cites, Micah 7:12–15 describes a movement from fortresses toward a river and across seas and mountains, and invokes Carmel. He connects these images to Bahá’u’lláh’s exiles through Ottoman territories, His confinement at ‘Akká, His later visits to the garden of Riḍván outside the city, and His connection with Mount Carmel. Micah 4 pictures peoples streaming to the mountain of the Lord to learn His ways. Isaiah 35 names Carmel and Sharon in an image of renewal and the revealing of divine glory.\n\nBahá’u’lláh’s Tablet of Carmel announces His appearance in the language of Carmel and Zion. The Universal House of Justice later described that Tablet as the charter of the Bahá’í World Centre. The Shrine of the Báb and the Seat of the Universal House of Justice now stand on the mountain. Those places give the reader a historical development to set alongside the biblical images and Yamartino’s proposed correspondences."
+    },
+    {
+      "id": "isaiah-peace",
+      "workbook_row": null,
+      "domain": "Prophetic",
+      "title": "Isaiah’s promise of just government and peace",
+      "summary": "Shoghi Effendi applies Isaiah’s titles of promised sovereignty to Bahá’u’lláh. Yamartino relates the vision of peace to Bahá’u’lláh’s call for the nations to disarm and uphold security together.",
+      "editorial_status": "Bahá’í interpretation and source comparison",
+      "sources": [
+        "isaiah9",
+        "isaiah2",
+        "hosts",
+        "reason-hebrew",
+        "worldpeace"
+      ],
+      "category": "Hebrew Bible",
+      "property": "Shoghi Effendi applies Isaiah’s titles of promised sovereignty to Bahá’u’lláh. Yamartino relates the vision of peace to Bahá’u’lláh’s call for the nations to disarm and uphold security together.",
+      "notes": "Isaiah 9:6–7, numbered 9:5–6 in Jewish editions, announces a child and just rule on David’s throne. Isaiah 2 portrays peoples learning to settle disputes and turning weapons into tools for cultivation. Shoghi Effendi applies titles such as “Everlasting Father” and “Prince of Peace” to Bahá’u’lláh. Yamartino connects the announcement with Bahá’u’lláh’s appeal to rulers to reconcile, reduce armaments, and take collective responsibility for peace.\n\nThe reading distinguishes the advent of a Messenger and the work that His message calls societies to undertake. From a Bahá’í perspective, Bahá’u’lláh’s appearance gives the peace prophecy its promised figure and a program of action. A world where peoples have ceased to make war remains a goal requiring their participation."
+    },
+    {
+      "id": "bab-qaim",
+      "workbook_row": null,
+      "domain": "Prophetic",
+      "title": "The Qá’im and the declaration of the Báb",
+      "summary": "Bahá’ís identify the Báb with the promised Qá’im, the one who rises. The Báb invokes this title and the title Mihdí when describing the revelation of the Bayán.",
+      "editorial_status": "Bahá’í interpretation and source comparison",
+      "sources": [
+        "bab-qaim-text",
+        "mufid",
+        "dawn-breakers-declaration",
+        "bab"
+      ],
+      "category": "Twelver Shí‘í Islam",
+      "property": "Bahá’ís identify the Báb with the promised Qá’im, the one who rises. The Báb invokes this title and the title Mihdí when describing the revelation of the Bayán.",
+      "notes": "Twelver Shí‘í tradition expects the reappearance of the Twelfth Imam from occultation. Al-Mufīd’s Kitáb al-Irshád preserves traditions about the one who will rise. In 1844, the Báb announced His mission to Mullá Ḥusayn in Shiraz. In His later writings He explicitly presents the Bayán as revelation given to the Qá’im and Mihdí whom His hearers expected.\n\nFor Bahá’ís this fulfills the promise through the appearance of the Báb and the inauguration of a dispensation. In Twelver Shí‘í belief, the expected Qá’im is the returning Twelfth Imam. The difference centers on what it means for the promised one to appear and how his authority would be recognized."
+    },
+    {
+      "id": "islam-announcement",
+      "workbook_row": null,
+      "domain": "Prophetic",
+      "title": "The Great Announcement and the return of Jesus",
+      "summary": "Bahá’í sources identify Bahá’u’lláh with the Qur’anic Great Announcement. Shoghi Effendi also relates His advent to the Islamic expectation of Jesus’ descent.",
+      "editorial_status": "Bahá’í interpretation and source comparison",
+      "sources": [
+        "quran-news",
+        "most-holy-tablet",
+        "bic-prophecy",
+        "hosts",
+        "bukhari-jesus"
+      ],
+      "category": "Islam",
+      "property": "Bahá’í sources identify Bahá’u’lláh with the Qur’anic Great Announcement. Shoghi Effendi also relates His advent to the Islamic expectation of Jesus’ descent.",
+      "notes": "Súrah 78 opens with the Great News or Great Announcement and unfolds into a description of the Day of Decision. In Islamic tradition, a report in Ṣaḥīḥ al-Bukhārī speaks of Jesus son of Mary descending as a just judge. Together these give two distinct settings for expectations of divine intervention and judgment in Islamic sources.\n\nBahá’u’lláh uses the title of the Great Announcement for His revelation. The Bahá’í International Community identifies Him with that Qur’anic promise, and Shoghi Effendi describes His appearance as the promised descent of Jesus, the “Spirit of God,” in the Sunni setting. These are Bahá’í readings in which judgment and return can take place through a new divine revelation."
+    },
+    {
+      "id": "maitreya",
+      "workbook_row": null,
+      "domain": "Prophetic",
+      "title": "Metteyya, the future Buddha",
+      "summary": "Shoghi Effendi identifies Bahá’u’lláh with the promised Maitreya, known in the Pāli tradition as Metteyya.",
+      "editorial_status": "Bahá’í interpretation and source comparison",
+      "sources": [
+        "dn26",
+        "hosts",
+        "bic-prophecy"
+      ],
+      "category": "Buddhism",
+      "property": "Shoghi Effendi identifies Bahá’u’lláh with the promised Maitreya, known in the Pāli tradition as Metteyya.",
+      "notes": "The Cakkavatti Sutta, Dīgha Nikāya 26, describes the future arising of the awakened teacher Metteyya, who will teach the Dhamma. The surrounding account also describes social decline and recovery. Its story involves both the conduct of people and the responsibilities of rulers. It places the appearance of a new teacher in a world whose moral conditions change over time.\n\nShoghi Effendi reads Bahá’u’lláh as fulfilling the expectation of Maitreya and relates the promise to universal fellowship. The Pāli text gives its own account of the future Buddha and the conditions of his appearance. The identification with Bahá’u’lláh comes from the Bahá’í reading of that promise."
+    },
+    {
+      "id": "krishna-kalki",
+      "workbook_row": null,
+      "domain": "Prophetic",
+      "title": "Krishna’s promise and the Tenth Avatar",
+      "summary": "Shoghi Effendi relates Bahá’u’lláh to the return of Krishna and uses the title “Tenth Avatar.” The Bahá’í understanding of return supplies the connection.",
+      "editorial_status": "Bahá’í interpretation and source comparison",
+      "sources": [
+        "gita47",
+        "gita48",
+        "kalki-text",
+        "hosts",
+        "return-saq"
+      ],
+      "category": "Hinduism",
+      "property": "Shoghi Effendi relates Bahá’u’lláh to the return of Krishna and uses the title “Tenth Avatar.” The Bahá’í understanding of return supplies the connection.",
+      "notes": "In Bhagavad Gītā 4:7–8, Krishna tells Arjuna that He manifests Himself when dharma declines, to protect the good and restore dharma from age to age. The Bhāgavata Purāṇa separately names a future appearance of Kalki and gives particulars of his birth. These passages give a recurring principle of divine intervention and a distinct account of an awaited avatar.\n\nShoghi Effendi applies the language of Krishna’s renewed manifestation and the Tenth Avatar to Bahá’u’lláh. In the Bahá’í reading, a new Manifestation can renew divine guidance in conditions of moral decline. Hindu readers can compare that interpretation with the descriptions and theological setting of the texts themselves."
+    },
+    {
+      "id": "shah-bahram",
+      "workbook_row": null,
+      "domain": "Prophetic",
+      "title": "Sháh-Bahrám and the renewal of the world",
+      "summary": "Shoghi Effendi identifies Bahá’u’lláh with the promised Sháh-Bahrám, whom he describes as appearing at the end of a long period of conflict and ushering in peace.",
+      "editorial_status": "Bahá’í interpretation and source comparison",
+      "sources": [
+        "pahlavi-bahram",
+        "avesta-renewal",
+        "hosts",
+        "bic-prophecy"
+      ],
+      "category": "Zoroastrianism",
+      "property": "Shoghi Effendi identifies Bahá’u’lláh with the promised Sháh-Bahrám, whom he describes as appearing at the end of a long period of conflict and ushering in peace.",
+      "notes": "A Middle Persian poem about Shāh Wahrām ī Warzāwand imagines the coming of a ruler associated with Iran’s restoration. Another Zoroastrian text, the Zamyād Yasht, describes the Saoshyant and a wider renewal of creation. These are distinct strands of expectation with their own settings. Shoghi Effendi names Sháh-Bahrám when recounting the Zoroastrian promise that Bahá’ís see fulfilled in Bahá’u’lláh.\n\nThe Bahá’í reading understands the victory over evil and the coming of peace through the renewing power of revelation. The Middle Persian poem gives the restoration a historical and political setting, and the Avestan vision describes a more comprehensive renewal. Both help explain the tradition’s language of expectation alongside the specific claim made in God Passes By."
+    },
+    {
+      "id": "bayan-promised-one",
+      "workbook_row": null,
+      "domain": "Prophetic",
+      "title": "The Promised One of the Bayán",
+      "summary": "The Báb made recognition of “Him Whom God shall make manifest” central to the Bayán. Bahá’ís identify that promised Manifestation with Bahá’u’lláh, who declared His mission in 1863.",
+      "editorial_status": "Bahá’í interpretation and source comparison",
+      "sources": [
+        "persian-bayan",
+        "bayan-promise",
+        "aqdas-bayan-notes",
+        "baha"
+      ],
+      "category": "Bábí Faith",
+      "property": "The Báb made recognition of “Him Whom God shall make manifest” central to the Bayán. Bahá’ís identify that promised Manifestation with Bahá’u’lláh, who declared His mission in 1863.",
+      "notes": "The Persian Bayán teaches that the Báb’s revelation prepares people for a further Manifestation. In His other writings, the Báb makes the test strikingly direct. Fidelity to the Bayán requires recognizing the Promised One when He appears, even if He changes the ordinances on which the community has come to rely.\n\nIn the Bahá’í account, Bahá’u’lláh’s declaration at Riḍván fulfilled that promise within the lifetime of many early Bábís. The promise is distinctive for the detail in which an earlier Messenger describes the responsibilities of His own followers toward the next. It gives progressive revelation a concrete historical instance, with the expectation preserved in the earlier community’s own scripture."
     },
     {
       "id": "r91",
@@ -1694,6 +1982,202 @@
     "no-clergy": {
       "title": "Universal House of Justice, Messages 2001–2022, §67.6",
       "url": "https://www.bahai.org/library/authoritative-texts/the-universal-house-of-justice/muhj-2001-2022/muhj-2001-2022.pdf#page=158"
+    },
+    "reason-site": {
+      "title": "Reason Together, David Yamartino’s public library",
+      "url": "https://reasontogether.com/"
+    },
+    "reason-eye": {
+      "title": "David Yamartino, The Second Coming, chapter 8",
+      "url": "https://bahai-library.com/pdf/y/yamartino_second_coming.pdf#page=41"
+    },
+    "reason-dates": {
+      "title": "David Yamartino, The Second Coming, chapter 14",
+      "url": "https://bahai-library.com/pdf/y/yamartino_second_coming.pdf#page=61"
+    },
+    "reason-hebrew": {
+      "title": "David Yamartino, The Second Coming, chapter 15",
+      "url": "https://bahai-library.com/pdf/y/yamartino_second_coming.pdf#page=67"
+    },
+    "reason-unsealed": {
+      "title": "David Yamartino, The Second Coming, chapter 16",
+      "url": "https://bahai-library.com/pdf/y/yamartino_second_coming.pdf#page=75"
+    },
+    "matt-elijah": {
+      "title": "Matthew 17:10–13, Elijah and John the Baptist",
+      "url": "https://www.biblegateway.com/passage/?search=Matthew%2017&version=KJV"
+    },
+    "john1": {
+      "title": "John 1:19–21, John the Baptist’s testimony",
+      "url": "https://www.biblegateway.com/passage/?search=John%201&version=KJV"
+    },
+    "malachi-elijah": {
+      "title": "Malachi 3:23–24 (4:5–6 in some Bibles)",
+      "url": "https://www.sefaria.org/Malachi.3.23-24?lang=bi"
+    },
+    "matt24": {
+      "title": "Matthew 24:15, 29–30, the signs of the coming",
+      "url": "https://www.biblegateway.com/passage/?search=Matthew%2024&version=KJV"
+    },
+    "iqan-clouds": {
+      "title": "Bahá’u’lláh, Kitáb-i-Íqán, on the clouds of heaven",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-iqan/4"
+    },
+    "iqan-lights": {
+      "title": "Bahá’u’lláh, Kitáb-i-Íqán, on the sun, moon, and stars",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-iqan/3"
+    },
+    "return-saq": {
+      "title": "‘Abdu’l-Bahá, Some Answered Questions, ch. 33, The Return of the Prophets",
+      "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/some-answered-questions/8"
+    },
+    "john16": {
+      "title": "John 16:12–15, the Spirit of Truth",
+      "url": "https://www.biblegateway.com/passage/?search=John%2016&version=KJV"
+    },
+    "john14": {
+      "title": "John 14:16–17, 26, the Advocate",
+      "url": "https://www.vatican.va/archive/ENG0839/_PXM.HTM"
+    },
+    "most-holy-tablet": {
+      "title": "Bahá’u’lláh, Lawḥ-i-Aqdas (The Most Holy Tablet)",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/tablets-bahaullah/3"
+    },
+    "catholic-advocate": {
+      "title": "Catechism of the Catholic Church, §§692–693",
+      "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_8/ii_the_name%2C_titles%2C_and_symbols_of_the_holy_spirit.index.html"
+    },
+    "daniel8": {
+      "title": "Daniel 8:13–14, the 2,300 evenings and mornings",
+      "url": "https://www.vatican.va/archive/ENG0839/_PST.HTM"
+    },
+    "daniel9": {
+      "title": "Daniel 9:24–27, the seventy weeks",
+      "url": "https://www.vatican.va/archive/ENG0839/_PSU.HTM"
+    },
+    "daniel12": {
+      "title": "Daniel 12:4–12, the sealed words and periods of time",
+      "url": "https://www.vatican.va/archive/ENG0839/_PSX.HTM"
+    },
+    "ezra7": {
+      "title": "Ezra 7:11–26, the decree of Artaxerxes",
+      "url": "https://www.sefaria.org/Ezra.7.11-26?lang=bi"
+    },
+    "saq-daniel": {
+      "title": "‘Abdu’l-Bahá, Some Answered Questions, ch. 10, Traditional Proofs",
+      "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/some-answered-questions/4"
+    },
+    "saq-revelation": {
+      "title": "‘Abdu’l-Bahá, Some Answered Questions, chs. 11–13, on Revelation",
+      "url": "https://www.bahai.org/library/authoritative-texts/abdul-baha/some-answered-questions/6"
+    },
+    "rev11": {
+      "title": "Revelation 11:1–3, the forty-two months and 1,260 days",
+      "url": "https://www.biblegateway.com/passage/?search=Revelation%2011&version=KJV"
+    },
+    "luke21": {
+      "title": "Luke 21:20–24, the times of the Gentiles",
+      "url": "https://www.biblegateway.com/passage/?search=Luke%2021&version=KJV"
+    },
+    "rev5": {
+      "title": "Revelation 5:1–10, the scroll and the Lamb",
+      "url": "https://www.biblegateway.com/passage/?search=Revelation%205&version=KJV"
+    },
+    "gp-unsealed": {
+      "title": "Shoghi Effendi, God Passes By, on Daniel and the Book of Certitude",
+      "url": "https://www.bahai.org/library/authoritative-texts/shoghi-effendi/god-passes-by/11"
+    },
+    "ezekiel43": {
+      "title": "Ezekiel 43:1–5, the glory and the eastern gate",
+      "url": "https://www.sefaria.org/Ezekiel.43.1-5?lang=bi"
+    },
+    "micah7": {
+      "title": "Micah 7:12–15 (King James Version)",
+      "url": "https://www.biblegateway.com/passage/?search=Micah%207%3A12-15&version=KJV"
+    },
+    "micah4": {
+      "title": "Micah 4:1–4, the peoples come to the mountain",
+      "url": "https://www.sefaria.org/Micah.4.1-4?lang=bi"
+    },
+    "isaiah35": {
+      "title": "Isaiah 35:1–2, the glory of Carmel and Sharon",
+      "url": "https://www.sefaria.org/Isaiah.35.1-2?lang=bi"
+    },
+    "carmel-tablet": {
+      "title": "Bahá’u’lláh, Lawḥ-i-Karmil (Tablet of Carmel)",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/tablets-bahaullah/2"
+    },
+    "carmel-seat": {
+      "title": "Universal House of Justice, 31 August 1987, on the World Centre",
+      "url": "https://www.bahai.org/library/authoritative-texts/the-universal-house-of-justice/messages/19870831_001/1"
+    },
+    "isaiah9": {
+      "title": "Isaiah 9:5–6 in Hebrew numbering (9:6–7 in many Christian Bibles)",
+      "url": "https://www.sefaria.org/Isaiah.9.5-6?lang=bi"
+    },
+    "isaiah2": {
+      "title": "Isaiah 2:2–4, from weapons to implements of cultivation",
+      "url": "https://www.sefaria.org/Isaiah.2.2-4?lang=bi"
+    },
+    "bab-qaim-text": {
+      "title": "The Báb, Dalá’il-i-Sab‘ih (The Seven Proofs), on the Qá’im",
+      "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/6"
+    },
+    "mufid": {
+      "title": "Al-Mufīd, Kitáb al-Irshád, on the signs of the Qá’im (I. K. A. Howard translation)",
+      "url": "https://www.shia-maktab.info/index.php/en/library/books/english?fid=93&format=raw&task=download#page=540"
+    },
+    "dawn-breakers-declaration": {
+      "title": "Nabíl, The Dawn-Breakers, chapter 3, The Declaration of the Báb’s Mission",
+      "url": "https://reference.bahai.org/en/t/nz/DB/db-22.html"
+    },
+    "quran-news": {
+      "title": "Qur’an 78 (An-Naba’), the Great News and the Day of Decision",
+      "url": "https://legacy.quran.com/78"
+    },
+    "bic-prophecy": {
+      "title": "Bahá’í International Community, Bahá’u’lláh, on prophetic titles",
+      "url": "https://www.bahai.org/library/other-literature/official-statements-commentaries/bahaullah/5"
+    },
+    "bukhari-jesus": {
+      "title": "Ṣaḥīḥ al-Bukhārī 3448, on the descent of Jesus",
+      "url": "https://en.tohed.com/hadith/bukhari/3448/"
+    },
+    "dn26": {
+      "title": "Dīgha Nikāya 26, Cakkavatti Sutta, on the future Buddha Metteyya",
+      "url": "https://suttacentral.net/dn26/en/sujato"
+    },
+    "gita47": {
+      "title": "Bhagavad Gītā 4:7, Krishna’s manifestation when dharma declines",
+      "url": "https://vedabase.io/en/library/bg/4/7/"
+    },
+    "gita48": {
+      "title": "Bhagavad Gītā 4:8, the restoration of dharma",
+      "url": "https://vedabase.io/en/library/bg/4/8/"
+    },
+    "kalki-text": {
+      "title": "Bhāgavata Purāṇa 12.2.18, the appearance of Kalki",
+      "url": "https://vedabase.io/en/library/sb/12/2/18/"
+    },
+    "pahlavi-bahram": {
+      "title": "On the Coming of Shāh Wahrām ī Warzāwand, Middle Persian poem and translation",
+      "url": "https://sites.uci.edu/sasanika/abar-madan-i-shah-wahram-i-warzawand/"
+    },
+    "avesta-renewal": {
+      "title": "Avesta, Zamyād Yasht 19.89–96, the Saoshyant and renewal",
+      "url": "https://www.avesta.org/ka/yt19sbe.htm"
+    },
+    "persian-bayan": {
+      "title": "The Báb, Selections from the Persian Bayán, on the next revelation",
+      "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/5"
+    },
+    "bayan-promise": {
+      "title": "The Báb, Selections from His Writings, on allegiance to the Promised One",
+      "url": "https://www.bahai.org/library/authoritative-texts/the-bab/selections-writings-bab/7"
+    },
+    "aqdas-bayan-notes": {
+      "title": "Kitáb-i-Aqdas, notes on Bahá’u’lláh and the Bayán",
+      "url": "https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-aqdas/17"
     }
   },
   "themes": [
@@ -1748,7 +2232,30 @@
         "r17",
         "r25",
         "r26",
-        "r35",
+        "r35"
+      ]
+    },
+    {
+      "id": "prophetic",
+      "title": "Prophetic fulfillment",
+      "description": "Read the promises in their own texts and follow how Bahá’ís understand their fulfillment in the Báb and Bahá’u’lláh. David Yamartino’s readings from Reason Together accompany interpretations from the Bahá’í writings.",
+      "entries": [
+        "christ-return",
+        "christ-clouds",
+        "spirit-of-truth",
+        "daniel-2300",
+        "revelation-1260",
+        "daniel-1290",
+        "book-unsealed",
+        "ezekiel-east-gate",
+        "mount-carmel",
+        "isaiah-peace",
+        "bab-qaim",
+        "islam-announcement",
+        "maitreya",
+        "krishna-kalki",
+        "shah-bahram",
+        "bayan-promised-one",
         "r91",
         "r92"
       ]
@@ -2692,6 +3199,195 @@
           "r14"
         ],
         "description": "The community’s response to transitions shows how the Covenant operates in history."
+      },
+      {
+        "topics": [
+          "christ-return",
+          "r25"
+        ],
+        "description": "The principle of spiritual return connects the missions of successive Manifestations."
+      },
+      {
+        "topics": [
+          "christ-return",
+          "r92"
+        ],
+        "description": "Both entries show how Bahá’ís read biblical language about spiritual life and return."
+      },
+      {
+        "topics": [
+          "christ-return",
+          "christ-clouds"
+        ],
+        "description": "Both readings explain how the Second Coming could be present before it was widely recognized."
+      },
+      {
+        "topics": [
+          "christ-return",
+          "spirit-of-truth"
+        ],
+        "description": "John’s promise of further teaching gives another way to examine the claim of Christ’s return."
+      },
+      {
+        "topics": [
+          "christ-clouds",
+          "book-unsealed"
+        ],
+        "description": "The Book of Certitude interprets the signs in Matthew and gives substance to the image of a sealed text opening."
+      },
+      {
+        "topics": [
+          "christ-clouds",
+          "daniel-2300"
+        ],
+        "description": "Matthew 24 includes both signs of the Son of Man and an explicit reference to Daniel."
+      },
+      {
+        "topics": [
+          "daniel-2300",
+          "r4"
+        ],
+        "description": "Millerite expectation and the Báb’s declaration converge on 1844 in different historical settings."
+      },
+      {
+        "topics": [
+          "daniel-2300",
+          "revelation-1260"
+        ],
+        "description": "The calculations of 2,300 years and 1260 AH point to the same founding year in the Bahá’í reading."
+      },
+      {
+        "topics": [
+          "revelation-1260",
+          "bab-qaim"
+        ],
+        "description": "The chronology concerns the year in which the Báb announced the mission that Bahá’ís identify with the Qá’im."
+      },
+      {
+        "topics": [
+          "revelation-1260",
+          "daniel-1290"
+        ],
+        "description": "The two numbers use different starting points and refer to the declarations of the Báb and Bahá’u’lláh."
+      },
+      {
+        "topics": [
+          "daniel-1290",
+          "r5"
+        ],
+        "description": "The reading points to the 1863 declaration in the Garden of Riḍván."
+      },
+      {
+        "topics": [
+          "book-unsealed",
+          "r54"
+        ],
+        "description": "The Book of Certitude gives readers a concrete case in which to investigate the meaning of prophecy."
+      },
+      {
+        "topics": [
+          "ezekiel-east-gate",
+          "r13"
+        ],
+        "description": "Yamartino’s reading turns on the two founders’ titles and their relationship."
+      },
+      {
+        "topics": [
+          "ezekiel-east-gate",
+          "mount-carmel"
+        ],
+        "description": "Both readings trace biblical images of divine glory to places in Bahá’u’lláh’s exile and ministry."
+      },
+      {
+        "topics": [
+          "mount-carmel",
+          "r7"
+        ],
+        "description": "The exile from Iran to ‘Akká explains the geographic setting of the Carmel reading."
+      },
+      {
+        "topics": [
+          "mount-carmel",
+          "r61"
+        ],
+        "description": "The Seat of the Universal House of Justice is among the Bahá’í institutions on Mount Carmel."
+      },
+      {
+        "topics": [
+          "mount-carmel",
+          "isaiah-peace"
+        ],
+        "description": "The prophetic images of pilgrimage, divine guidance, and peace are linked in Micah 4 and Isaiah 2."
+      },
+      {
+        "topics": [
+          "isaiah-peace",
+          "r15"
+        ],
+        "description": "The peace prophecy and the plan for collective security connect the advent of a Messenger with the work of nations."
+      },
+      {
+        "topics": [
+          "bab-qaim",
+          "bayan-promised-one"
+        ],
+        "description": "In the Bahá’í account, the Báb fulfills an earlier promise and prepares people for another Manifestation."
+      },
+      {
+        "topics": [
+          "islam-announcement",
+          "christ-return"
+        ],
+        "description": "Shoghi Effendi links Bahá’u’lláh with the expected return of Jesus in both traditions."
+      },
+      {
+        "topics": [
+          "islam-announcement",
+          "bab-qaim"
+        ],
+        "description": "The Bahá’í reading applies different Islamic expectations to the two founders."
+      },
+      {
+        "topics": [
+          "maitreya",
+          "r33"
+        ],
+        "description": "Shoghi Effendi’s description of Maitreya emphasizes universal fellowship."
+      },
+      {
+        "topics": [
+          "maitreya",
+          "krishna-kalki"
+        ],
+        "description": "Both texts describe divine or spiritual teaching appearing in changed conditions."
+      },
+      {
+        "topics": [
+          "krishna-kalki",
+          "christ-return"
+        ],
+        "description": "The Bahá’í principle of spiritual return informs both readings."
+      },
+      {
+        "topics": [
+          "shah-bahram",
+          "isaiah-peace"
+        ],
+        "description": "Both readings link the advent of a promised figure with a wider hope for peace."
+      },
+      {
+        "topics": [
+          "shah-bahram",
+          "maitreya"
+        ],
+        "description": "These distinct traditions connect a future figure with moral renewal."
+      },
+      {
+        "topics": [
+          "bayan-promised-one",
+          "r13"
+        ],
+        "description": "The Báb’s written promise gives a direct scriptural connection between the Twin Manifestations."
       }
     ]
   }

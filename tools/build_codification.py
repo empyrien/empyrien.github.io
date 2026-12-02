@@ -43,16 +43,19 @@ def table_row(entry):
     category = escape(entry["category"])
     notes_html = "".join(f"<p>{escape(paragraph)}</p>" for paragraph in note_paragraphs(entry))
     sources_html = references(entry)
-    row_label = f'Row {entry["workbook_row"]}'
-    if entry["workbook_row"] == guide["provenance"]["outline_row"]:
+    workbook_row = entry["workbook_row"]
+    row_label = f"Row {workbook_row}" if workbook_row is not None else ""
+    if workbook_row == guide["provenance"]["outline_row"]:
         row_label += " · outline"
+    origin = f'<small class="origin">{row_label}</small>' if row_label else ""
+    compact_context = " · ".join(filter(None, (domain, category, row_label)))
     title_link = link("#" + entry["id"], entry["title"])
     featured = ' class="featured-entry"' if entry["id"] in featured_ids else ""
     return f'''<tr id="{escape(entry["id"])}" data-domain="{domain}"{featured}>
   <td class="domain-col">{domain}</td>
-  <td class="category-col"><span class="small-screen domain-label">{domain}</span>{category}<small class="origin">{row_label}</small></td>
+  <td class="category-col"><span class="small-screen domain-label">{domain}</span>{category}{origin}</td>
   <th scope="row" class="property-col">
-    <small class="compact-context">{domain} · {category} · {row_label}</small>
+    <small class="compact-context">{compact_context}</small>
     <span class="topic">{title_link}</span><span class="statement">{escape(entry["property"])}</span>
     <div class="small-screen expanded-notes">{notes_html}</div>
     <details class="small-screen mobile-details"><summary>References</summary><div>{sources_html}</div></details>
@@ -148,19 +151,34 @@ html = f'''<!doctype html>
   </div>
   <section id="graph-view" aria-labelledby="graph-title" tabindex="-1" hidden>
     <div class="graph-toolbar">
-      <div><h2 id="graph-title">Explore the connections</h2><p>Choose a topic or follow one of its connections.</p></div>
+      <div><h2 id="graph-title">Explore the connections</h2><p>Select a dot to preview its topic. Zoom in and drag to move around.</p></div>
       <div class="control"><label for="graph-topic">Focus topic</label><select id="graph-topic">{graph_options}</select></div>
     </div>
-    <div class="graph-map" id="graph-map">
-      <canvas id="graph-lines" aria-hidden="true"></canvas>
+    <div class="graph-layout">
+      <div class="graph-figure">
+        <div class="graph-map" id="graph-map" aria-label="Topic network">
+          <canvas id="graph-lines" aria-hidden="true"></canvas>
+          <div id="graph-nodes" role="group" aria-label="Topics. Use arrow keys to move between dots."></div>
+        </div>
+        <div class="graph-zoom" role="group" aria-label="Graph zoom">
+          <button type="button" id="graph-zoom-out" aria-label="Zoom out">−</button>
+          <button type="button" id="graph-zoom-in" aria-label="Zoom in">+</button>
+          <button type="button" id="graph-fit">Fit all topics</button>
+        </div>
+      </div>
       <article class="graph-focus" id="graph-focus" aria-labelledby="graph-focus-title">
-        <p class="graph-theme" id="graph-theme"></p>
-        <h3 id="graph-focus-title" tabindex="-1"></h3>
-        <p id="graph-summary"></p>
+        <div aria-live="polite" aria-atomic="true">
+          <p class="graph-theme" id="graph-theme"></p>
+          <h3 id="graph-focus-title"></h3>
+          <p id="graph-summary"></p>
+        </div>
         <a id="graph-read" href="#directory">Read the full entry</a>
+        <details class="graph-connections">
+          <summary id="graph-connection-count">Direct connections</summary>
+          <ul id="graph-connections"></ul>
+        </details>
       </article>
-      <ul id="graph-left" class="graph-branches graph-left" aria-label="Related topics"></ul>
-      <ul id="graph-right" class="graph-branches graph-right" aria-label="More related topics"></ul>
+      <ul id="graph-legend" aria-label="Theme colors"></ul>
     </div>
     <script id="graph-data" type="application/json">{graph_data}</script>
   </section>
@@ -194,7 +212,8 @@ for theme in themes:
         citations = ' · '.join(f'[{md_cell(sources[source]["title"])}][{source}]' for source in row["sources"])
         prop = f'**{md_cell(row["title"])}.** {md_cell(row["property"])}'
         notes = "<br><br>".join(md_cell(paragraph) for paragraph in note_paragraphs(row))
-        cells = [str(row["workbook_row"]), md_cell(row["domain"]), md_cell(row["category"]),
+        workbook_row = "" if row["workbook_row"] is None else str(row["workbook_row"])
+        cells = [workbook_row, md_cell(row["domain"]), md_cell(row["category"]),
                  prop, notes, citations]
         md.append('| ' + ' | '.join(cells) + ' |')
 md += ['', guide["provenance"]["scope"], '']
