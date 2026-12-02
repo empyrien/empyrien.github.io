@@ -12,7 +12,7 @@
   ],
   "redirects": [
     {
-      "source": "/principles",
+      "source": "/principles/",
       "destination": "/codification/",
       "permanent": true
     }
