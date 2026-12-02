@@ -7,17 +7,16 @@ ROOT = Path(__file__).resolve().parents[1] / "holding" / "codification"
 guide = json.loads((ROOT / "guide.json").read_text())
 entries = guide["entries"]
 sources = guide["sources"]
+themes = guide["themes"]
+highlights = guide["highlights"]
+entry_by_id = {entry["id"]: entry for entry in entries}
+featured_ids = {item["entry"] for item in highlights}
 columns = ("Domain", "Category", "Property", "Notes", "References")
 domains = list(dict.fromkeys(row["domain"] for row in entries))
-assert len({row["id"] for row in entries}) == len(entries), "Row IDs must be unique"
+assert len(entry_by_id) == len(entries), "Row IDs must be unique"
 assert all(row["sources"] and row["property"] and row["notes"].strip() for row in entries)
-starting_points = (
-    ("r16", "Merit and service"),
-    ("r62", "Constructive disagreement"),
-    ("r25", "Progressive revelation"),
-    ("r32", "Science and religion"),
-    ("economic-justice", "Economic justice"),
-)
+assert [key for theme in themes for key in theme["entries"]] == list(entry_by_id)
+assert featured_ids <= entry_by_id.keys()
 
 
 def link(url, title):
@@ -48,7 +47,8 @@ def table_row(entry):
     if entry["workbook_row"] == guide["provenance"]["outline_row"]:
         row_label += " · outline"
     title_link = link("#" + entry["id"], entry["title"])
-    return f'''<tr id="{escape(entry["id"])}" data-domain="{domain}">
+    featured = ' class="featured-entry"' if entry["id"] in featured_ids else ""
+    return f'''<tr id="{escape(entry["id"])}" data-domain="{domain}"{featured}>
   <td class="domain-col">{domain}</td>
   <td class="category-col"><span class="small-screen domain-label">{domain}</span>{category}<small class="origin">{row_label}</small></td>
   <th scope="row" class="property-col">
@@ -62,12 +62,36 @@ def table_row(entry):
 </tr>'''
 
 
+def table_group(theme):
+    slug = escape(theme["id"])
+    heading = escape(theme["title"])
+    description = escape(theme["description"])
+    rows = "\n".join(table_row(entry_by_id[key]) for key in theme["entries"])
+    return f'''<tbody data-theme="{slug}">
+  <tr class="theme-row" id="theme-{slug}"><th colspan="5" scope="rowgroup">
+    <h3>{heading}</h3><p>{description}</p>
+  </th></tr>
+{rows}
+</tbody>'''
+
+
+def topic_options(theme):
+    options = "".join(f'<option value="{escape(key)}">{escape(entry_by_id[key]["title"])}</option>'
+                      for key in theme["entries"])
+    return f'<optgroup label="{escape(theme["title"])}">{options}</optgroup>'
+
+
 base = guide["canonical_url"]
 title = escape(guide["title"])
-table_rows = "\n".join(table_row(row) for row in entries)
-start_links = "".join(f'<li>{link("#" + entry_id, label)}</li>'
-                      for entry_id, label in starting_points)
+table_groups = "\n".join(table_group(theme) for theme in themes)
+highlight_cards = "\n".join(
+    f'<li><a href="#{escape(item["entry"])}"><strong>{escape(item["question"])}</strong>'
+    f'<span>{escape(item["description"])}</span></a></li>' for item in highlights
+)
+theme_links = "".join(f'<li>{link("#theme-" + theme["id"], theme["title"])}</li>' for theme in themes)
 domain_options = "".join(f'<option>{escape(name)}</option>' for name in domains)
+graph_options = "".join(topic_options(theme) for theme in themes)
+graph_data = json.dumps(guide["graph"], ensure_ascii=False).replace("<", r"\u003c")
 classes = ("domain-col", "category-col", "property-col", "note-col", "ref-col")
 table_head = "".join(f'<th scope="col" class="{css_class}">{title}</th>'
                      for css_class, title in zip(classes, columns))
@@ -89,12 +113,23 @@ html = f'''<!doctype html>
   <script src="index.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#directory">Skip to table</a>
+<a class="skip" href="#directory">Skip to entries</a>
 <header><a class="brand" href="/">Empyrien</a><nav aria-label="Explore Empyrien"><a href="/journey/">The Journey</a><a href="/wordofgod/">Research</a></nav></header>
 <main id="main">
   <h1>{title}</h1>
-  <p class="intro">What distinguishes the Bahá’í Faith? This workbook-based guide explores the teachings and institutions Bahá’u’lláh brought, the long-standing problems they address, and what they can look like in practice today.</p>
-  <nav class="starting-points" aria-label="Suggested starting points"><ul>{start_links}</ul></nav>
+  <p class="intro">What does the Bahá’í Faith offer a world struggling to live and act together? Explore its teachings, the problems they address, and how they connect.</p>
+  <div id="view-toggle" class="view-toggle" role="group" aria-label="View mode" hidden>
+    <button type="button" data-view="table" aria-controls="table-view" aria-pressed="true">Reading guide</button>
+    <button type="button" data-view="graph" aria-controls="graph-view" aria-pressed="false">Relationship graph</button>
+  </div>
+  <div id="table-view">
+  <section class="highlights" aria-labelledby="highlights-title">
+    <h2 id="highlights-title">Questions that matter now</h2>
+    <ul>{highlight_cards}</ul>
+  </section>
+  <section class="reading" aria-labelledby="reading-title">
+    <h2 id="reading-title">Read by theme</h2>
+    <nav class="theme-links" aria-label="Reading themes"><ul>{theme_links}</ul></nav>
   <div class="toolbar">
     <div id="filters" hidden>
       <div class="control"><label for="query">Search</label><input id="query" type="search" autocomplete="off" placeholder="Search the table"></div>
@@ -103,17 +138,35 @@ html = f'''<!doctype html>
     <p class="formats">Download <a href="brief.md">Markdown</a> <span aria-hidden="true">/</span> <a href="guide.json">JSON</a></p>
   </div>
   <div class="table-heading"><p id="count" role="status">{len(entries)} entries</p><a href="#edition">Edition note</a></div>
-  <table id="directory" tabindex="-1"><caption class="visually-hidden">{title}. Entries in workbook order.</caption>
+  <table id="directory" tabindex="-1"><caption class="visually-hidden">{title}. Entries grouped by theme.</caption>
     <colgroup>{''.join(f'<col class="{c}">' for c in classes)}</colgroup>
     <thead><tr>{table_head}</tr></thead>
-    <tbody>
-{table_rows}
-    </tbody>
+{table_groups}
   </table>
   <p id="no-results" hidden>No entries match. <button type="button" id="clear">Clear filters</button></p>
+  </section>
+  </div>
+  <section id="graph-view" aria-labelledby="graph-title" tabindex="-1" hidden>
+    <div class="graph-toolbar">
+      <div><h2 id="graph-title">Explore the connections</h2><p>Choose a topic or follow one of its connections.</p></div>
+      <div class="control"><label for="graph-topic">Focus topic</label><select id="graph-topic">{graph_options}</select></div>
+    </div>
+    <div class="graph-map" id="graph-map">
+      <canvas id="graph-lines" aria-hidden="true"></canvas>
+      <article class="graph-focus" id="graph-focus" aria-labelledby="graph-focus-title">
+        <p class="graph-theme" id="graph-theme"></p>
+        <h3 id="graph-focus-title" tabindex="-1"></h3>
+        <p id="graph-summary"></p>
+        <a id="graph-read" href="#directory">Read the full entry</a>
+      </article>
+      <ul id="graph-left" class="graph-branches graph-left" aria-label="Related topics"></ul>
+      <ul id="graph-right" class="graph-branches graph-right" aria-label="More related topics"></ul>
+    </div>
+    <script id="graph-data" type="application/json">{graph_data}</script>
+  </section>
   <div id="edition">
     <p><strong>Edition note.</strong> {escape(guide["provenance"]["scope"])}</p>
-    <p>The Notes column contains Empyrien’s editorial analysis and illustrative applications. References link to the Bahá’í writings, institutional guidance, and other sources used for each entry.</p>
+    <p>The notes and graph reflect Empyrien’s reading of the sources. References link to the Bahá’í writings, institutional guidance, and other sources used for each entry.</p>
   </div>
 </main>
 <footer><a href="/">Empyrien</a><a href="#main">Back to top ↑</a></footer>
@@ -128,16 +181,22 @@ def md_cell(value):
 
 
 md = [f'# {guide["title"]}', '', guide["attribution"], '',
-      f'[Web table]({base}) · [JSON]({base}guide.json)', '',
-      '| Workbook row | ' + ' | '.join(columns) + ' |',
-      '| --- | --- | --- | --- | --- | --- |']
-for row in entries:
-    citations = ' · '.join(f'[{md_cell(sources[key]["title"])}][{key}]' for key in row["sources"])
-    prop = f'**{md_cell(row["title"])}.** {md_cell(row["property"])}'
-    notes = "<br><br>".join(md_cell(paragraph) for paragraph in note_paragraphs(row))
-    cells = [str(row["workbook_row"]), md_cell(row["domain"]), md_cell(row["category"]),
-             prop, notes, citations]
-    md.append('| ' + ' | '.join(cells) + ' |')
+      f'[Reading guide]({base}) · [Relationship graph]({base}?view=graph) · [JSON]({base}guide.json)', '',
+      '## Questions that matter now', '']
+for item in highlights:
+    md.append(f'- [{item["question"]}]({base}#{item["entry"]}) {item["description"]}')
+for theme in themes:
+    md += ['', f'## {theme["title"]}', '', theme["description"], '',
+           '| Workbook row | ' + ' | '.join(columns) + ' |',
+           '| --- | --- | --- | --- | --- | --- |']
+    for key in theme["entries"]:
+        row = entry_by_id[key]
+        citations = ' · '.join(f'[{md_cell(sources[source]["title"])}][{source}]' for source in row["sources"])
+        prop = f'**{md_cell(row["title"])}.** {md_cell(row["property"])}'
+        notes = "<br><br>".join(md_cell(paragraph) for paragraph in note_paragraphs(row))
+        cells = [str(row["workbook_row"]), md_cell(row["domain"]), md_cell(row["category"]),
+                 prop, notes, citations]
+        md.append('| ' + ' | '.join(cells) + ' |')
 md += ['', guide["provenance"]["scope"], '']
 for key, source in sources.items():
     md.append(f'[{key}]: {source["url"]}')
