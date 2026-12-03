@@ -113,7 +113,8 @@ html = f'''<!doctype html>
   <meta property="og:title" content="{title}">
   <meta property="og:url" content="{base}">
   <link rel="stylesheet" href="index.css">
-  <script src="index.js" defer></script>
+  <link rel="stylesheet" href="graph.css">
+  <script type="module" src="index.js"></script>
 </head>
 <body>
 <a class="skip" href="#directory">Skip to entries</a>
@@ -150,35 +151,41 @@ html = f'''<!doctype html>
   </section>
   </div>
   <section id="graph-view" aria-labelledby="graph-title" tabindex="-1" hidden>
-    <div class="graph-toolbar">
-      <div><h2 id="graph-title">Explore the connections</h2><p>Select a dot to preview its topic. Zoom in and drag to move around.</p></div>
-      <div class="control"><label for="graph-topic">Focus topic</label><select id="graph-topic">{graph_options}</select></div>
+    <div class="graph-bar">
+      <a id="graph-exit" href="./" aria-label="Return to reading guide"><span aria-hidden="true">←</span> <span>Reading guide</span></a>
+      <div class="graph-heading"><h2 id="graph-title">Relationship graph</h2>
+        <p>{len(entries)} topics <span aria-hidden="true">·</span> {len(guide["graph"]["relationships"])} connections</p></div>
+      <div class="graph-picker"><label for="graph-topic"><span class="picker-long">Choose a topic</span><span class="picker-short">Topics</span><span aria-hidden="true">⌄</span></label>
+        <select id="graph-topic" aria-label="Choose a topic"><option value="">All topics</option>{graph_options}</select></div>
     </div>
-    <div class="graph-layout">
-      <div class="graph-figure">
-        <div class="graph-map" id="graph-map" aria-label="Topic network">
-          <canvas id="graph-lines" aria-hidden="true"></canvas>
-          <div id="graph-nodes" role="group" aria-label="Topics. Use arrow keys to move between dots."></div>
-        </div>
-        <div class="graph-zoom" role="group" aria-label="Graph zoom">
-          <button type="button" id="graph-zoom-out" aria-label="Zoom out">−</button>
-          <button type="button" id="graph-zoom-in" aria-label="Zoom in">+</button>
-          <button type="button" id="graph-fit">Fit all topics</button>
-        </div>
+    <div class="graph-workspace">
+      <div class="graph-map" id="graph-map" role="group" aria-label="Topic network">
+        <canvas id="graph-lines" aria-hidden="true"></canvas>
+        <div id="graph-themes" role="group" aria-label="Zoom to a theme"></div>
+        <div id="graph-nodes" role="group" aria-label="Topics. Use the arrow keys to explore, then Enter to select."></div>
+        <div id="graph-tooltip" aria-hidden="true" hidden><small></small><strong></strong></div>
       </div>
-      <article class="graph-focus" id="graph-focus" aria-labelledby="graph-focus-title">
-        <div aria-live="polite" aria-atomic="true">
-          <p class="graph-theme" id="graph-theme"></p>
-          <h3 id="graph-focus-title"></h3>
-          <p id="graph-summary"></p>
+      <article class="graph-focus" id="graph-focus" aria-labelledby="graph-focus-title" hidden>
+        <div class="graph-focus-body">
+          <div aria-live="polite" aria-atomic="true">
+            <p id="graph-theme"></p><h3 id="graph-focus-title" tabindex="-1"></h3><p id="graph-summary"></p>
+          </div>
+          <a id="graph-read" href="#directory">Read the full entry <span aria-hidden="true">↗</span></a>
+          <details class="graph-connections">
+            <summary id="graph-connection-count">Direct connections</summary>
+            <ul id="graph-connections"></ul>
+          </details>
         </div>
-        <a id="graph-read" href="#directory">Read the full entry</a>
-        <details class="graph-connections">
-          <summary id="graph-connection-count">Direct connections</summary>
-          <ul id="graph-connections"></ul>
-        </details>
       </article>
-      <ul id="graph-legend" aria-label="Theme colors"></ul>
+    </div>
+    <div class="graph-controls">
+      <p class="graph-hint"><span class="pointer-hint">Hover to see a title · Click to explore · Scroll to zoom</span><span class="touch-hint">Tap to explore · Pinch to zoom</span></p>
+      <div class="graph-zoom" role="group" aria-label="Map controls">
+        <button type="button" id="graph-fit" title="Fit all topics">Overview</button>
+        <button type="button" id="graph-zoom-out" aria-label="Zoom out">−</button>
+        <output id="graph-scale" aria-label="Map zoom">100%</output>
+        <button type="button" id="graph-zoom-in" aria-label="Zoom in">+</button>
+      </div>
     </div>
     <script id="graph-data" type="application/json">{graph_data}</script>
   </section>
