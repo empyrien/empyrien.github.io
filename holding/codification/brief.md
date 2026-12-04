@@ -4,17 +4,6 @@ Empyrien’s independent reading of the workbook and the Bahá’í sources. The
 
 [Reading guide](https://www.empyrien.com/codification/) · [Relationship graph](https://www.empyrien.com/codification/?view=graph) · [JSON](https://www.empyrien.com/codification/guide.json)
 
-## Questions that matter now
-
-- [How can we live together across deep differences?](https://www.empyrien.com/codification/#r27) Human oneness makes diversity a source of insight and gives belonging practical consequences.
-- [Can we disagree without breaking into camps?](https://www.empyrien.com/codification/#r62) Consultation lets dissent improve a decision and gives a group a way to act and learn together.
-- [How can leadership reward service?](https://www.empyrien.com/codification/#r16) A secret ballot without campaigning asks voters to look for proven capacity and character.
-- [What does equality ask of society?](https://www.empyrien.com/codification/#r30) Equal human capacity has consequences for who learns, who leads, and how care is shared.
-- [What makes prosperity just?](https://www.empyrien.com/codification/#economic-justice) Economic choices are judged by whose needs they meet and whose ability to contribute they develop.
-- [How can nations make peace durable?](https://www.empyrien.com/codification/#r15) Collective security and world federation give countries a practical basis for keeping common commitments.
-- [Can faith and evidence work together?](https://www.empyrien.com/codification/#r32) Science can test what works. Spiritual principles help people ask whom a decision serves.
-- [What connects the world’s religions?](https://www.empyrien.com/codification/#r25) Progressive revelation gives their diversity a shared origin and takes their historical differences seriously.
-
 ## A world we share
 
 Human oneness changes what we owe one another, from education and economic life to the way nations keep the peace.

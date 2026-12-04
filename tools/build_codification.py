@@ -87,10 +87,6 @@ def topic_options(theme):
 base = guide["canonical_url"]
 title = escape(guide["title"])
 table_groups = "\n".join(table_group(theme) for theme in themes)
-highlight_cards = "\n".join(
-    f'<li><a href="#{escape(item["entry"])}"><strong>{escape(item["question"])}</strong>'
-    f'<span>{escape(item["description"])}</span></a></li>' for item in highlights
-)
 theme_links = "".join(f'<li>{link("#theme-" + theme["id"], theme["title"])}</li>' for theme in themes)
 domain_options = "".join(f'<option>{escape(name)}</option>' for name in domains)
 graph_options = "".join(topic_options(theme) for theme in themes)
@@ -127,10 +123,6 @@ html = f'''<!doctype html>
     <button type="button" data-view="graph" aria-controls="graph-view" aria-pressed="false">Relationship graph</button>
   </div>
   <div id="table-view">
-  <section class="highlights" aria-labelledby="highlights-title">
-    <h2 id="highlights-title">Questions that matter now</h2>
-    <ul>{highlight_cards}</ul>
-  </section>
   <section class="reading" aria-labelledby="reading-title">
     <h2 id="reading-title">Read by theme</h2>
     <nav class="theme-links" aria-label="Reading themes"><ul>{theme_links}</ul></nav>
@@ -206,10 +198,7 @@ def md_cell(value):
 
 
 md = [f'# {guide["title"]}', '', guide["attribution"], '',
-      f'[Reading guide]({base}) · [Relationship graph]({base}?view=graph) · [JSON]({base}guide.json)', '',
-      '## Questions that matter now', '']
-for item in highlights:
-    md.append(f'- [{item["question"]}]({base}#{item["entry"]}) {item["description"]}')
+      f'[Reading guide]({base}) · [Relationship graph]({base}?view=graph) · [JSON]({base}guide.json)']
 for theme in themes:
     md += ['', f'## {theme["title"]}', '', theme["description"], '',
            '| Workbook row | ' + ' | '.join(columns) + ' |',
