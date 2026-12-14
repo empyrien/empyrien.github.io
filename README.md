@@ -1,6 +1,8 @@
 # empyrien.com
 
-The custom domain serves the homepage, [The Journey](https://www.empyrien.com/journey/) and [Codification](https://www.empyrien.com/codification/) from `holding/`. The [Word of God research archive](https://www.empyrien.com/wordofgod/) publishes from its [own repository](https://github.com/empyrien/wordofgod). The older GitHub Pages site uses the top-level directories documented below.
+The custom domain serves the homepage, [The Journey](https://www.empyrien.com/journey/), [Codification](https://www.empyrien.com/codification/) and the [Visual Gallery](https://www.empyrien.com/gallery/) from `holding/`. The [Word of God research archive](https://www.empyrien.com/wordofgod/) publishes from its [own repository](https://github.com/empyrien/wordofgod). The older GitHub Pages site uses the top-level directories documented below.
+
+The Visual Gallery opens on *The Sphere*. Its five readings, citations and no-script text live in `holding/gallery/index.html`. The artwork is drawn locally by `sphere.js`. Each reading has a shareable fragment, such as [the rose](https://www.empyrien.com/gallery/#rose). Keep the order of the readings, lights and path links in sync. The route is an editorial illustration. Preserve the distinction between quotation and paraphrase when adding work.
 
 The Codification edition is in `holding/codification/guide.json`. Edit its entries and run `python3 tools/build_codification.py` to regenerate the public HTML and Markdown tables. Commit all three formats together.
 
