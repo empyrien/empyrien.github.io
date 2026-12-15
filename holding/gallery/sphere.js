@@ -11,11 +11,25 @@
   let active = 0, yaw = 0, pitch = 0, width = 0, radius = 0, frame = 0, drag, motion
   const point = (x,y,z) => ({x,y,z})
 
+  // Each reading has its own view. These differences are purely illustrative.
+  const arcIndex = Number($(".night").dataset.arc)
+  const [incline, bend, bias] = [
+    [0,.83,0], [.16,.09,.83], [-.17,.89,-.09], [.08,-.83,0],
+    [-.18,.11,-.88], [.18,.98,-.08], [-.07,-.94,-.12]
+  ][arcIndex]
+  const [lit, middle, shade, haze] = {
+    jade:["#197268","#0b4446","#0a2932","#2abda826"],
+    blue:["#326d9a","#143e68","#122640","#50a9fd35"],
+    amber:["#a6602c","#633825","#2f212c","#f4af6033"],
+    plum:["#8a5677","#502e54","#24263d","#e49cd334"]
+  }[$(".night").dataset.colour]
+
   // Two antipodal endpoints. The curve in between stays on the unit sphere.
   function trail(t) {
-    const a = Math.PI*t, twist = .83*sin(2*a)
+    const a = Math.PI*t, twist = bend*sin(2*a)+bias
     const along = cos(a), across = sin(a)*sin(twist)
-    return point(-.64*along - .7683749*across, .7683749*along - .64*across, sin(a)*cos(twist))
+    const u = Math.cos(2.265295 + incline), v = Math.sin(2.265295 + incline)
+    return point(u*along - v*across, v*along + u*across, sin(a)*cos(twist))
   }
   const anchors = lights.map((_,i) => trail(i/4))
   const curve = (n,fn) => Array.from({length:n+1},(_,i) => fn(i/n))
@@ -106,7 +120,7 @@
     }
     // Backlighting, engraved outer scales and two tilted orbital rings.
     const halo=ctx.createRadialGradient(0,0,.76*r,0,0,1.29*r)
-    halo.addColorStop(0,"#0c403900");halo.addColorStop(.44,"#2abda826");halo.addColorStop(1,"#0c403900")
+    halo.addColorStop(0,"#0c403900");halo.addColorStop(.44,haze);halo.addColorStop(1,"#0c403900")
     ctx.fillStyle=halo;ctx.fillRect(-half,-half,width,width)
     ring(r*1.12,"#e5d6a948",.62)
     ring(r*1.062,"#cce8cc53",.55)
@@ -122,7 +136,7 @@
     }
     orbit(Math.PI,"#f7da9c76")
     const fill=ctx.createRadialGradient(-r*.48,r*.6,.02*r,-r*.19,r*.18,r*1.27)
-    fill.addColorStop(0,"#197268");fill.addColorStop(.43,"#0b4446");fill.addColorStop(.76,"#0a2932");fill.addColorStop(1,"#041924")
+    fill.addColorStop(0,lit);fill.addColorStop(.43,middle);fill.addColorStop(.76,shade);fill.addColorStop(1,"#041924")
     ctx.fillStyle=fill;circle(0,0,r);ctx.fill()
     ctx.save();ctx.clip()
     mist(r*.56,-r*.88,.97*r,"#ecbb644c")
@@ -230,7 +244,7 @@
   })
   $("#reset").onclick=()=>turn(0,0)
 
-  const captions=["Follow the path","The rose","The lamp","What returns?","Christ’s words","See both answers","Start again"]
+  const captions=["Follow the path", ...lights.slice(1).map(l=>l.textContent), "Both poles", "Start again"]
   function show(index,move=false) {
     active=index
     views.forEach((v,i)=>{v.hidden=i!==index})
@@ -241,6 +255,7 @@
     lights.forEach((l,i)=>l.setAttribute("aria-pressed",String(i+1===index)))
     $(".previous").hidden=$(".overview").hidden=index===0
     $(".next span").textContent=captions[index]
+    $(".night").classList.toggle("inside",index!==0)
     focusPoint()
     if(move && window.scrollY>0) window.scrollTo(0,0)
   }
@@ -271,10 +286,60 @@
     catch { note.textContent=url }
     messageTimer=setTimeout(()=>{note.textContent=""},3900)
   }
+  // With JavaScript off the same directory is a regular list of links.
+  function readingMenu() {
+    const drawer = document.createElement("dialog")
+    if(!drawer.showModal) return
+    const open=$(".open-readings"), items=all(".catalogue a"), search=$(".filter input")
+    const normalize=s=>s.normalize("NFKD").replace(/[\u0300-\u036f’‘'‑-]/g,"").toLowerCase()
+    const keys=items.map(a=>normalize(a.textContent+" "+a.dataset.books))
+    drawer.setAttribute("aria-labelledby","catalogue-title")
+    drawer.id="reader-menu"
+    document.body.append(drawer)
+    drawer.append($("#readings"))
+    open.setAttribute("aria-haspopup","dialog")
+    open.setAttribute("aria-controls",drawer.id)
+    const filter=()=>{
+      const words=normalize(search.value).trim().split(/\s+/)
+      items.forEach((a,i)=>a.hidden=!words.every(w=>keys[i].includes(w)))
+      $(".empty").hidden=items.some(a=>!a.hidden)
+      drawer.scrollTop=0
+    }
+    search.addEventListener("input",filter)
+    search.addEventListener("keydown",event=>{
+      if(event.key==="Escape"){event.preventDefault();drawer.close();return}
+      if(event.key==="Enter"){
+        const visible=items.filter(a=>!a.hidden)
+        if(visible.length===1) visible[0].click()
+      }
+    })
+    function launch() {
+      if(drawer.open) return
+      search.value="";filter()
+      drawer.showModal()
+      if(matchMedia("(pointer:fine)").matches) search.focus({preventScroll:true})
+      drawer.scrollTop=0
+    }
+    open.addEventListener("click",event=>{
+      if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey) return
+      event.preventDefault();launch()
+    })
+    $(".close").onclick=()=>drawer.close()
+    drawer.addEventListener("click",e=>{if(e.target===drawer)drawer.close()})
+    drawer.addEventListener("close",()=>{
+      if(location.hash==="#readings")history.replaceState(null,"",location.pathname+location.search)
+      open.focus({preventScroll:true})
+    })
+    window.addEventListener("hashchange",()=>{
+      if(location.hash==="#readings") launch()
+      else if(drawer.open)drawer.close()
+    })
+    if(location.hash==="#readings") launch()
+  }
   if(!ctx || !window.ResizeObserver) return
   all(".js").forEach(el=>el.classList.remove("js"))
   document.documentElement.classList.add("ready")
-  show(0);fromHash(false)
+  show(0);fromHash(false);readingMenu()
   new ResizeObserver(resize).observe($(".stage"))
   new ResizeObserver(skyArt).observe($(".night"))
 })()

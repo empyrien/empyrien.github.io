@@ -2,7 +2,15 @@
 
 The custom domain serves the homepage, [The Journey](https://www.empyrien.com/journey/), [Codification](https://www.empyrien.com/codification/) and the [Visual Gallery](https://www.empyrien.com/gallery/) from `holding/`. The [Word of God research archive](https://www.empyrien.com/wordofgod/) publishes from its [own repository](https://github.com/empyrien/wordofgod). The older GitHub Pages site uses the top-level directories documented below.
 
-The Visual Gallery opens on *The Sphere*. Its five readings, citations and no-script text live in `holding/gallery/index.html`. The artwork is drawn locally by `sphere.js`. Each reading has a shareable fragment, such as [the rose](https://www.empyrien.com/gallery/#rose). Keep the order of the readings, lights and path links in sync. The route is an editorial illustration. Preserve the distinction between quotation and paraphrase when adding work.
+## Visual Gallery
+
+*The Sphere* is the first interactive diagram. [Choose a reading](https://www.empyrien.com/gallery/#readings) opens its searchable directory. The original [John and Elijah](https://www.empyrien.com/gallery/) reading keeps its published links. Other readings have standalone URLs such as [the watchman](https://www.empyrien.com/gallery/sphere/watchman/). Each point has its own fragment, such as [the eclipse](https://www.empyrien.com/gallery/sphere/choice/#eclipse).
+
+Edit the reading files in `tools/gallery/` and run `python3 tools/build_gallery.py`. The generator writes each page and updates the sitemap. The original annotated reading has its own HTML sections. Each additional JSON entry contains an opening question, five steps with source links, a comparison and an editorial note. Keep nine-digit reference IDs as strings, including initial zeros. Keep quotation, paraphrase and editorial connections distinct. Verify links against the original-language and English editions.
+
+Add new readings to the order and colour lists in the generator. Include a 1200 × 630 JPEG named `sphere.jpg` in each reading directory and update the count in the homepage copy. All pages use `holding/gallery/sphere.js` and `gallery.css`. The route and colour are illustrative. In a browser without scripts, the passages and directory remain available as ordinary HTML.
+
+## Codification
 
 The Codification edition is in `holding/codification/guide.json`. Edit its entries and run `python3 tools/build_codification.py` to regenerate the public HTML and Markdown tables. Commit all three formats together.
 
