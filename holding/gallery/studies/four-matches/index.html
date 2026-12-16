@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#061719">
+  <title>Where the Numbers Line Up · Visual Gallery · Empyrien</title>
+  <meta name="description" content="Compare proposed abjad matches in four settings. Change a spelling or source reading to see which equalities hold.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://www.empyrien.com/gallery/studies/four-matches/">
+  <meta property="og:title" content="Where the Numbers Line Up · Empyrien">
+  <meta property="og:description" content="Compare proposed abjad matches in four settings. Change a spelling or source reading to see which equalities hold.">
+  <meta property="og:url" content="https://www.empyrien.com/gallery/studies/four-matches/">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="../studies.css">
+  <link rel="stylesheet" href="study.css">
+  <script src="study.js" defer></script>
+</head>
+<body class="four-matches">
+  <a class="skip" href="#study">Skip to the diagram</a>
+  <header class="study-bar wrap">
+    <a class="brand" href="/" aria-label="Empyrien home"><span aria-hidden="true">✦</span> Empyrien</a>
+    <a class="collection" href="/gallery/">Visual Gallery</a>
+    <a class="back" href="/gallery/#diagrams"><span aria-hidden="true">← </span>All diagrams</a>
+  </header>
+  <main class="wrap">
+    <header class="study-intro">
+      <p class="eyebrow">Arabic and Persian readings</p>
+      <h1>Where the Numbers Line Up</h1>
+      <p class="lede">Compare proposed abjad matches in four settings. Change a spelling or source reading to see which equalities hold.</p>
+    </header>
+    <section class="study-stage" id="study" aria-label="Interactive diagram" tabindex="-1">
+      <noscript><p>The comparisons use traditional numerical values assigned to Arabic letters. Enable JavaScript to explore the diagram, or use the sources below.</p></noscript>
+      <div id="word-four">
+        <div class="wf-intro">
+          <span class="wf-caption">Abjad values · Arabic and Persian readings</span>
+        </div>
+        <div class="viz-controls" role="group" aria-label="Passage">
+          <button class="btn" type="button" data-case="book" aria-pressed="true">Book of Names</button>
+          <button class="btn" type="button" data-case="tablets" aria-pressed="false">Two tablets</button>
+          <button class="btn" type="button" data-case="prayer" aria-pressed="false">Prayer</button>
+          <button class="btn" type="button" data-case="bayan" aria-pressed="false">Persian Bayán</button>
+        </div>
+        <div class="viz-controls">
+          <label class="form-label"><span id="wf-control">Final word</span>
+            <select class="form-select" id="wf-form"></select>
+          </label>
+          <label class="form-check"><input class="form-check-input" type="checkbox" id="wf-detail"><span class="form-check-label" id="wf-check">Word values</span></label>
+        </div>
+        <div class="tabular-nums" aria-live="polite" aria-atomic="true">
+          <div class="wf-head">
+            <span id="wf-source" class="wf-a"></span><span>Abjad</span><span id="wf-target" class="wf-b"></span>
+          </div>
+          <div id="wf-rows"></div>
+          <div class="wf-end">
+            <span class="wf-caption" id="wf-note"></span>
+            <span class="wf-chip" id="wf-score"></span>
+          </div>
+        </div>
+        <div class="wf-reading"><span class="wf-caption" id="wf-reading-title"></span><span class="wf-small-ar" lang="ar" dir="rtl" id="wf-reading-text"></span></div>
+      </div>
+    </section>
+    <section class="study-sources" id="sources">
+      <div>
+        <h2>Reading and evidence</h2>
+        <p>The matches depend on choices about word boundaries, spelling and doubled letters. The survey includes failed forecasts, such as the intervening word in the manuscript of the prayer. These comparisons describe specific readings and leave any general rule open.</p>
+      </div>
+      <ul aria-label="Sources">
+        <li><a href="https://github.com/empyrien/wordofgod/blob/4240346921fd6501a9ecbc5e1c3c4efde774f9da/research/order-clues/five-word-plan.md">Chapter 112 forecasts <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/empyrien/wordofgod/blob/4240346921fd6501a9ecbc5e1c3c4efde774f9da/research/order-clues/invocation-19-plan.md">Tablet and prayer readings <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/empyrien/wordofgod/blob/4240346921fd6501a9ecbc5e1c3c4efde774f9da/research/order-clues/one-whole.json">Persian Bayán readings and sums <span aria-hidden="true">↗</span></a></li>
+        <li><a href="http://bluefin.live/wp-content/uploads/2023/05/INBA.6007C.pdf#page=19">Prayer manuscript · INBA 6007C <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </section>
+    <nav class="study-nav" aria-label="Other studies">
+      <a rel="prev" href="../nine-prayers/"><span class="eyebrow"><span aria-hidden="true">← </span>Previous</span>One Verse, Two Prayers</a>
+      <a rel="next" href="../four-ranks/"><span class="eyebrow">Next<span aria-hidden="true"> →</span></span>The Four Ranks</a>
+    </nav>
+  </main>
+</body>
+</html>

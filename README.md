@@ -4,7 +4,9 @@ The custom domain serves the homepage, [The Journey](https://www.empyrien.com/jo
 
 ## Visual Gallery
 
-*The Sphere* is the first interactive diagram. [Choose a reading](https://www.empyrien.com/gallery/#readings) opens its searchable directory. The original [John and Elijah](https://www.empyrien.com/gallery/) reading keeps its published links. Other readings have standalone URLs such as [the watchman](https://www.empyrien.com/gallery/sphere/watchman/). Each point has its own fragment, such as [the eclipse](https://www.empyrien.com/gallery/sphere/choice/#eclipse).
+*The Sphere* explores 15 questions about the Writings. [Choose a reading](https://www.empyrien.com/gallery/#readings) opens its searchable directory. The original [John and Elijah](https://www.empyrien.com/gallery/) reading keeps its published links. Other readings have standalone URLs such as [the watchman](https://www.empyrien.com/gallery/sphere/watchman/). Each point has its own fragment, such as [the eclipse](https://www.empyrien.com/gallery/sphere/choice/#eclipse).
+
+[Study diagrams](https://www.empyrien.com/gallery/#diagrams) opens five independent visual studies with links to the source research. Their pages live in `holding/gallery/studies/`. The card previews and sitemap entries are defined in `tools/build_gallery.py`.
 
 Edit the reading files in `tools/gallery/` and run `python3 tools/build_gallery.py`. The generator writes each page and updates the sitemap. The original annotated reading has its own HTML sections. Each additional JSON entry contains an opening question, five steps with source links, a comparison and an editorial note. Keep nine-digit reference IDs as strings, including initial zeros. Keep quotation, paraphrase and editorial connections distinct. Verify links against the original-language and English editions.
 

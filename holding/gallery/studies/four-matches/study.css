@@ -1,0 +1,38 @@
+    #word-four {
+      --wf-a:color-mix(in srgb,var(--viz-series-1) 61%,var(--foreground));
+      --wf-b:color-mix(in srgb,var(--viz-series-2) 57%,var(--foreground));
+      --wf-quiet:color-mix(in srgb,var(--foreground) 70%,var(--background));
+      --wf-line:color-mix(in srgb,var(--foreground) 15%,var(--background));
+      --wf-track:color-mix(in srgb,var(--foreground) 5%,var(--background));
+      --wf-gap:color-mix(in srgb,var(--red) 59%,var(--foreground));
+      --wf-font:"Geeza Pro","Noto Naskh Arabic","Times New Roman",serif;
+      display:grid;gap:13px;container-type:inline-size;color:var(--foreground)
+    }
+    #word-four .wf-intro {display:grid;gap:3px;}
+    #word-four .wf-caption {font-size:12px;color:var(--wf-quiet)}
+    #word-four .wf-head,#word-four .wf-eq {display:grid;align-items:center;grid-template-columns:minmax(0,1.23fr) minmax(110px,.72fr) minmax(0,1fr);gap:8px;text-align:center}
+    #word-four .wf-head {padding-block:6px 9px;font-size:12px;font-weight:500;align-items:end}
+    #word-four .wf-eq {border-top:1px solid var(--wf-line);min-height:66px;padding-block:9px}
+    #word-four .wf-eq.wf-diff {background:color-mix(in srgb,var(--red) 6%,var(--background))}
+    #word-four .wf-a {color:var(--wf-a)}
+    #word-four .wf-b {color:var(--wf-b)}
+    #word-four .wf-ar {display:block;font:clamp(19px,4.3cqi,26px)/1.5 var(--wf-font);direction:rtl;unicode-bidi:isolate}
+    #word-four .wf-num {display:grid;gap:1px;align-self:center;justify-self:center;font-size:clamp(18px,3.8cqi,24px);font-weight:500;line-height:1.2}
+    #word-four .wf-diff .wf-num {color:var(--wf-gap)}
+    #word-four .wf-pair {display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px}
+    #word-four .wf-pair>span {font-size:15px;font-weight:400;color:var(--wf-quiet)}
+    #word-four .wf-num small {font-size:12px}
+    #word-four .wf-word {display:inline-grid;vertical-align:middle;gap:4px;min-width:28px;padding-inline:5px}
+    #word-four .wf-word small {direction:ltr;font:12px/1.2 system-ui;color:var(--wf-quiet);font-variant-numeric:tabular-nums}
+    #word-four .wf-datum {display:grid;gap:4px}
+    #word-four .wf-end {display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 12px;padding-block:11px 0;border-top:1px solid var(--wf-line)}
+    #word-four .wf-reading {display:flex;gap:6px 16px;flex-wrap:wrap;justify-content:space-between;align-items:baseline}
+    #word-four .wf-small-ar {font:21px/1.5 var(--wf-font);direction:rtl}
+    #word-four .wf-chip {background:var(--wf-track);padding:5px 10px;border-radius:6px;font-size:12px}
+    @container (max-width:470px){
+      #word-four .wf-head,#word-four .wf-eq {grid-template-columns:minmax(0,1.12fr) minmax(80px,.76fr) minmax(0,1fr);gap:3px}
+      #word-four .wf-pair {gap:3px;font-size:16px}
+      #word-four .wf-pair>span {font-size:12px}
+      #word-four .wf-eq {min-height:58px}
+      #word-four .wf-word {padding-inline:3px;gap:1px}
+    }

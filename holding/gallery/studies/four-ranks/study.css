@@ -1,0 +1,28 @@
+    #four-ranks-five{display:grid;gap:14px;container-type:inline-size}
+
+    #four-ranks-five .fr-key{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+    #four-ranks-five .fr-chart{display:grid;gap:0;--name:3.2rem;--pitch:3.1rem;--space:32px}
+    #four-ranks-five .fr-track{display:grid;grid-template-columns:var(--name) repeat(5,minmax(0,1fr)) var(--pitch);align-items:stretch}
+    #four-ranks-five .fr-cell{display:grid;place-items:center;min-height:43px;padding:3px 1px;text-align:center;line-height:1.25;margin-inline:2px;border-radius:6px;background:color-mix(in srgb,var(--ink) 15%,var(--background));color:var(--foreground)}
+    #four-ranks-five .fr-cell[lang=ar]{font-family:"Geeza Pro","Noto Naskh Arabic",Georgia,serif;font-size:1.38em;line-height:1.5}
+    #four-ranks-five .fr-edge{display:flex;align-items:center;justify-content:center;min-width:0}
+    #four-ranks-five .fr-none{background:none;border:1px dashed color-mix(in srgb,var(--foreground) 42%,transparent)}
+    #four-ranks-five .fr-wires{margin-inline:var(--name) var(--pitch);height:var(--space)}
+    #four-ranks-five .fr-wires svg{display:block;width:100%;height:100%;overflow:visible}
+    #four-ranks-five .fr-wires path{fill:none;stroke-width:2;vector-effect:non-scaling-stroke;stroke-linecap:round}
+    #four-ranks-five .fr-axis{display:grid;grid-template-columns:var(--name) 1fr var(--pitch);text-align:center;margin-bottom:7px}
+    #four-ranks-five .fr-links{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px}
+    #four-ranks-five .fr-gloss{display:none}
+    @container(max-width:550px){
+      #four-ranks-five .fr-chart{--name:2.2rem;--pitch:2rem;--space:29px}
+      #four-ranks-five .fr-cell{font-size:12px;margin-inline:1px}
+      #four-ranks-five .fr-cell[lang=ar]{font-size:17px}
+      #four-ranks-five .fr-axis{font-size:11px}
+    }
+    @container(max-width:455px){
+      #four-ranks-five .fr-chart{--name:1.65rem;--pitch:1.7rem}
+      #four-ranks-five .fr-cell[lang=ar]{font-size:15px}
+      #four-ranks-five .fr-long{display:none}
+      #four-ranks-five .fr-gloss{display:block}
+      #four-ranks-five .fr-axis{grid-template-columns:auto 1fr auto}
+    }

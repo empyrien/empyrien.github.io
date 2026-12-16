@@ -1,0 +1,23 @@
+    #tha-533-reading{--base:var(--viz-series-1);--inset:var(--viz-series-2);display:grid;gap:14px}
+
+    #tha-533-reading .ls-text{font-family:"Geeza Pro","Noto Naskh Arabic","Times New Roman",serif;font-size:1.52em;line-height:1.9}
+    #tha-533-reading .ls-tint{background:color-mix(in srgb,var(--base) 15%,transparent);border-radius:5px;padding-inline:4px}
+    #tha-533-reading .ls-extra{background:color-mix(in srgb,var(--inset) 19%,transparent);border-radius:5px;padding-inline:4px}
+    #tha-533-reading .ls-fits{display:grid;gap:6px}
+    #tha-533-reading .ls-gap{display:grid;grid-template-columns:minmax(8.8em,1.4fr) 3.4em minmax(5em,1fr) 3.4em;gap:3px;align-items:center}
+    #tha-533-reading .ls-gap>:nth-child(2n){text-align:end;font-size:1.12em}
+    #tha-533-reading .ls-gap>:nth-child(4n+3){text-align:center}
+    #tha-533-reading .ls-gap .ls-sub{font-size:.86em}
+    #tha-533-reading .ls-letters{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+    #tha-533-reading .ls-word{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(30px,1fr);gap:3px;flex:1 0 auto}
+    #tha-533-reading .ls-glyph{text-align:center;display:grid;gap:1px;line-height:1.6;align-content:center;min-height:58px;border-radius:6px;background:color-mix(in srgb,var(--inset) 13%,transparent)}
+    #tha-533-reading .ls-glyph b{font-family:"Geeza Pro","Noto Naskh Arabic","Times New Roman",serif;font-size:1.55em;font-weight:500}
+    #tha-533-reading .ls-total{display:grid;gap:8px;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;line-height:1.3;align-items:end}
+    #tha-533-reading .ls-total strong{display:block;margin-top:4px;font-size:1.45em;font-weight:500}
+    #tha-533-reading .ls-summary{display:flex;align-items:baseline;justify-content:space-between;gap:2px 8px;flex-wrap:wrap}
+    #tha-533-reading .ls-math{font-weight:500}
+    #tha-533-reading .ls-title{display:grid;gap:2px}
+    @media(max-width:420px){
+      #tha-533-reading .ls-gap{font-size:.92em;grid-template-columns:minmax(7em,1.4fr) 2.7em minmax(5em,1fr) 2.7em}
+      #tha-533-reading .ls-letters{gap:6px}
+    }

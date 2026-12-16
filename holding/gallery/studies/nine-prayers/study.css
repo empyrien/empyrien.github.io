@@ -1,0 +1,59 @@
+    #wog-nine-prayers {
+      --np-ar: "Geeza Pro","Noto Naskh Arabic","Arabic Typesetting","Times New Roman",serif;
+      --np-a: color-mix(in srgb,var(--viz-series-1) 66%,var(--foreground));
+      --np-b: color-mix(in srgb,var(--viz-series-2) 60%,var(--foreground));
+      --np-paper: color-mix(in srgb,var(--foreground) 5%,var(--background));
+      --np-ink: color-mix(in srgb,var(--foreground) 71%,var(--background));
+      --np-rule: color-mix(in srgb,var(--foreground) 17%,var(--background));
+      --np-verse: color-mix(in srgb,var(--viz-series-1) 13%,var(--background));
+      --np-center: color-mix(in srgb,var(--viz-series-2) 20%,var(--background));
+      container-type: inline-size;
+      display: grid;
+      gap: 12px;
+      color: var(--foreground);
+    }
+    #wog-nine-prayers .np-labels {display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:3px 10px}
+    #wog-nine-prayers .np-title {display:grid;gap:4px;}
+    #wog-nine-prayers .np-line {display:grid;align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,2.36fr) minmax(62px,.57fr);gap:10px;padding-block:2px}
+    #wog-nine-prayers .np-board {display:grid;gap:1px}
+    #wog-nine-prayers .np-line.np-first {padding-bottom:8px;border-bottom:1px solid var(--np-rule);margin-bottom:4px}
+    #wog-nine-prayers .np-line.np-last {padding-top:8px;border-top:1px solid var(--np-rule);margin-top:4px}
+    #wog-nine-prayers .np-strip {direction:rtl;display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:3px}
+    #wog-nine-prayers .np-letter {direction:rtl;display:flex;align-items:center;justify-content:center;min-width:0;border-radius:4px;background:var(--np-paper);font:clamp(17px,3.45cqi,26px)/1.27 var(--np-ar);min-height:clamp(27px,5cqi,38px);position:relative}
+    #wog-nine-prayers .np-outer .np-letter {background:var(--np-verse);color:var(--np-a)}
+    #wog-nine-prayers .np-first .np-caption, #wog-nine-prayers .np-last .np-caption {color:var(--np-a)}
+    #wog-nine-prayers .np-letter.np-mark {background:var(--np-center);color:var(--np-b);font-weight:600}
+    #wog-nine-prayers .np-join::before {content:"";position:absolute;inset-block:-2px;right:-3px;width:2px;background:var(--np-b);border-radius:1px}
+    #wog-nine-prayers .np-centre .np-caption {color:var(--np-b);font-weight:500}
+    #wog-nine-prayers .np-caption {display:flex;align-items:baseline;justify-content:space-between;gap:5px;flex-wrap:wrap}
+    #wog-nine-prayers .np-arabic {direction:rtl;font-family:var(--np-ar);font-size:1.31em;line-height:1.34}
+    #wog-nine-prayers .np-range {font-size:12px;text-align:end;color:var(--np-ink);font-variant-numeric:tabular-nums}
+    #wog-nine-prayers .np-guide {display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:4px;color:var(--np-ink);font-size:12px}
+    #wog-nine-prayers .np-column-labels {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.36fr) minmax(62px,.57fr);gap:10px}
+    #wog-nine-prayers .np-column-labels span:nth-child(2) {text-align:center}
+    #wog-nine-prayers .np-column-labels span:last-child {text-align:end}
+    #wog-nine-prayers .np-details {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 15px}
+    #wog-nine-prayers .np-parts {display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+    #wog-nine-prayers .np-unit {display:flex;align-items:baseline;gap:5px;color:var(--np-b);font-variant-numeric:tabular-nums}
+    #wog-nine-prayers .np-unit bdi {color:inherit;font:1.75em/1.34 var(--np-ar)}
+    #wog-nine-prayers .np-exact {font-size:1.13em;font-weight:500}
+    #wog-nine-prayers .np-heading {color:var(--np-ink);font-size:12px}
+    #wog-nine-prayers .np-counts .np-letter {font-family:inherit;font-size:clamp(11px,2.1cqi,14px);font-variant-numeric:tabular-nums;direction:ltr}
+    @container (max-width:670px) {
+      #wog-nine-prayers .np-caption {display:grid;gap:0}
+      #wog-nine-prayers .np-arabic {font-size:1.19em}
+      #wog-nine-prayers :is(.np-column-labels,.np-line) {gap:6px;grid-template-columns:minmax(77px,1fr) minmax(0,2.53fr) 50px}
+      #wog-nine-prayers .np-strip {gap:2px}
+      #wog-nine-prayers .np-join::before {right:-2px}
+    }
+    @container (max-width:420px) {
+
+      #wog-nine-prayers .np-caption {font-size:12px}
+      #wog-nine-prayers :is(.np-column-labels,.np-line) {grid-template-columns:76px minmax(0,1fr) 42px;gap:4px}
+      #wog-nine-prayers .np-range {font-size:11px}
+      #wog-nine-prayers .np-strip {gap:1px}
+      #wog-nine-prayers .np-join::before {right:-1px;width:1px}
+      #wog-nine-prayers .np-letter {border-radius:2px;font-size:16px}
+      #wog-nine-prayers .np-counts .np-letter {font-size:10.5px}
+      #wog-nine-prayers .np-arabic {font-size:15px}
+    }

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#061719">
+  <title>Letters of Sorrow · Visual Gallery · Empyrien</title>
+  <meta name="description" content="Compare the letter counts in a repeated refrain with the abjad values of its closing words. In abjad, each Arabic letter has a numerical value.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://www.empyrien.com/gallery/studies/letters-of-sorrow/">
+  <meta property="og:title" content="Letters of Sorrow · Empyrien">
+  <meta property="og:description" content="Compare the letter counts in a repeated refrain with the abjad values of its closing words. In abjad, each Arabic letter has a numerical value.">
+  <meta property="og:url" content="https://www.empyrien.com/gallery/studies/letters-of-sorrow/">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="../studies.css">
+  <link rel="stylesheet" href="study.css">
+  <script src="study.js" defer></script>
+</head>
+<body class="letters-of-sorrow">
+  <a class="skip" href="#study">Skip to the diagram</a>
+  <header class="study-bar wrap">
+    <a class="brand" href="/" aria-label="Empyrien home"><span aria-hidden="true">✦</span> Empyrien</a>
+    <a class="collection" href="/gallery/">Visual Gallery</a>
+    <a class="back" href="/gallery/#diagrams"><span aria-hidden="true">← </span>All diagrams</a>
+  </header>
+  <main class="wrap">
+    <header class="study-intro">
+      <p class="eyebrow">Bahá’u’lláh’s Sermon of Salutations</p>
+      <h1>Letters of Sorrow</h1>
+      <p class="lede">Compare the letter counts in a repeated refrain with the abjad values of its closing words. In abjad, each Arabic letter has a numerical value.</p>
+    </header>
+    <section class="study-stage" id="study" aria-label="Interactive diagram" tabindex="-1">
+      <noscript><p>In the Inventory transcription the 23 opening clauses have 533 letters and the next clause has 33. Enable JavaScript to explore the diagram, or use the sources below.</p></noscript>
+      <div id="tha-533-reading" class="tabular-nums">
+        <div class="ls-title ls-heading">
+          <h2>Sermon of Salutations</h2>
+          <div class="text-small text-muted">BH00181 · ¶22 · Inventory transcription</div>
+        </div>
+        <div class="ls-text text-center" dir="rtl" lang="ar">الا انّ حمامة <span class="ls-tint">الثّآء</span> <span class="ls-extra">بآیات الحزن</span> قد استنقر</div>
+        <div class="ls-fits" aria-live="polite">
+          <div class="ls-gap">
+            <span class="text-small text-muted">Sermon</span><span class="ls-sub text-muted">Letters</span>
+            <span class="text-small text-muted">Name</span><span class="ls-sub text-muted">Abjad</span>
+            <span>23 clauses</span><span id="ls-count">533</span>
+            <span class="ls-text" dir="rtl" lang="ar" id="ls-name">الثاء</span><span id="ls-nameval">533</span>
+            <span>Clause 24</span><span id="ls-close">33</span>
+            <span class="text-small">Rest of name</span><span id="ls-rest">33</span>
+            <span class="ls-math">Difference</span><span class="ls-math" id="ls-diff">500</span>
+            <span class="ls-text" dir="rtl" lang="ar"><span class="ls-tint">ث</span></span><span class="ls-math">500</span>
+          </div>
+          <div id="ls-fit" class="text-small"></div>
+        </div>
+        <label class="form-check"><input id="ls-omit" type="checkbox" class="form-check-input"><span class="form-check-label">Omit standalone hamzas (ء) throughout</span></label>
+        <hr>
+        <div class="viz-controls">
+          <label class="form-label">Two words to compare
+            <select class="form-select" id="ls-pick">
+              <option value="0">Sermon · Verses of sorrow</option>
+              <option value="1">Báb’s prayer · Verses of praise</option>
+              <option value="2">Another Tablet · Verses of sorrows</option>
+              <option value="3">Another Tablet · House of sorrow</option>
+            </select>
+          </label>
+        </div>
+        <div class="ls-summary"><span id="ls-cite" class="text-small text-muted"></span><span id="ls-pair" class="ls-text ls-extra" lang="ar" dir="rtl"></span></div>
+        <div id="ls-glyphs" dir="rtl" class="ls-letters" aria-label="Letters and their abjad values in Arabic reading order"></div>
+        <div id="ls-response" aria-live="polite">
+          <div class="ls-total">
+            <div><span class="text-small text-muted">Abjad total</span><strong id="ls-total"></strong></div>
+            <div><span class="text-small text-muted">Written letters</span><strong id="ls-length"></strong></div>
+            <div><span class="text-small text-muted">Difference</span><strong id="ls-left"></strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="study-sources" id="sources">
+      <div>
+        <h2>Reading and evidence</h2>
+        <p>The equalities depend on the Inventory transcription and on giving standalone hamza a value of one. The two-word calculation subtracts the number of written letters from the abjad sum. That exploratory rule gives the same result with the letters rearranged, so it leaves word order undetermined.</p>
+      </div>
+      <ul aria-label="Sources">
+        <li><a href="https://github.com/empyrien/wordofgod/blob/4240346921fd6501a9ecbc5e1c3c4efde774f9da/research/order-clues/tha.md">Letter counts and spelling tests <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://iiif-cloud.princeton.edu/iiif/2/3e%2F58%2F88%2F3e5888f003904dd2bb9b3d31bb4f7348%2Fintermediate_file/660,1642,684,245/1368,/0/default.jpg">Princeton manuscript · two lines <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://portlandiator.github.io/PI_browser/?id=BH00181&amp;paragraph=22&amp;lang=original">Inventory transcription <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </section>
+    <nav class="study-nav" aria-label="Other studies">
+      <a rel="prev" href="../four-ranks/"><span class="eyebrow"><span aria-hidden="true">← </span>Previous</span>The Four Ranks</a>
+      <a rel="next" href="../six-words/"><span class="eyebrow">Next<span aria-hidden="true"> →</span></span>Six Words in Each Clause</a>
+    </nav>
+  </main>
+</body>
+</html>
