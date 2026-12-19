@@ -292,7 +292,7 @@ body:has(.life-walk) .invitation{max-width:28em;margin-inline:auto}
 .table-switch button:hover{color:var(--gold)}
 .comparison-table .table-divider th{color:var(--gold);padding-top:2.75rem}
 @media screen{
-  .table-switch:not([hidden]) + table .table-divider{display:none}
+  .table-switch:not([hidden]) ~ table .table-divider{display:none}
 }
 @media(max-width:375px){
   .table-switch{gap:.6rem}

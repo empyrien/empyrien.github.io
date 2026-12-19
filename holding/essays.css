@@ -14,6 +14,10 @@
 .mast.floating,.mast:has(details[open]),.contents-list{background:color-mix(in srgb,var(--deep) 94%,transparent)}
 .intro{background:transparent}
 .intro .prose{margin-top:2rem;text-align:center}
+.progressive-revelation .intro .prose{text-align:left}
+.progressive-revelation .intro .bridge-lead{text-align:center}
+.progressive-revelation #unity .bridge-lead{margin-top:2.4rem;text-align:center}
+.progressive-revelation #unity .bridge-lead em{color:var(--gold)}
 .intro .opening{font-size:clamp(2.12rem,3.2vw,3.24rem);line-height:1.15;color:var(--ink)}
 .wash{background:linear-gradient(var(--sea),var(--wash) 35%,var(--wash) 67%,var(--sea))}
 article .pane+.pane{padding-top:clamp(2rem,4vw,4rem)}
