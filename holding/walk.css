@@ -54,8 +54,10 @@
 .life-walk .walk-help{padding:0 0 clamp(1rem,3svh,2rem)}
 .life-walk .walk-bottom{padding-bottom:.5rem}
 .life-walk .steps{flex:1;justify-content:center;max-width:38rem;position:relative;isolation:isolate}
-.life-walk .steps::before{content:"";position:absolute;inset:50% 4.54% auto;height:1px;background:linear-gradient(90deg,var(--gold) var(--complete,0%),var(--rule) 0);z-index:-1}
-.life-walk .steps button{flex:1;display:grid;place-items:center;min-height:44px}
+.life-walk .steps::before{content:"";position:absolute;inset:calc(50% - .5rem) 4.54% auto;height:1px;background:linear-gradient(90deg,var(--gold) var(--complete,0%),var(--rule) 0);z-index:-1}
+.life-walk .steps button{flex:1;display:grid;place-items:center;min-height:44px;position:relative;padding-bottom:1rem}
+.life-walk .steps button span{position:absolute;bottom:0;z-index:1;white-space:nowrap;font:480 clamp(.7rem,1.2vw,.82rem)/1.2 DM,sans-serif;color:var(--muted)}
+.life-walk .steps button:is(.passed,:hover) span{color:var(--gold)}
 .life-walk .steps button::before{content:"";display:block;background:var(--sea);border-radius:50%;border:1px solid var(--gold);width:.47rem;aspect-ratio:1;box-shadow:0 0 0 4px var(--sea)}
 .life-walk .steps button.passed::before{background:var(--gold)}
 .life-walk .steps button:hover::before,.life-walk .steps button[aria-current]::before{background:#ffdfa4;box-shadow:0 0 0 4px var(--sea),0 0 0 5px var(--gold),0 0 18px 1px #ffcc6b99}

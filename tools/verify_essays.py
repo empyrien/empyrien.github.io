@@ -94,6 +94,13 @@ def check_walk(page, route):
         page.locator('#differences [href="#light-8"]').click()
         selected(7)
     elif route == BIRTHS:
+        for scene in ["forming", "birth", "sharing", "keepsakes"]:
+            button = page.locator(f'.steps [aria-controls="{scene}"]')
+            label = button.locator("span")
+            expect(label).to_be_visible()
+            assert label.inner_text() in button.get_attribute("aria-label")
+            label.click()
+            selected(ids.index(scene))
         page.locator(".steps button").last.click()
         page.locator("#cite-4").click()
         expect(page.locator("#note-4")).to_be_in_viewport()

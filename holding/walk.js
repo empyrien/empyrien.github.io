@@ -45,6 +45,12 @@
       b.textContent = panel.dataset.name;
     } else {
       b.title = panel.dataset.name;
+      if (panel.dataset.milestone) {
+        const label = document.createElement('span');
+        label.textContent = panel.dataset.milestone;
+        b.append(label);
+        b.setAttribute('aria-label', (i + 1) + '. ' + label.textContent + '. ' + b.title);
+      }
     }
     b.addEventListener('click', () => go(i));
     steps.append(b);
