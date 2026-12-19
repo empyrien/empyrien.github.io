@@ -85,19 +85,7 @@ cite span{margin-inline:.28em;color:var(--gold)}
 h2{font-size:clamp(3.1rem,6.2vw,6.35rem);letter-spacing:-.045em;line-height:1.02}
 .lead,.opening{font-size:clamp(1.7rem,2.45vw,2.55rem);line-height:1.26;letter-spacing:-.015em}
 .lead{max-width:46rem;margin:1.34rem auto 0}
-.womb{padding-top:0;padding-bottom:clamp(6rem,10vw,11rem)}
-.comparison{max-width:var(--wide);margin:clamp(3rem,6vw,5.25rem) auto}
-.comparison .label{font-size:.78rem;letter-spacing:.14em;line-height:1.95;margin-bottom:2.9rem;text-wrap:balance}
-.comparison .label span{font:italic 500 1.45rem var(--serif);letter-spacing:0;text-transform:none;margin-inline:.32rem;color:var(--ink)}
-.triptych{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;text-align:center}
-.triptych>div{position:relative}
-.miniature{width:78%;margin:0 auto 1.8rem;aspect-ratio:1;background:url(three-worlds.jpg) no-repeat .95% 45% / 329% auto;border-radius:50%;box-shadow:0 0 0 1px #d8a662,0 0 0 7px var(--sea),0 0 0 8px #e7bd743d,0 0 60px #de98421a}
-.triptych>div:nth-child(2) .miniature{background-position:49.6% 43%}
-.triptych>div:nth-child(3) .miniature{background-position:97.9% 42%}
-.triptych>div+div::before{position:absolute;content:"";top:24%;width:3.4vw;height:3.4vw;max-width:3.2rem;max-height:3.2rem;background:var(--gold);clip-path:polygon(0 49%,42% 47%,50% 31%,58% 47%,100% 49%,100% 51%,58% 53%,50% 69%,42% 53%,0 51%);left:-6.52%;transform:translate(-50%)}
-.triptych h3{font-size:clamp(1.85rem,2.6vw,2.8rem);letter-spacing:-.025em}
-.triptych p,.aside,.list p,.gentle p,.bibliography{font:400 1.025rem/1.72 DM,sans-serif}
-.triptych p{color:var(--muted);max-width:28ch;margin:.68rem auto 0;text-wrap:pretty}
+.aside,.list p,.gentle p,.bibliography{font:400 1.025rem/1.72 DM,sans-serif}
 .earth{color-scheme:light;background:#f7efdf;color:var(--ink);--ink:#18352f;--soft:#2b4440;--gold:#8c5624;--rule:#85633566;--muted:#485e56}
 .landscape,.cosmograph{display:grid;grid-template-columns:1fr 1fr;max-width:var(--wide);gap:8%;align-items:center;margin:auto}
 .plate{position:relative}
@@ -156,7 +144,11 @@ h2{font-size:clamp(3.1rem,6.2vw,6.35rem);letter-spacing:-.045em;line-height:1.02
 .coda p{font-size:clamp(2rem,4.2vw,4rem);line-height:1.18;letter-spacing:-.032em}
 .sources,footer{background:var(--deep);border-top:1px solid var(--rule)}
 .bibliography{max-width:49rem;margin:auto;font-size:.97rem;color:var(--muted)}
-.bibliography .label{text-align:left}
+.sources.pane{padding-block:clamp(3rem,5vw,5rem)}
+.bibliography summary{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.bibliography summary::after{content:"+";flex:none;font:300 2.2rem/1 DM,sans-serif;color:var(--gold)}
+.bibliography[open] summary::after{content:"−"}
+.bibliography summary:hover h2{color:var(--gold)}
 .bibliography h2{color:var(--ink);font-size:clamp(2.7rem,4.4vw,4.1rem);margin:.35em 0 .52em}
 .bibliography a{color:var(--ink);text-decoration-color:#e9c59291}
 .bibliography a:hover{color:var(--gold)}
@@ -168,7 +160,7 @@ h2{font-size:clamp(3.1rem,6.2vw,6.35rem);letter-spacing:-.045em;line-height:1.02
 .note:target{outline:1px solid var(--gold)}
 footer{padding-block:2.75rem}
 footer .brand{font-size:1.7rem}
-@media(prefers-reduced-motion:no-preference){
+@media screen and (prefers-reduced-motion:no-preference){
   html:has(.begin:focus){scroll-behavior:smooth}
   .petals{animation:spin 180s linear infinite}
   @keyframes spin{to{transform:rotate(360deg)}}
@@ -185,7 +177,6 @@ footer .brand{font-size:1.7rem}
   .cover-copy{top:20%}
   h1{font-size:12.25vw}
   .invitation{font-size:1.7rem;max-width:26rem;margin:1.2rem auto 0}
-  .triptych p{font-size:.95rem}
 }
 @media(min-width:601px) and (max-width:980px) and (max-height:875px){
   .cover-copy{top:16.5%}
@@ -214,14 +205,6 @@ footer .brand{font-size:1.7rem}
   .ornament{gap:.8rem}
   .ornament::before,.ornament::after{width:2.6rem}
   .heading{margin-bottom:2.25rem}
-  .comparison .label{font-size:.72rem;line-height:2.5;margin-inline:auto;max-width:22rem}
-  .comparison .label span{font-size:1.23rem;margin-inline:.11rem}
-  .triptych{grid-template-columns:1fr;gap:2.6rem;max-width:31rem;margin:auto;text-align:left}
-  .triptych>div{display:grid;grid-template-columns:min(34%,9rem) 1fr;column-gap:1.7rem;align-items:center}
-  .triptych>div+div::before{left:16.5%;top:-1.95rem;width:1.4rem;height:1.4rem;transform:translateX(-50%) rotate(90deg)}
-  .miniature{width:96%;grid-row:1/3;margin:0 auto;box-shadow:0 0 0 1px #d8a662,0 0 0 5px var(--sea),0 0 0 6px #e7bd743d}
-  .triptych h3{align-self:end;font-size:clamp(1.54rem,6.1vw,2.05rem)}
-  .triptych p{margin:.3rem 0 0;align-self:start;line-height:1.6;font-size:.93rem}
   .bibliography li{gap:.5rem;font-size:.885rem}
   footer{font-size:.8rem}
   footer .brand{font-size:1.35rem}
@@ -244,8 +227,6 @@ footer .brand{font-size:1.7rem}
   .coda{margin-top:4rem;padding-bottom:5rem}
 }
 @media(max-width:380px){
-  .triptych>div{column-gap:1.12rem}
-  .triptych p{font-size:.85rem}
   .list summary small{font-size:.8rem}
   .list summary{font-size:1.66rem;gap:.52em}
   .realms summary small{font-size:1.1rem}
@@ -267,14 +248,32 @@ footer .brand{font-size:1.7rem}
 }
 .bibliography>p+p{margin-top:1em}
 @media print{
-  :root,.earth{--ink:#000;--soft:#222;--muted:#333;--gold:#613b0f}
+  :root,.earth{color-scheme:light;--sea:#fff;--deep:#fff;--ink:#000;--soft:#222;--muted:#333;--gold:#613b0f;--rule:#ccc;font-size:10.5pt;background:white}
+  h1,h2,h3,.heading,.walk-top,.bibliography summary{break-after:avoid}
+  h1{font-size:3.5rem}
+  h2{font-size:2.5rem}
+  .heading,.chapter{margin-bottom:1rem;break-inside:avoid}
+  .lead{break-after:avoid}
+  .prose,.field>p:first-child{font-size:1.08rem;line-height:1.55}
+  .intro blockquote,.pull{font-size:1.7rem;break-inside:avoid;margin:1rem auto}
+  .pull cite,.intro cite{margin-top:.65rem}
+  .realms [open] summary,.realms [open] small{color:var(--ink)}
+  .cosmograph,.landscape{display:block;margin:1rem auto}
+  .plate img{margin:auto;max-width:23rem}
+  .list{margin-block:.5rem}
+  .list summary{font-size:1.55rem;padding-block:.5rem}
+  .list p{padding-bottom:.6rem}
+  .coda{padding:0;margin-top:2rem;break-inside:avoid}
+  .coda p{font-size:1.8rem}
+  .sunset{display:none}
+  .bibliography li{padding-block:.76em}
   .mast,.progress,.pins,.begin,footer,.skip,.sky,.cover img,.cover::after,.cosmos::before{display:none}
   body,.earth,.cover,.sources,.beyond,.cosmos,.intro{background:white;color:black}
   .cover{display:block;height:auto}
   .cover-copy{position:static}
-  .invitation,.triptych p{color:black}
+  .invitation{color:black}
   .pane{padding:1.5rem 0}
-  .cosmograph{display:block}
-  details,figure,.bibliography li{break-inside:avoid}
+  details:not(.bibliography),figure,.bibliography li{break-inside:avoid}
+  .sources.pane{padding-block:1.5rem}
   summary::after{display:none!important}
 }

@@ -1,0 +1,324 @@
+/* Each sequence is a set of ordinary illustrated readings until walk.js is ready. */
+.walk{
+  overflow-x:clip;
+  --view:calc(100svh - var(--top));
+  --line:min(100% - 2 * var(--pad),74rem);
+  --dia:min(43vw,64svh,36rem);
+  position:relative;
+  color:var(--ink);
+  background:var(--sea);
+}
+.scene-status{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.stage{isolation:isolate;display:grid;align-items:center;position:relative}
+.walk-top,.walk-body,.walk-bottom{width:var(--line);margin-inline:auto}
+.walk-top,.walk-tools,.walk-bottom,.walk-nav,.steps{display:flex;align-items:center}
+.walk-top,.walk-bottom{justify-content:space-between}
+.walk-top{padding-block:.45rem;gap:.75rem;border-bottom:1px solid var(--rule)}
+.walk-tools{gap:1.4rem}
+.walk button{background:none;padding:0;border:0}
+.walk-tools>*{display:inline-flex;align-items:center;gap:.6em;min-height:44px;color:var(--muted);text-decoration:none}
+.walk-tools,.walk-help,.counter{font:480 .86rem/1.4 DM,sans-serif}
+.walk-tools button{text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:.32rem}
+.walk-tools button:hover{text-decoration-color:currentColor}
+.walk-tools span,.walk-help span{color:var(--gold);font-size:1.1em}
+.walk-tools>*:hover,.walk-nav button:hover{color:var(--gold)}
+.walk-top .label{letter-spacing:.17em}
+.walk-help{color:var(--muted);text-align:center;text-wrap:balance}
+.walk-nav{flex:none;gap:.65rem}
+.walk-nav button{display:grid;place-items:center;width:3rem;height:3rem;border:1px solid var(--rule);border-radius:50%}
+.walk-nav button:not([aria-disabled=true]):hover{border-color:var(--gold)}
+.walk-nav button[aria-disabled=true]{opacity:.38;cursor:default}
+.walk-nav svg{width:1.4rem;fill:none;stroke:currentColor;stroke-width:1.6}
+.counter{color:var(--muted);letter-spacing:.08em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.current-number{color:var(--gold)}
+.walk-bottom{gap:1rem;padding:1rem 0 1.6rem}
+.walk-body{position:relative}
+.scene{width:100%;display:grid;align-items:center;gap:6%;position:relative}
+.scene-text{font:400 clamp(1.11rem,1.5vw,1.39rem)/1.62 var(--text);color:var(--soft);text-wrap:pretty}
+.scene h3{font:500 clamp(2.6rem,4.9vw,5.1rem)/1.02 var(--serif);color:var(--ink);letter-spacing:-.044em;margin:.22em 0 .34em;text-wrap:balance}
+.scene h3 em{color:var(--gold);font-weight:500}
+.life-walk .scene{grid-template-columns:var(--dia) 1fr}
+.scene-text .label{text-align:left;letter-spacing:.22em}
+.life-walk .scene-text{max-width:26rem}
+.medallion{isolation:isolate;position:relative;aspect-ratio:1;width:100%;margin:auto}
+.medallion img{
+  display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;
+  box-shadow:0 0 0 1px #fbda97,0 0 0 8px var(--sea),0 0 0 9px var(--rule)
+}
+.medallion::after,.medallion::before{content:"";position:absolute;inset:-4%;border-radius:50%;pointer-events:none}
+.medallion::before{border:1px dashed var(--rule);z-index:-1;opacity:.68}
+.medallion::after{z-index:-2;inset:-27%;background:radial-gradient(circle,var(--halo,#f6a962) 2%,transparent 70%);opacity:.24}
+.life-walk .scene:nth-child(n+4){--halo:#f3cf7a}
+.life-walk .scene:nth-child(-n+3){--halo:#ff6941}
+.life-walk .scene:last-child{--halo:#6ab9fa}
+.life-walk .walk-help{padding:0 0 clamp(1rem,3svh,2rem)}
+.life-walk .walk-bottom{padding-bottom:.5rem}
+.life-walk .steps{flex:1;justify-content:center;max-width:38rem;position:relative;isolation:isolate}
+.life-walk .steps::before{content:"";position:absolute;inset:50% 4.54% auto;height:1px;background:linear-gradient(90deg,var(--gold) var(--complete,0%),var(--rule) 0);z-index:-1}
+.life-walk .steps button{flex:1;display:grid;place-items:center;min-height:44px}
+.life-walk .steps button::before{content:"";display:block;background:var(--sea);border-radius:50%;border:1px solid var(--gold);width:.47rem;aspect-ratio:1;box-shadow:0 0 0 4px var(--sea)}
+.life-walk .steps button.passed::before{background:var(--gold)}
+.life-walk .steps button:hover::before,.life-walk .steps button[aria-current]::before{background:#ffdfa4;box-shadow:0 0 0 4px var(--sea),0 0 0 5px var(--gold),0 0 18px 1px #ffcc6b99}
+.life-walk::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 32% 50%,#16334a55,transparent 66%)}
+.bridge-thought{text-align:center;padding:clamp(4rem,7vw,7rem) var(--pad) clamp(6rem,10vw,10rem)}
+.bridge-thought .turn{max-width:53rem;margin:auto;font-size:clamp(1.9rem,3.35vw,3.2rem);text-wrap:balance}
+body:has(.life-walk) .invitation{max-width:28em;margin-inline:auto}
+.day-sky{position:relative;align-self:stretch;min-height:min(22svh,14rem);overflow:hidden}
+.sun-still{background:url(/progressive-revelation/dawn.jpg) center 62% / cover}
+.sun-still canvas{visibility:hidden}
+.day-sky canvas{position:absolute;width:100%;height:100%;display:block;inset:0}
+.dawn-walk .walk-top{border:none}
+.dawn-walk .walk-body{padding-block:clamp(1rem,3svh,2rem)}
+.dawn-walk .messenger{font:500 clamp(1.4rem,2vw,1.92rem)/1.05 var(--serif);color:var(--ink)}
+.dawn-walk .scene h3{font-size:clamp(2.38rem,4.14vw,4.12rem)}
+.dawn-walk .scene-text{font-size:clamp(1.06rem,1.38vw,1.23rem);line-height:1.53}
+.dawn-walk .origin{margin-top:1rem;font:500 .88rem/1.45 DM,sans-serif;color:var(--gold)}
+.origin a,.comparison-table a{text-decoration-color:var(--rule)}
+.origin a:hover,.comparison-table a:hover{text-decoration-color:currentColor}
+.dawn-walk .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.2rem .48rem}
+.dawn-walk .steps button{
+  padding:.5rem .08rem;display:flex;flex-direction:column;gap:.26rem;align-items:center;
+  font:500 clamp(.83rem,1.23vw,1rem)/1.2 var(--serif);
+  border:1px solid transparent;color:var(--muted);border-radius:.4rem
+}
+.dawn-walk .steps button:hover{background:#f2c17c0d}
+.dawn-walk .steps button[aria-current]{border-color:var(--rule);background:#f2c17c0d}
+.dawn-walk .steps .light{display:block;color:var(--muted);height:1.6rem;width:1.6rem}
+.light circle{stroke:currentColor;stroke-width:1;fill:none}
+.light path{stroke:currentColor;opacity:.22;fill:none}
+.passed .light{filter:drop-shadow(0 0 7px #ffc27277)}
+.passed .light circle{fill:var(--gold);stroke:var(--gold)}
+.passed .light path{opacity:1;stroke:var(--gold);stroke-width:1.35}
+.dawn-walk .steps button.passed{color:var(--ink)}
+.dawn-walk .steps button small{font:500 clamp(.68rem,.95vw,.83rem)/1.28 DM,sans-serif;visibility:hidden;color:var(--gold)}
+.dawn-walk .steps button.passed small{visibility:visible}
+.dawn-walk .walk-bottom{border-top:1px solid var(--rule)}
+.walk:not(.playing) .scene{padding-block:3.5rem;border-bottom:1px solid var(--rule);scroll-margin-top:4rem}
+.walk:not(.playing) .walk-bottom{display:none}
+.walk:not(.playing).dawn-walk .scenes{max-width:41rem;margin:auto}
+.walk:not(.playing).life-walk .scene{grid-template-columns:min(34vw,22rem) 1fr;max-width:54rem;margin:auto}
+.walk:not(.playing) .walk-top{position:sticky;top:var(--top);background:var(--sea);z-index:1}
+@media screen{
+  .playing::after{content:"";display:block;height:var(--travel)}
+  .playing .stage{position:sticky;top:calc(var(--top) - var(--adjust,0px));min-height:var(--view);grid-template-rows:auto 1fr auto auto}
+  .playing.life-walk .walk-body{padding:calc(var(--dia) * .055) 0}
+  .playing .scenes{display:grid;isolation:isolate;min-width:0}
+  .playing .scene{grid-area:1/1;opacity:0;visibility:hidden;pointer-events:none}
+  .playing .scene.selected{visibility:visible;opacity:1;pointer-events:auto;z-index:1}
+  .playing.dawn-walk .walk-body{display:grid;grid-template-columns:46% 1fr;align-items:center;gap:5%}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+  .playing .scene{transition:opacity .45s ease,visibility 0s linear .45s}
+  .playing .scene.selected{transition:opacity .52s ease,visibility 0s}
+  .playing .selected .scene-text{animation:unfold .58s ease-out both}
+  .dawn-walk button[aria-current] small{animation:unfold .58s ease-out both}
+  /* Lettering arrives with the light, midway through a day change. */
+  .playing.dawn-walk .selected .scene-text,.dawn-walk button[aria-current] small{animation-delay:var(--sunrise,0ms)}
+  @keyframes unfold{from{transform:translateY(.42rem);opacity:0}to{transform:none;opacity:1}}
+}
+.comparison-table{max-width:60rem;margin:clamp(2rem,5vw,4rem) auto}
+.comparison-table table{border-collapse:collapse;table-layout:fixed;width:100%;text-align:left}
+.comparison-table caption{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.comparison-table th,.comparison-table td{padding:1.12rem 1rem;vertical-align:top;border-bottom:1px solid var(--rule)}
+.comparison-table th:first-child{width:24%;padding-left:0}
+.comparison-table th:nth-child(2){width:30%}
+.comparison-table thead th{font:550 .85rem/1.4 DM,sans-serif;letter-spacing:.025em;color:var(--gold);vertical-align:bottom;border-bottom-color:var(--gold)}
+.comparison-table tbody th{font:500 1.68rem/1.05 var(--serif);letter-spacing:-.025em}
+.comparison-table tbody th a{text-decoration:none}
+.comparison-table tbody th a:hover{text-decoration:underline}
+.comparison-table td{font:400 1.095rem/1.48 var(--text);color:var(--soft)}
+.comparison-table td:first-of-type{color:var(--ink);font-style:italic}
+.comparison-table td a,.comparison-table small{display:block;margin-top:.4rem;font:450 .84rem/1.4 DM,sans-serif;color:var(--muted);letter-spacing:0}
+.comparison-table td a{color:var(--gold);width:fit-content}
+.comparison-table tr:hover{background:#fdd7aa05}
+@media(max-width:980px){
+  .walk{--line:calc(100% - 2.5rem)}
+  .scene h3{font-size:clamp(2.25rem,5.8vw,3.6rem)}
+  .dawn-walk .steps{gap:.15rem}
+  .dawn-walk .steps button{font-size:1rem}
+  .dawn-walk .scene h3{font-size:clamp(2.1rem,4.8vw,3.3rem)}
+}
+@media(max-width:760px){
+  .walk-top{gap:.45rem}
+  .walk-top .label{font-size:.64rem;letter-spacing:.095em}
+  .walk-tools{gap:1rem}
+  .walk-tools,.walk-help{font-size:.79rem}
+  .walk{--line:calc(100% - 2.2rem);--dia:min(74vw,43svh,25rem)}
+  .playing.life-walk .walk-body{padding:.8rem 0}
+  .life-walk .scene,.walk:not(.playing).life-walk .scene{grid-template-columns:1fr;gap:clamp(1.45rem,3.6svh,2.2rem);align-self:center}
+  .medallion{width:var(--dia)}
+  .life-walk .scene-text{margin:auto}
+  .life-walk .walk-bottom{justify-content:center;flex-direction:column;gap:.2rem;padding:0 0 .35rem}
+  .life-walk .steps{width:100%;max-width:26rem;flex:auto}
+  .scene-text,.scene-text .label{text-align:center}
+  .scene-text{font-size:clamp(1rem,2.36svh,1.21rem);line-height:1.48;margin:auto;max-width:31rem}
+  .scene-text .label{font-size:.62rem}
+  .scene h3{font-size:clamp(2.24rem,5.8svh,3.25rem);margin:.14em auto .22em}
+  .walk-nav button{width:44px;height:44px}
+  .walk-nav{gap:.5rem}
+  .walk-bottom{padding:.4rem 0 .6rem;gap:.5rem}
+  .life-walk .walk-help{padding:0 0 .9rem}
+  .dawn-walk .walk-body{padding:1rem 0}
+  .playing.dawn-walk .walk-body{grid-template-columns:1fr;gap:1.25rem}
+  .dawn-walk .steps{margin:0 auto;width:100%;max-width:29rem}
+  .dawn-walk .messenger{font-size:1.34rem}
+  .dawn-walk .scene h3{font-size:clamp(1.96rem,4.85svh,2.88rem)}
+  .dawn-walk .scene-text{font-size:1.035rem;line-height:1.39}
+  .dawn-walk .origin{margin-top:.55rem;font-size:.78rem}
+  .dawn-walk .steps button{font-size:1.03rem;padding:.34rem 0;gap:.14rem}
+  .dawn-walk .steps .light{width:1.28rem;height:1.28rem}
+  .dawn-walk .steps button small{font-size:.72rem}
+  .comparison-table th,.comparison-table td{padding:.88rem .4rem}
+  .comparison-table td:last-child,.comparison-table th:last-child{padding-right:0}
+  .comparison-table th:first-child{width:26%}
+  .comparison-table thead th{font-size:.78rem}
+  .comparison-table tbody th{font-size:clamp(1rem,4.2vw,1.35rem);line-height:1.1}
+  .comparison-table td{font-size:1rem}
+  .comparison-table small,.comparison-table td a{font-size:.76rem}
+}
+@media(max-width:530px){
+  .comparison-table{margin-inline:-.4rem}
+  .comparison-table th,.comparison-table td{padding:.85rem .32rem;overflow-wrap:anywhere;hyphens:auto}
+  .comparison-table th:first-child{width:27%}
+  .comparison-table th:nth-child(2){width:29%}
+  .comparison-table td{font-size:.92rem}
+  .comparison-table small,.comparison-table td a{font-size:.72rem}
+  .dawn-walk .walk-help{text-align:left;max-width:10rem}
+  .walk-tools{gap:.86rem}
+  .walk-top{padding-block:.13rem}
+}
+@media(max-width:760px) and (max-height:755px){
+  .walk{--dia:min(69vw,38svh)}
+  .day-sky{min-height:17svh}
+  .dawn-walk .walk-body{padding:.5rem 0}
+  .playing.dawn-walk .walk-body{gap:.54rem}
+  .scene-text,.dawn-walk .scene-text{font-size:1rem;line-height:1.37}
+  .dawn-walk .steps .light{height:1.03rem;width:1.03rem}
+  .dawn-walk .steps button{padding:.2rem 0;font-size:.97rem}
+}
+@media(max-width:370px){
+  .walk{--line:calc(100% - 1.7rem)}
+  .walk-tools,.walk-help{font-size:.72rem}
+  .walk-top .label{font-size:.6rem}
+  .walk-tools{gap:.64rem}
+  .dawn-walk .steps button{font-size:.91rem}
+  .comparison-table small{font-size:.66rem}
+}
+@media(min-width:761px) and (max-height:800px){
+  .walk{--dia:min(43vw,calc((var(--view) - 10rem)*.89))}
+  .life-walk .walk-bottom{padding:.25rem 0}
+  .life-walk .walk-help{padding:0 0 1rem}
+  .dawn-walk .walk-bottom{padding:.5rem 0 1rem}
+}
+@media(max-height:690px){
+  .walk-top{padding-block:0}
+  .walk{--dia:min(47vw,calc((var(--view) - 9rem)*.88))}
+  .walk-bottom{padding:.2rem 0}
+  .playing.life-walk .walk-body{padding:.48rem 0}
+  .life-walk .walk-help{display:none}
+  .dawn-walk .walk-body{padding:.45rem 0}
+  .dawn-walk .steps button{padding:.19rem 0;gap:.1rem}
+  .dawn-walk .steps .light{width:1.09rem;height:1.09rem}
+  .dawn-walk .scene-text{line-height:1.32}
+  .dawn-walk .origin{margin-top:.35rem}
+  .day-sky{min-height:14svh}
+}
+@media(max-width:760px) and (max-height:690px){
+  .walk{--dia:min(66vw,38svh)}
+  .walk-tools,.walk-help{font-size:.73rem}
+  .life-walk .scene{gap:1.25rem}
+  .scene h3{font-size:2.04rem}
+  .dawn-walk .scene h3{font-size:1.86rem}
+  .dawn-walk .messenger{font-size:1.22rem}
+}
+@media(max-height:590px) and (orientation:landscape){
+  .walk{--line:calc(100% - 2.4rem);--dia:max(6.5rem,min(30vw,calc(var(--view) - 7.7rem)))}
+  .playing .stage{grid-template-rows:auto 1fr auto}
+  .walk-top,.walk-bottom,.life-walk .walk-bottom{padding:0}
+  .life-walk .walk-bottom{flex-direction:row;justify-content:space-between;gap:1.4rem}
+  .walk-nav{gap:.35rem}
+  .walk-nav button{width:40px;height:40px;border:none}
+  .walk-top .label{font-size:.57rem}
+  .walk-help{font-size:.7rem}
+  .life-walk .walk-help{display:none}
+  .life-walk .scene,.walk:not(.playing).life-walk .scene{grid-template-columns:var(--dia) 1fr;gap:6%}
+  .scene h3,.dawn-walk .scene h3{font-size:clamp(1.7rem,4vw,2.64rem);margin:.1em auto .2em}
+  .scene-text,.dawn-walk .scene-text{font-size:.985rem;line-height:1.32;text-align:left}
+  .scene-text .label{text-align:left}
+  .dawn-walk .messenger{font-size:1.17rem}
+  .dawn-walk .day-sky{position:absolute;inset:44px 0 auto 0;height:clamp(68px,24svh,8.7rem);min-height:0}
+  .playing.dawn-walk .walk-body{grid-template-columns:48% 1fr;gap:1rem;padding:clamp(71px,24.8svh,9rem) 0 .2rem}
+  .dawn-walk .steps{gap:0}
+  .dawn-walk .steps button{font-size:.87rem;padding:.18rem 0;gap:.07rem}
+  .dawn-walk .steps .light{width:.89rem;height:.89rem}
+  .dawn-walk .steps button small{font-size:.65rem}
+  .dawn-walk .origin{font-size:.74rem}
+}
+@media(orientation:portrait) and (max-width:760px) and (max-height:860px){
+  .walk{--dia:min(74vw,40svh)}
+}
+@media(orientation:portrait) and (max-height:680px){
+  .walk{--dia:max(8rem,min(66vw,calc(100svh - 24.4rem)))}
+}
+@media(orientation:portrait) and (max-height:620px){
+  .dawn-walk .steps .light{display:none}
+  .dawn-walk .steps button{min-height:42px;justify-content:center}
+  .dawn-walk .walk-help{display:none}
+  .dawn-walk .walk-bottom{justify-content:center;padding:0}
+  .walk .origin{font-size:.71rem}
+}
+@media(orientation:landscape) and (max-height:520px){
+  .playing.dawn-walk .stage{grid-template-rows:auto 1fr}
+  .playing.dawn-walk .walk-bottom{
+    position:absolute;top:0;left:calc((100% - var(--line))/2);width:auto;padding:0;border:0
+  }
+  .playing.dawn-walk .walk-help{display:none}
+  .playing.dawn-walk .walk-top{justify-content:flex-end}
+  .playing.dawn-walk .walk-top h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+}
+@media(orientation:landscape) and (max-height:351px){
+  .dawn-walk .day-sky{height:19svh}
+  .playing.dawn-walk .walk-body{padding-top:20svh}
+  .dawn-walk .scene-text{font-size:.92rem}
+  .dawn-walk .scene h3{font-size:1.49rem}
+  .dawn-walk .steps .light{display:none}
+  .dawn-walk .steps button{min-height:40px;justify-content:center}
+}
+.table-switch{display:flex;justify-content:center;gap:1.2rem;margin-bottom:1.45rem;scroll-margin-top:2rem}
+.table-switch button{font:500 clamp(.85rem,1.55vw,1rem)/1.35 DM,sans-serif;color:var(--muted);background:none;border:0;border-bottom:2px solid transparent;padding:.75rem .35rem;min-height:44px}
+.table-switch button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+.table-switch button:hover{color:var(--gold)}
+.comparison-table .table-divider th{color:var(--gold);padding-top:2.75rem}
+@media screen{
+  .table-switch:not([hidden]) + table .table-divider{display:none}
+}
+@media(max-width:375px){
+  .table-switch{gap:.6rem}
+  .table-switch button{font-size:.8rem;padding-inline:.15rem}
+}
+@media(max-width:760px) and (min-height:750px) and (max-height:810px){
+  .walk{--dia:min(74vw,38svh)}
+  .day-sky{min-height:19svh}
+}
+@media(max-width:370px) and (max-height:650px){
+  .dawn-walk .steps button{padding-block:.08rem}
+}
+@media print{
+  .table-switch,.walk-top .walk-tools,.walk-bottom,.walk-help,.steps,.day-sky{display:none!important}
+  .comparison-table tbody[hidden]{display:table-row-group!important}
+  .life-walk::before,.medallion::before,.medallion::after{display:none}
+  .walk{overflow:visible}
+  .walk,.stage,.walk-body,.scenes,.scene{display:block;position:static;width:auto;break-inside:auto}
+  .walk .scene,.walk:not(.playing) .scene{display:flex;align-items:center;gap:2rem;break-inside:avoid;padding:1rem 0}
+  .walk .scene h3{font-size:1.95rem;margin:.14em 0 .2em}
+  .walk .scene-text,.walk .scene-text .label{text-align:left;margin:0}
+  .dawn-walk .origin{margin-top:.35rem}
+  .scene-text{font-size:1rem}
+  .medallion{width:9rem;flex:none;margin:0}
+  .medallion img{box-shadow:none}
+  .comparison-table tr{break-inside:avoid}
+  .comparison-table thead{break-after:avoid}
+  .comparison-table th,.comparison-table td{padding:.52rem;font-size:.92rem}
+  .comparison-table tbody th{font-size:1.2rem}
+  .bridge-thought{padding:2rem 0}
+}

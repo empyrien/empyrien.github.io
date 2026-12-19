@@ -30,13 +30,18 @@ let printing = false;
 function revealReference() {
   const target = document.getElementById(location.hash.slice(1));
   if (!target) return;
-  const parent = target.closest('details');
+  const parent = target.id === 'sources' ? target.querySelector('details') : target.closest('details');
   if (parent && !parent.open) {
     parent.open = true;
-    target.scrollIntoView({ block: 'center' });
+    target.scrollIntoView({ block: target.id === 'sources' ? 'start' : 'center' });
   }
 }
 window.addEventListener('hashchange', revealReference);
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#"]');
+  if (link?.hash && link.hash === location.hash) requestAnimationFrame(revealReference);
+});
+document.querySelector('.bibliography').addEventListener('toggle', updateHeader);
 revealReference();
 
 let previouslyClosed;

@@ -1,4 +1,4 @@
-// All nine readings and both biblical passages are in the HTML for print and non-scripted readers.
+// Both biblical passages are in the HTML for print and non-scripted readers.
 const explorer = document.querySelector('.explorer');
 const choices = explorer.querySelector('.choices');
 const canvas = explorer.querySelector('.skyline');
@@ -9,42 +9,6 @@ function draw(parent, type, attributes = {}) {
   for (const [key, value] of Object.entries(attributes)) el.setAttribute(key, value);
   parent.append(el);
   return el;
-}
-
-function dawn() {
-  const svg = draw(canvas, 'svg', {viewBox: '0 0 800 246', fill: 'none'});
-  const halo = draw(draw(svg, 'defs'), 'radialGradient', { id: 'halo' });
-  draw(halo, 'stop', { 'stop-color': '#fff2ae' });
-  draw(halo, 'stop', { offset: '.21', 'stop-color': '#ffa851', 'stop-opacity': '.49' });
-  draw(halo, 'stop', { offset: '1', 'stop-color': '#dd6652', 'stop-opacity': 0 });
-  const sites = readings.map((_, i) => {
-    const x = 93 + 614 * i / (readings.length - 1);
-    return [x, 61 + .0009 * (x - 400) ** 2];
-  });
-  draw(svg,'path',{ d:'M45 174.42 Q400 -52.42 755 174.42', stroke:'currentColor', opacity:'.62' });
-  for (const [cx,cy] of sites) {
-    draw(svg, 'circle', {cx, cy, r:8, stroke:'currentColor', opacity:'.38'});
-    draw(svg, 'circle', {cx, cy, r:3, fill:'currentColor'});
-  }
-  const sun = draw(svg, 'g', {class:'sun'});
-  draw(sun,'circle',{ r:139, fill:'url(#halo)' });
-  for (let n=0; n<72; n++) {
-    draw(sun, 'path', {d:'M0 -26 V-' + (n%3 ? 35 : 48), transform:'rotate('+n*5+')', stroke:'currentColor', opacity:'.76'});
-  }
-  draw(sun, 'circle', {r:20, fill:'#fff1b8', stroke:'#ffe7a0'});
-  draw(sun, 'circle', {r:23, stroke:'currentColor'});
-  // Successive ridgelines. The light travels, while the mountains stay in place.
-  for (let i=0; i<5; i++) {
-    let d = 'M0 250';
-    for (let x=0; x<=800; x+=4) {
-      const y = 188 + i*11 - .00027*(x-400)**2 +
-        Math.sin(x/34+i*4)*10 + Math.cos(x/12+i)*4 + Math.sin(x/3+i)*2;
-      d += 'L'+x+' '+y.toFixed(1);
-    }
-    draw(svg,'path',{d:d+'L800 250Z',stroke:'#fcbb82','stroke-width':'.85','stroke-opacity':.65-i*.09,
-      fill:['#64415b','#543551','#402d49','#2c203c','var(--sea)'][i]});
-  }
-  return i => { sun.style.transform = 'translate('+sites[i][0]+'px,'+sites[i][1]+'px)'; };
 }
 
 function constellation() {
@@ -74,7 +38,7 @@ function constellation() {
   };
 }
 
-const render = explorer.dataset.visual === 'suns' ? dawn() : constellation();
+const render = constellation();
 const buttons = readings.map((panel, i) => {
   const button = document.createElement('button');
   button.type = 'button';

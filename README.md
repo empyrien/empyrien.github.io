@@ -6,13 +6,19 @@ The custom domain serves the homepage, [The Journey](https://www.empyrien.com/jo
 
 These illustrated essays live in `holding/progressive-revelation/` and `holding/evolving-justice/`. Progressive Revelation uses the selection and ordering in the Bahai.org overview, with a link to each text. Evolving Justice is an interpretive essay. Its water dispute is hypothetical. Keep editorial examples distinct from the primary texts and commentaries.
 
-All three essays share `holding/reader.js` and the styles and fonts in `holding/life-after-death/`. The two new essays add `holding/essays.css` and `holding/essays.js` for the interactive illustrations. The original landscapes were generated for these essays. Serve `holding/` as the web root. Test each selection, direct fragment links, print preview, and the readings with scripts disabled.
+All three essays share `holding/reader.js` and the styles and fonts in `holding/life-after-death/`. The two essays above use `holding/essays.css`. The 77 points in Evolving Justice are drawn by `holding/essays.js`. The original landscapes were generated for these essays.
+
+[Nine dawns](https://www.empyrien.com/progressive-revelation/#messengers) and [Two births](https://www.empyrien.com/life-after-death/#womb) share `holding/walk.js` and `holding/walk.css`. Each scene is an HTML section with a stable fragment ID. Keep the Messenger names, principle labels, nine sunrise positions in `sun.js`, and both sets of table links in the same order. The canvas animates only as days change. `comparison.js` switches between the general comparison and [Care for others](https://www.empyrien.com/progressive-revelation/#kindness). Both sets print and remain readable with JavaScript off.
 
 ## Life after Death
 
-The illustrated essay lives in `holding/life-after-death/`. The numbered notes link to paragraphs in the Bahá’í Reference Library and distinguish the Arabic text of the Tablet of All Food from a provisional translation. The examples and artwork are editorial illustrations. The five terms describe images from that Tablet, without implying a sequence of posthumous destinations. The original artwork was generated for the essay. Font files are self-hosted under their respective SIL Open Font Licenses.
+The illustrated essay lives in `holding/life-after-death/`. The numbered notes link to paragraphs in the Bahá’í Reference Library and distinguish the Arabic text of the Tablet of All Food from a provisional translation. The examples and artwork are editorial illustrations. The five terms describe images from that Tablet, without implying a sequence of posthumous destinations. The eleven scenes in `story/` follow a fictional teacher. Each has a 640 px and a 1120 px WebP version. The original artwork was generated for the essay. Font files are self-hosted under their respective SIL Open Font Licenses.
 
 All sections and sources remain readable without JavaScript. The script connects the illustration to native disclosures, changes the Arabic inscription, and manages the reading tools. Check the links and quotations against their source paragraphs when editing. The homepage and sitemap are in `holding/`.
+
+## Checking the illustrated essays
+
+Serve `holding/` as the web root. For browser checks, install the optional Python package `playwright`, run `python3 -m playwright install chromium` once, then run `python3 tools/verify_essays.py`. The test starts its own loopback server. It checks mobile and desktop navigation, scene links, rotation, the two tables and citation returns. Preview the moving sunrise, the print edition and the pages without JavaScript separately. The site itself has no build step or Playwright dependency.
 
 ## Visual Gallery
 
