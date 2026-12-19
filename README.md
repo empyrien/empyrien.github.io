@@ -1,6 +1,12 @@
 # empyrien.com
 
-The custom domain serves the homepage, [The Journey](https://www.empyrien.com/journey/), [Codification](https://www.empyrien.com/codification/) and the [Visual Gallery](https://www.empyrien.com/gallery/) from `holding/`. The [Word of God research archive](https://www.empyrien.com/wordofgod/) publishes from its [own repository](https://github.com/empyrien/wordofgod). The older GitHub Pages site uses the top-level directories documented below.
+The custom domain serves the homepage, [The Journey](https://www.empyrien.com/journey/), [Life after Death](https://www.empyrien.com/life-after-death/), [Codification](https://www.empyrien.com/codification/) and the [Visual Gallery](https://www.empyrien.com/gallery/) from `holding/`. The [Word of God research archive](https://www.empyrien.com/wordofgod/) publishes from its [own repository](https://github.com/empyrien/wordofgod). The older GitHub Pages site uses the top-level directories documented below.
+
+## Life after Death
+
+The illustrated essay lives in `holding/life-after-death/`. The numbered notes link to paragraphs in the Bahá’í Reference Library and distinguish the Arabic text of the Tablet of All Food from a provisional translation. The examples and artwork are editorial illustrations. The five terms describe images from that Tablet, without implying a sequence of posthumous destinations. The original artwork was generated for the essay. Font files are self-hosted under their respective SIL Open Font Licenses.
+
+All sections and sources remain readable without JavaScript. The script connects the illustration to native disclosures, changes the Arabic inscription, and manages the reading tools. Check the links and quotations against their source paragraphs when editing. The homepage and sitemap are in `holding/`.
 
 ## Visual Gallery
 
