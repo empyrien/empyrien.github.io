@@ -1,0 +1,111 @@
+/* Shared typography, chapter navigation, notes and reading tools come from life.css. */
+.progressive-revelation{
+  --sea:#191329;--deep:#110d20;--wash:#302038;--muted:#d3c5db;--soft:#e3dbe6;--gold:#ffd18d;
+}
+.evolving-justice{
+  --sea:#042329;--deep:#03191e;--wash:#0d3940;--soft:#dbebea;--gold:#ffd08a;--muted:#bad4d3;
+}
+.cover{background:var(--sea)}
+.cover::after{background:linear-gradient(0deg,var(--sea),#09101fa8 7%,transparent 15%)}
+.cover-copy{top:16%;text-shadow:0 .12em .8em #07082066}
+.progressive-revelation h1{font-size:min(8.35vw,14.1svh)}
+.evolving-justice h1{font-size:min(10vw,15.8svh)}
+.mast.floating,.mast:has(details[open]),.contents-list{background:color-mix(in srgb,var(--deep) 94%,transparent)}
+.intro{background:transparent}
+.intro .prose{margin-top:2rem;text-align:center}
+.intro .opening{font-size:clamp(2.12rem,3.2vw,3.24rem);line-height:1.15;color:var(--ink)}
+.wash{background:linear-gradient(var(--sea),var(--wash) 35%,var(--wash) 67%,var(--sea))}
+article .pane+.pane{padding-top:clamp(2rem,4vw,4rem)}
+article .pane:last-child{padding-bottom:1rem}
+.pairs,.traditions,.responses{margin:3.5rem auto 0;max-width:53rem}
+.pair,.traditions div{display:grid;grid-template-columns:32% 1fr;padding:2.05rem 0;gap:4%;border-top:1px solid var(--rule)}
+.pair:last-child,.traditions div:last-child{border-bottom:1px solid var(--rule)}
+.pair h3,.responses h3,.reading h3{font-size:clamp(2.08rem,3.2vw,2.85rem);color:var(--gold);letter-spacing:-.025em}
+.pair p,.reading p,.responses p,.traditions dd{font:1.12rem/1.72 var(--text);color:var(--soft)}
+.pair p:first-child{color:var(--ink);font-style:italic;font-size:1.265rem;line-height:1.48;margin-bottom:.6em}
+.traditions{max-width:42rem;margin:2.5rem auto}
+.traditions div{padding:1.1rem .2rem;align-items:baseline;grid-template-columns:25% 1fr}
+.traditions dt{font:500 1.7rem/1.2 var(--serif);color:var(--gold)}
+.traditions dd{margin:0}
+.explorer{max-width:61rem;margin:1rem auto 0;text-align:center}
+.skyline{color:var(--gold)}
+.skyline svg,.orbits svg{display:block;width:100%;height:auto}
+.dawn .skyline{max-width:55rem;margin:1rem auto .8rem;mask-image:linear-gradient(90deg,transparent,#000 10% 90%,transparent)}
+.sun,.spark{transition:transform .72s cubic-bezier(.22,.75,.29,1)}
+.choices{display:flex;flex-wrap:wrap;justify-content:center;margin:0 auto;gap:.2rem}
+.choices button{border:1px solid transparent;background:transparent;min-height:46px;padding:.54em .76em;color:var(--muted);font:500 1rem/1.3 DM,sans-serif;border-radius:2px}
+.choices button:hover{color:var(--gold);border-color:var(--rule)}
+.choices button[aria-pressed=true]{color:var(--gold);background:#ffdb9610;border-color:var(--gold)}
+.readings{max-width:37rem;margin:auto}
+.reading{padding:2.6rem 0 1rem}
+.reading h3 small{display:block;font:550 .75rem/1.5 DM,sans-serif;color:var(--muted);letter-spacing:.18em;text-transform:uppercase;margin-bottom:1.25rem}
+.reading p{margin:1rem auto 1.2rem;text-wrap:pretty}
+.reading a{font:500 .94rem/1.6 DM,sans-serif;color:var(--gold);text-decoration-color:var(--rule)}
+.reading a:hover{text-decoration-color:currentColor}
+.contextual,.orbits figcaption{text-align:center;max-width:33rem;margin:1.85rem auto 0;text-wrap:balance}
+.orbits{max-width:35rem;margin:2.25rem auto}
+.orbits svg{color:var(--gold);font:500 34px var(--serif);overflow:visible}
+.orbits figcaption{margin-top:1rem}
+.pull{margin-bottom:1.4em;color:var(--gold)}
+#unity .pull{margin-bottom:0}
+.echo{display:grid;grid-template-columns:43% 1fr;column-gap:6%;align-items:center}
+.echo .skyline{color:#ffb077;transition:color .65s;grid-row:1/3}
+.echo .gentle-light{color:#a5f2db}
+.echo .choices{align-self:end}
+.echo .readings{align-self:start}
+.echo .reading{padding:1.75rem 0 .2rem}
+.echo .skyline text{font:500 70px var(--serif)}
+.spark{filter:drop-shadow(0 0 3px currentColor)}
+.echo:has(.choices[hidden]){display:block}
+.responses{list-style:none;max-width:43rem;padding:0;counter-reset:stage;margin-block:4.25rem}
+.responses li{counter-increment:stage;position:relative;padding:0 0 3.6rem 4rem;margin-left:1.35rem;border-left:1px solid var(--rule)}
+.responses li:last-child{border-color:transparent;padding-bottom:0}
+.responses li::before{content:counter(stage,upper-roman);position:absolute;left:-1.55rem;top:-.05rem;color:var(--gold);border:1px solid var(--gold);width:3rem;height:3rem;border-radius:50%;font:500 1.28rem/3rem var(--serif);text-align:center;background:var(--sea);box-shadow:0 0 26px #deb87817}
+.responses p{margin-top:.92rem}
+.responses .aside{font:400 .92rem/1.62 DM,sans-serif;color:var(--muted)}
+.next{margin:5.5rem auto 4rem;text-align:center}
+.next a{display:block;margin-top:.5rem;font:500 clamp(1.85rem,3.25vw,3.2rem)/1.2 var(--serif);text-decoration:none}
+.next a span{color:var(--gold)}
+@media(max-width:1090px){
+  .dawn .choices{display:grid;grid-template-columns:repeat(3,1fr);max-width:29rem}
+}
+@media(max-width:800px){
+  .echo{display:block}
+  .echo .skyline{max-width:20rem;margin:0 auto 1.35rem}
+  .progressive-revelation h1{font-size:9vw}
+  .evolving-justice h1{font-size:11.5vw}
+  .invitation{max-width:23rem}
+}
+@media(max-width:600px){
+  .cover-copy{top:15%}
+  .progressive-revelation h1,.evolving-justice h1{font-size:min(16.25vw,9.65svh);margin:.33em 0 .28em;line-height:.94}
+  h1 em{display:block}
+  .panorama{height:84%}
+  .pairs,.traditions{margin-top:2.3rem}
+  .pair,.traditions div{display:block;padding:1.5rem 0}
+  .pair h3,.traditions dt{margin-bottom:.5rem}
+  .choices button{font-size:clamp(.74rem,3.48vw,.97rem);padding:.48rem .1rem}
+  .echo .choices button{font-size:.95rem;padding:.6rem .94rem}
+  .reading{padding-top:1.75rem}
+  .reading h3 small{margin-bottom:.68rem}
+  .responses li{padding-left:2.25rem;margin-left:1rem;padding-bottom:2.75rem}
+  .responses li::before{width:2rem;height:2rem;font-size:1rem;line-height:2rem;left:-1.06rem;top:.15rem}
+  .responses h3{font-size:1.93rem}
+  .next{margin-top:4rem}
+}
+@media(orientation:landscape) and (max-height:560px){
+  h1 em{display:inline}
+  .progressive-revelation h1,.evolving-justice h1{font-size:min(8.2vw,14.5svh);margin:.1em auto .15em}
+  .invitation{max-width:none}
+  .cover-copy{top:16.7%}
+}
+@media(prefers-reduced-motion:reduce){
+  .sun,.spark,.echo .skyline{transition:none}
+}
+@media print{
+  .progressive-revelation,.evolving-justice{--ink:#000;--soft:#222;--muted:#333;--gold:#613b0f;--sea:#fff;--deep:#fff;--wash:#fff}
+  .choices,.skyline,.next{display:none}
+  .echo,.reading[hidden]{display:block!important}
+  .pair,.reading,.responses li,.traditions div{break-inside:avoid}
+  .reading{padding:1rem 0}
+}

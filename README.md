@@ -1,6 +1,12 @@
 # empyrien.com
 
-The custom domain serves the homepage, [The Journey](https://www.empyrien.com/journey/), [Life after Death](https://www.empyrien.com/life-after-death/), [Codification](https://www.empyrien.com/codification/) and the [Visual Gallery](https://www.empyrien.com/gallery/) from `holding/`. The [Word of God research archive](https://www.empyrien.com/wordofgod/) publishes from its [own repository](https://github.com/empyrien/wordofgod). The older GitHub Pages site uses the top-level directories documented below.
+The custom domain serves the homepage, [The Journey](https://www.empyrien.com/journey/), [Progressive Revelation](https://www.empyrien.com/progressive-revelation/), [Evolving Justice](https://www.empyrien.com/evolving-justice/), [Life after Death](https://www.empyrien.com/life-after-death/), [Codification](https://www.empyrien.com/codification/) and the [Visual Gallery](https://www.empyrien.com/gallery/) from `holding/`. The [Word of God research archive](https://www.empyrien.com/wordofgod/) publishes from its [own repository](https://github.com/empyrien/wordofgod). The older GitHub Pages site uses the top-level directories documented below.
+
+## Progressive Revelation and Evolving Justice
+
+These illustrated essays live in `holding/progressive-revelation/` and `holding/evolving-justice/`. Progressive Revelation uses the selection and ordering in the Bahai.org overview, with a link to each text. Evolving Justice is an interpretive essay. Its water dispute is hypothetical. Keep editorial examples distinct from the primary texts and commentaries.
+
+All three essays share `holding/reader.js` and the styles and fonts in `holding/life-after-death/`. The two new essays add `holding/essays.css` and `holding/essays.js` for the interactive illustrations. The original landscapes were generated for these essays. Serve `holding/` as the web root. Test each selection, direct fragment links, print preview, and the readings with scripts disabled.
 
 ## Life after Death
 

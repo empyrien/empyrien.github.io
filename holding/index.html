@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f3ed">
   <title>Empyrien · An independent Bahá’í study</title>
-  <meta name="description" content="Explore the Bahá’í Faith through a guided journey, an illustrated essay on life after death, interactive diagrams, a reference table, and open research into the Writings.">
+  <meta name="description" content="Explore the Bahá’í Faith through a guided journey, illustrated essays on life after death, progressive revelation and justice, interactive diagrams, a reference table, and open research into the Writings.">
   <link rel="canonical" href="https://www.empyrien.com/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta property="og:title" content="Empyrien">
@@ -19,7 +19,8 @@
     h1,h2 { font-family: Baskerville,'Iowan Old Style',Georgia,serif; font-weight: 400; margin: 0 }
     h1 { font-size: clamp(4rem,13vw,11rem); letter-spacing: -.068em; line-height: 1 }
     .intro { margin: 1rem 0 clamp(2.5rem,6vw,5rem); font-family: Georgia,serif; font-size: clamp(1.12rem,2.15vw,1.65rem); color: #4b5850 }
-    nav { display: grid; grid-template-columns: 1fr 1.11fr 1fr 1fr 1.03fr; gap: clamp(1rem,2.6vw,2.4rem) }
+    nav { display: grid; grid-template-columns: repeat(12,minmax(0,1fr)); gap: clamp(1rem,2.6vw,2.4rem) }
+    @media (min-width: 1191px) { .entry { grid-column:span 3 } .entry:nth-child(n+5) { grid-column:span 4 } }
     .entry { display: block; color: inherit; text-decoration: none; padding: 1.2rem .1rem 1rem; border-top: 1px solid #819186 }
     h2 { display: flex; align-items: baseline; justify-content: space-between; gap:.5rem; font-size: clamp(1.48rem,2.08vw,1.73rem); line-height:1.25; letter-spacing:-.035em }
     h2 span { font: 1.15rem system-ui,sans-serif; color:#506758 }
@@ -38,7 +39,9 @@
     <p class="intro">Independent study of the Bahá’í Faith and its Writings.</p>
     <nav aria-label="Explore Empyrien">
       <a class="entry" href="/journey/"><h2>The Journey <span aria-hidden="true">→</span></h2><p>Meet the Báb and Bahá’u’lláh through a story you can explore at your own pace.</p></a>
+      <a class="entry" href="/progressive-revelation/"><h2>Progressive Revelation <span aria-hidden="true">→</span></h2><p>Follow one light through nine religious traditions. What endures and what changes?</p></a>
       <a class="entry" href="/life-after-death/"><h2>Life after Death <span aria-hidden="true">→</span></h2><p>Explore what the world of the womb can teach us about the soul and the life to come.</p></a>
+      <a class="entry" href="/evolving-justice/"><h2>Evolving Justice <span aria-hidden="true">→</span></h2><p>Consider how justice might grow from limiting revenge to serving the whole human race.</p></a>
       <a class="entry" href="/codification/"><h2>Codification <span aria-hidden="true">→</span></h2><p>Look up Bahá’í teachings, practices, and historical details in a table with references.</p></a>
       <a class="entry" href="/wordofgod/"><h2>Word of God <span aria-hidden="true">→</span></h2><p>Examine manuscripts and contribute to open research on letters, numbers, and form in the Writings.</p></a>
       <a class="entry" href="/gallery/"><h2>Visual Gallery <span aria-hidden="true">→</span></h2><p>Turn the sphere to explore 15 questions about the Writings, or trace patterns in words and letters through five study diagrams.</p></a>
