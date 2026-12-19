@@ -14,6 +14,9 @@
     current = next;
     document.body.style.setProperty("--light", next.dataset.light);
 
+    // With only one chapter on screen, its title is the main heading.
+    const heading = document.getElementById(next.getAttribute("aria-labelledby"));
+    heading.setAttribute("aria-level", "1");
     const previous = next.querySelector(".previous");
     if (previous) {
       const origin = chapters.get(history.state?.journeyFrom);
@@ -23,7 +26,7 @@
     if (focus) {
       requestAnimationFrame(() => {
         if (current !== next) return;
-        document.getElementById(next.getAttribute("aria-labelledby")).focus({ preventScroll: true });
+        heading.focus({ preventScroll: true });
         window.scrollTo(0, 0);
       });
     }

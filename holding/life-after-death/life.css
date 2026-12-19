@@ -54,6 +54,7 @@ summary::-webkit-details-marker{display:none}
 .cover{position:relative;isolation:isolate;text-align:center;display:grid;justify-items:center;grid-template-rows:1fr auto;height:max(100svh,42rem,48vw);background:#061723}
 .panorama,.cover::after{position:absolute;inset:0;width:100%;height:100%;z-index:-2;object-fit:cover;object-position:50% 80%}
 .cover::after{z-index:-1;content:"";background:linear-gradient(0deg,var(--sea),#03111c70 8%,transparent 16%)}
+body:has(.life-walk) .panorama{height:94%;mask-image:linear-gradient(#000 94%,transparent)}
 .cover-copy{position:absolute;top:16.8%;width:100%;padding:0 1rem}
 .label{font:550 .715rem/1.5 DM,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);text-align:center}
 .ornament,.chapter{display:flex;align-items:center;justify-content:center;gap:1.28rem}
@@ -89,12 +90,13 @@ h2{font-size:clamp(3.1rem,6.2vw,6.35rem);letter-spacing:-.045em;line-height:1.02
 .earth{color-scheme:light;background:#f7efdf;color:var(--ink);--ink:#18352f;--soft:#2b4440;--gold:#8c5624;--rule:#85633566;--muted:#485e56}
 .landscape,.cosmograph{display:grid;grid-template-columns:1fr 1fr;max-width:var(--wide);gap:8%;align-items:center;margin:auto}
 .plate{position:relative}
-.plate img{display:block;width:100%;height:auto;mix-blend-mode:multiply;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent),linear-gradient(transparent,#000 9%,#000 91%,transparent);mask-composite:intersect}
+.plate img{display:block;width:100%;height:auto;border-radius:49% 49% .18rem .18rem / 38% 38% .18rem .18rem}
+.plate::after{content:"";position:absolute;inset:-.48rem;pointer-events:none;border:1px solid var(--rule);border-radius:49% 49% .55rem .55rem / 38% 38% .55rem .55rem}
 .pins button{position:absolute;top:var(--y);left:var(--x);transform:translate(-50%,-50%);border:1px solid #fff1c5;border-radius:50%;background:#102c2ce6;color:#fff6dc;width:2.5rem;height:2.5rem;line-height:1;padding:0;box-shadow:0 1px 12px #32190570,0 0 0 5px #fff7c746;transition:.25s}
-.pins button:nth-child(1){--x:26%;--y:79%}
-.pins button:nth-child(2){--x:25%;--y:23%}
-.pins button:nth-child(3){--x:51%;--y:60%}
-.pins button:nth-child(4){--x:77%;--y:59%}
+.pins button:nth-child(1){--x:23%;--y:80%}
+.pins button:nth-child(2){--x:22%;--y:18%}
+.pins button:nth-child(3){--x:29%;--y:50%}
+.pins button:nth-child(4){--x:74%;--y:61%}
 .pins button[aria-pressed="true"],.pins button:hover{color:#152f2f;background:#ffedbd;box-shadow:0 1px 10px #32190580,0 0 0 7px #ffeab96b}
 .pins button:focus-visible{outline-color:#002a3c}
 .field>p:first-child{font:1.215rem/1.72 var(--text)}
@@ -108,6 +110,15 @@ h2{font-size:clamp(3.1rem,6.2vw,6.35rem);letter-spacing:-.045em;line-height:1.02
 .list summary:hover,.gentle summary:hover,.list [open] summary{color:var(--gold)}
 .list p,.gentle p{color:var(--soft);padding:0 .6rem 1.6rem 2.94rem}
 .aside{font-size:.935rem;color:var(--muted)}
+.nearby{max-width:39rem;margin:clamp(3.6rem,7vw,6.6rem) auto 0;text-align:center;text-wrap:balance}
+.nearby h3{font:500 clamp(2.35rem,4.3vw,3.35rem)/1.1 var(--serif);letter-spacing:-.025em}
+.nearby h3 em{color:var(--gold)}
+.nearby p{font:1.21rem/1.6 var(--text);margin:1.2rem auto}
+.nearby .pull{margin:.9em auto;font-style:normal}
+.nearby cite{margin-top:.85rem}
+.nearby a:hover{text-decoration-color:currentColor}
+.realm-link{display:inline-block;font:520 .94rem/1.6 DM,sans-serif;color:var(--gold);padding:.64rem 0}
+.realm-link span{padding-left:.4rem}
 .beyond{background:linear-gradient(#0d2a31,var(--sea) 55%);padding-bottom:4rem}
 .opening{font-size:clamp(1.67rem,2.5vw,2.22rem);color:var(--ink)}
 .pull{font-style:italic;color:var(--gold);margin:1.6em auto;padding:0 .2em}
@@ -117,7 +128,7 @@ h2{font-size:clamp(3.1rem,6.2vw,6.35rem);letter-spacing:-.045em;line-height:1.02
 .cosmos{isolation:isolate;background:radial-gradient(ellipse at 36% 58%,#0e2e40 0%,transparent 49%),linear-gradient(var(--sea),#081829 60%,var(--deep));padding-bottom:0;overflow:clip}
 .cosmos::before{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(1px 1px at 30% 70%,#ffdeaba6,transparent),radial-gradient(1.3px 1.3px at 20% 40%,#e2f7ff78,transparent),radial-gradient(1px 1px at 20% 40%,#e2f7ff55,transparent);background-size:157px 181px,241px 219px,97px 73px;mask-image:linear-gradient(transparent,#000 28%,#000 84%,transparent)}
 .cosmos .lead{color:var(--gold);margin-top:2rem}
-.cosmograph{--light:#87e2bf;margin:3rem auto 3.8rem;max-width:66rem;gap:7%}
+.cosmograph{--light:#87e2bf;margin:3rem auto 3.8rem;max-width:70rem;gap:7%;grid-template-columns:41% 1fr}
 .cosmograph[data-realm="0"]{--light:#b9c7f4}
 .cosmograph[data-realm="1"]{--light:#fffcf6}
 .cosmograph[data-realm="2"]{--light:#ffca68}
@@ -130,14 +141,34 @@ h2{font-size:clamp(3.1rem,6.2vw,6.35rem);letter-spacing:-.045em;line-height:1.02
 .inscription{color:var(--light);font:clamp(1.6rem,2.75vw,2.32rem)/1.4 "Geeza Pro","Times New Roman",serif;text-shadow:0 0 18px currentColor}
 .realms{margin:0}
 .realms summary small{font:1.2rem/1.2 "Geeza Pro","Times New Roman",serif}
-.realms summary span{width:.86rem;height:.86rem;border-radius:50%;border:1px solid #bfd0edaa}
-.realms details:nth-child(2) span{background:#fff6e9}
-.realms details:nth-child(3) span{background:#f7c36d}
-.realms details:nth-child(4) span{background:#76cba8}
-.realms details:nth-child(5) span{background:#e87063}
-.realms [open] span{box-shadow:0 0 13px var(--light)}
+.realms summary span{flex:none;width:.86rem;height:.86rem;border-radius:50%;border:1px solid #bfd0edaa}
+.realms details:nth-child(2) summary span{background:#fff6e9}
+.realms details:nth-child(3) summary span{background:#f7c36d}
+.realms details:nth-child(4) summary span{background:#76cba8}
+.realms details:nth-child(5) summary span{background:#e87063}
+.realms [open] summary span{box-shadow:0 0 13px var(--light)}
 .realms [open] summary,.realms [open] small{color:var(--light)}
-.realms p{padding-left:2.78rem}
+.list details{scroll-margin-top:1rem}
+.realms summary b{font:inherit}
+.realms summary i{display:block;letter-spacing:0;color:var(--soft);font:450 .91rem/1.4 DM,sans-serif;margin-top:.21rem}
+.realms summary small{flex:none}
+.meaning{padding:0 1rem 1.65rem 2.76rem;text-wrap:pretty}
+.realms .meaning p{padding:0;font:1.22rem/1.54 var(--text);color:var(--ink)}
+.meaning dl{margin:0}
+.meaning dl div{margin-top:1.07rem}
+.meaning dt{font:560 .78rem/1.42 DM,sans-serif;letter-spacing:.06em;color:var(--gold);text-transform:uppercase}
+.meaning dd{font:400 .97rem/1.55 DM,sans-serif;color:var(--soft);margin:.18rem 0 0}
+.meaning a{color:var(--light);text-decoration-color:var(--rule)}
+.meaning a:hover{text-decoration-color:currentColor}
+.hillside{display:flex;align-items:center;gap:.75rem;font-size:.94rem;margin-top:1.1rem}
+.hillside img{width:3rem;height:3rem;object-fit:cover;border-radius:50%}
+@media screen and (min-width:761px){
+  .cosmograph{align-items:start}
+  .sky{position:sticky;top:max(calc(var(--top) + 1rem),calc(50svh - 10rem))}
+}
+@media screen and (max-width:980px){
+  .meaning{padding-left:1rem;padding-right:.3rem}
+}
 .coda{text-align:center;margin-top:5.6rem;padding-bottom:6rem}
 .sunset{margin:auto auto 2.4rem;width:8rem;height:4.1rem;border-radius:8rem 8rem 0 0;border:1px solid var(--gold);background:radial-gradient(ellipse at 50% 110%,#ffc7789c,transparent 68%);position:relative}
 .sunset::after{content:"";position:absolute;height:1px;background:linear-gradient(90deg,transparent,var(--gold) 25%,#ffdc99,var(--gold) 75%,transparent);bottom:-1px;left:-46%;right:-46%}
@@ -169,7 +200,8 @@ footer .brand{font-size:1.7rem}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media(max-width:980px){
-  .landscape,.cosmograph{gap:4%;grid-template-columns:45% 1fr}
+  .landscape{gap:4%;grid-template-columns:45% 1fr}
+  .cosmograph{gap:4%;grid-template-columns:38% 1fr}
   .list summary{font-size:1.78rem}
   .list summary small{font-size:.86rem}
   .realms summary small{font-size:1.15rem}
@@ -199,7 +231,9 @@ footer .brand{font-size:1.7rem}
   .sky{max-width:22rem;margin:auto auto 1.3rem}
   .cosmograph{max-width:31rem;margin:2.1rem auto 3rem}
   .inscription{font-size:1.62rem}
-  .realms p{padding-left:2.3rem}
+  .meaning{padding-inline:0}
+  .realms .meaning p{font-size:1.16rem}
+  .realms summary i{font-size:.849rem}
   .label{font-size:.65rem}
   .chapter{font-size:1rem}
   .ornament{gap:.8rem}
@@ -216,7 +250,8 @@ footer .brand{font-size:1.7rem}
   .invitation{font-size:clamp(1.28rem,5.6vw,1.55rem);margin-top:.45rem;max-width:16.2em;padding:0 .15rem}
   .begin{font-size:.6rem;bottom:1.2%}
   .panorama{height:83%;top:auto;mask-image:linear-gradient(transparent,#000 24%)}
-  .cover{background:linear-gradient(#02111c,#062336)}
+  body:has(.life-walk) .panorama{height:80%;bottom:5%;mask-image:linear-gradient(transparent,#000 24%,#000 94%,transparent)}
+  .cover{background:linear-gradient(#02111c,var(--sea))}
   .cover::after{background:linear-gradient(0deg,var(--sea),#03111ca1 7%,transparent 13%)}
   .mast summary{gap:.73rem}
   .menu-icon{width:1.24rem}
@@ -243,6 +278,7 @@ footer .brand{font-size:1.7rem}
   h1{font-size:min(8.2vw,14.5svh);margin:.06em auto .12em}
   .invitation{font-size:1.23rem;max-width:none;margin:0}
   .panorama{height:100%;mask-image:none}
+  body:has(.life-walk) .panorama{height:93%;top:0;mask-image:linear-gradient(#000 94%,transparent)}
   .begin{font-size:.57rem;gap:.15rem;bottom:.25%}
   .begin svg{height:1.1rem}
 }
@@ -257,8 +293,18 @@ footer .brand{font-size:1.7rem}
   .prose,.field>p:first-child{font-size:1.08rem;line-height:1.55}
   .intro blockquote,.pull{font-size:1.7rem;break-inside:avoid;margin:1rem auto}
   .pull cite,.intro cite{margin-top:.65rem}
-  .realms [open] summary,.realms [open] small{color:var(--ink)}
+  .realms [open] summary,.realms [open] small,.meaning a{color:var(--ink)}
+  .nearby{margin-top:1.75rem}
+  .nearby h3{font-size:1.75rem}
+  .nearby p{font-size:1rem}
+  .realm-link,.hillside{display:none}
+  .meaning{padding:0 0 .75rem 2rem}
+  .meaning dl{display:grid;grid-template-columns:1fr 1fr;gap:.5rem 1.3rem;margin-top:.6rem}
+  .meaning dl div{margin:0}
+  .meaning dd{font-size:.87rem}
+  .realms .meaning p{font-size:1rem}
   .cosmograph,.landscape{display:block;margin:1rem auto}
+  .plate::after{display:none}
   .plate img{margin:auto;max-width:23rem}
   .list{margin-block:.5rem}
   .list summary{font-size:1.55rem;padding-block:.5rem}

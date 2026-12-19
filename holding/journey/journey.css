@@ -59,7 +59,7 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .landscape::before, .landscape::after { content: ""; }
 
 .landscape::before {
-  background: var(--ground) url("./first-light.jpg") 65% 55% / cover no-repeat;
+  background: var(--ground) url("./first-light.jpg") 88% 55% / cover no-repeat;
   transform: scale(1.02);
 }
 
@@ -266,16 +266,25 @@ body.interactive .chapter-inner { animation: appear 260ms ease-out both; }
 @media (max-width: 42rem) {
   .site-header { min-height: 4.6rem; }
   .chapter { padding-block: 3.55rem; }
-  .landscape::before { background-position: 63% 45%; }
+  .landscape::before { background-position: 94% 45%; }
   .landscape::after {
     background:
-      linear-gradient(0deg, #151214 1%, #151214e8 18%, #17141bc4 44%, #17141b96 66%, #17141b38 100%),
-      linear-gradient(90deg, #17141bb0, #17141b4d);
+      linear-gradient(0deg, #151214 0%, #1512142e 16%, #17141b29 26%, #17141bc4 43%, #17141b96 66%, #17141b38),
+      linear-gradient(90deg, #17141bc4, #17141b1a);
   }
   .chapter h1 { font-size: clamp(3.05rem, 12.5vw, 5rem); }
   .chapter--intro { padding-top: clamp(3rem, 9svh, 6rem); }
   .path-card { min-height: 6.6rem; }
   .path-title { font-size: 1.8rem; }
+}
+
+/* On shorter screens the paragraphs reach the bright part of the horizon. */
+@media (max-width: 54rem) {
+  body:has(#start[hidden]) .landscape::after,
+  body:not(.interactive) .landscape::after { background-color: #15121477; }
+}
+@media (max-width: 42rem) and (max-height: 45rem) {
+  .landscape::after { background-color: #15121469; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -7,6 +7,7 @@
 }
 .cover{background:var(--sea)}
 .cover::after{background:linear-gradient(0deg,var(--sea),#09101fa8 7%,transparent 15%)}
+.progressive-revelation .cover::after{background:linear-gradient(0deg,var(--sea),#110d20c7 8%,transparent 16%)}
 .cover-copy{top:16%;text-shadow:0 .12em .8em #07082066}
 .progressive-revelation h1{font-size:min(8.35vw,14.1svh)}
 .evolving-justice h1{font-size:min(10vw,15.8svh)}
@@ -17,11 +18,10 @@
 .wash{background:linear-gradient(var(--sea),var(--wash) 35%,var(--wash) 67%,var(--sea))}
 article .pane+.pane{padding-top:clamp(2rem,4vw,4rem)}
 article .pane:last-child{padding-bottom:1rem}
-.traditions,.responses{margin:3.5rem auto 0;max-width:53rem}
 .traditions div{display:grid;grid-template-columns:32% 1fr;padding:2.05rem 0;gap:4%;border-top:1px solid var(--rule)}
 .traditions div:last-child{border-bottom:1px solid var(--rule)}
-.responses h3,.reading h3{font-size:clamp(2.08rem,3.2vw,2.85rem);color:var(--gold);letter-spacing:-.025em}
-.reading p,.responses p,.traditions dd{font:1.12rem/1.72 var(--text);color:var(--soft)}
+.reading h3{font-size:clamp(2.08rem,3.2vw,2.85rem);color:var(--gold);letter-spacing:-.025em}
+.reading p,.traditions dd{font:1.12rem/1.72 var(--text);color:var(--soft)}
 .traditions{max-width:42rem;margin:2.5rem auto}
 .traditions div{padding:1.1rem .2rem;align-items:baseline;grid-template-columns:25% 1fr}
 .traditions dt{font:500 1.7rem/1.2 var(--serif);color:var(--gold)}
@@ -54,11 +54,6 @@ article .pane:last-child{padding-bottom:1rem}
 .echo .skyline text{font:500 70px var(--serif)}
 .spark{transition:transform .72s cubic-bezier(.22,.75,.29,1);filter:drop-shadow(0 0 3px currentColor)}
 .echo:has(.choices[hidden]){display:block}
-.responses{list-style:none;max-width:43rem;padding:0;counter-reset:stage;margin-block:4.25rem}
-.responses li{counter-increment:stage;position:relative;padding:0 0 3.6rem 4rem;margin-left:1.35rem;border-left:1px solid var(--rule)}
-.responses li:last-child{border-color:transparent;padding-bottom:0}
-.responses li::before{content:counter(stage,upper-roman);position:absolute;left:-1.55rem;top:-.05rem;color:var(--gold);border:1px solid var(--gold);width:3rem;height:3rem;border-radius:50%;font:500 1.28rem/3rem var(--serif);text-align:center;background:var(--sea);box-shadow:0 0 26px #deb87817}
-.responses p{margin-top:.92rem}
 .next{margin:5.5rem auto 4rem;text-align:center}
 .next a{display:block;margin-top:.5rem;font:500 clamp(1.85rem,3.25vw,3.2rem)/1.2 var(--serif);text-decoration:none}
 .next a span{color:var(--gold)}
@@ -81,9 +76,6 @@ article .pane:last-child{padding-bottom:1rem}
   .echo .choices button{font-size:.95rem;padding:.6rem .94rem}
   .reading{padding-top:1.75rem}
   .reading h3 small{margin-bottom:.68rem}
-  .responses li{padding-left:2.25rem;margin-left:1rem;padding-bottom:2.75rem}
-  .responses li::before{width:2rem;height:2rem;font-size:1rem;line-height:2rem;left:-1.06rem;top:.15rem}
-  .responses h3{font-size:1.93rem}
   .next{margin-top:4rem}
 }
 @media(orientation:landscape) and (max-height:560px){
@@ -102,12 +94,10 @@ article .pane:last-child{padding-bottom:1rem}
   .cover-copy{text-shadow:none}
   .wash{background:white}
   .echo .reading{padding-block:.6rem}
-  .responses{margin:1.5rem auto}
-  .responses li{padding-bottom:2rem}
-  .responses h3,.reading h3{font-size:1.75rem}
+  .reading h3{font-size:1.75rem}
   .orbits{max-width:26rem;margin:1.5rem auto}
   .traditions{margin:1.5rem auto}
   .traditions div{padding:.65rem .2rem}
   .echo,.reading[hidden]{display:block!important}
-  .reading,.responses li,.traditions div{break-inside:avoid}
+  .reading,.traditions div{break-inside:avoid}
 }

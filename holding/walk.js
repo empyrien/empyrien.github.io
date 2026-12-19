@@ -3,7 +3,8 @@
 (() => {
   const walk = document.querySelector('.walk');
   const stage = walk.querySelector('.stage');
-  const panels = [...walk.querySelectorAll('.scene')];
+  const scenes = walk.querySelector('.scenes');
+  const panels = [...scenes.querySelectorAll('.scene')];
   const last = panels.length - 1;
   const steps = walk.querySelector('.steps');
   const nav = walk.querySelector('.walk-nav');
@@ -13,6 +14,8 @@
   const toggle = walk.querySelector('.all-scenes');
   const help = walk.querySelector('.walk-help');
   const sky = walk.querySelector('.day-sky');
+  const valley = walk.querySelector('.valley');
+  const layers = walk.querySelectorAll('[data-from],[data-through]');
   const announcement = document.createElement('span');
   announcement.className = 'scene-status';
   announcement.setAttribute('role', 'status');
@@ -33,11 +36,13 @@
     b.setAttribute('aria-label', (i + 1) + '. ' + panel.dataset.name);
     if (sky) {
       b.innerHTML = sunIcon;
-      b.append(panel.dataset.name);
+      b.append(panel.dataset.name + ' ');
       const detail = document.createElement('small');
       detail.textContent = panel.dataset.principle;
       b.append(detail);
-      b.setAttribute('aria-label', (i + 1) + '. ' + panel.dataset.name + '. ' + panel.dataset.principle);
+      b.setAttribute('aria-label', (i + 1) + '. ' + panel.dataset.name + ' ' + panel.dataset.principle);
+    } else if (valley) {
+      b.textContent = panel.dataset.name;
     } else {
       b.title = panel.dataset.name;
     }
@@ -59,10 +64,18 @@
       else button.removeAttribute('aria-current');
     });
     current.textContent = number(i);
+    if (valley) {
+      valley.classList.toggle('changing', animate && prior >= 0 && !motion.matches);
+      for (const layer of layers) {
+        const from = Number(layer.dataset.from || 1);
+        const through = Number(layer.dataset.through || panels.length);
+        layer.classList.toggle('present', from <= i + 1 && i + 1 <= through);
+      }
+    }
     if (prior >= 0 && animate) {
       const scene = panels[i];
       announcement.textContent = (i + 1) + ' of ' + panels.length + '. ' + scene.dataset.name +
-        (sky ? '. ' + scene.querySelector('h3').textContent : '');
+        (sky || valley ? '. ' + scene.querySelector('h3').textContent : '');
     }
     steps.style.setProperty('--complete', (100 * i / last) + '%');
     prev.setAttribute('aria-disabled', String(!i));
@@ -83,6 +96,10 @@
     const excess = Math.max(0, stage.offsetHeight - available);
     if (excess > 0) inset -= excess;
     stage.style.setProperty('--adjust', excess + 'px');
+    // A second visit to the same fragment triggers native scrolling without
+    // hashchange. Align the whole stage, including the picture above the text.
+    const offset = scenes.getBoundingClientRect().top - stage.getBoundingClientRect().top;
+    stage.style.setProperty('--scene-offset', (offset - excess) + 'px');
     travel = Math.round(Math.max(300, Math.min(620, stage.offsetHeight * .61))) * last;
     walk.style.setProperty('--travel', travel + 'px');
     // Resizing moves the top of the story and changes the length of each step.
@@ -141,6 +158,7 @@
     toggle.textContent = on ? 'Show all' : 'Play on scroll';
     toggle.setAttribute('aria-pressed', String(!on));
     if (sky) sky.hidden = !on;
+    if (valley) valley.hidden = !on;
     if (on) {
       measure();
       if (sky && !light) {
