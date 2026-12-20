@@ -115,8 +115,8 @@ h2{font-size:clamp(3.1rem,6.2vw,6.35rem);letter-spacing:-.045em;line-height:1.02
 .map-grid.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:min(100%,52rem)}
 .map-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
 .map-grid .label{text-align:left;letter-spacing:.18em;margin-bottom:.45rem}
-.map-grid h3{font:500 clamp(1.46rem,2.1vw,1.84rem)/1.14 var(--serif);color:var(--ink);letter-spacing:-.022em;margin:0 0 .5rem}
-.map-grid p:not(.label){font:400 .97rem/1.62 DM,sans-serif;color:var(--soft);text-wrap:pretty}
+.map-grid h3,.map-grid h4{font:500 clamp(1.46rem,2.1vw,1.84rem)/1.14 var(--serif);color:var(--ink);letter-spacing:-.022em;margin:0 0 .5rem}
+.map-grid p:not(.label){font:400 .97rem/1.62 DM,sans-serif;color:var(--soft);text-wrap:pretty;margin:0}
 .map-grid strong{color:var(--ink);font-weight:560}
 .map-grid a{color:var(--gold);text-decoration-color:var(--rule)}
 .map-grid a:hover{text-decoration-color:currentColor}
@@ -125,16 +125,18 @@ h2{font-size:clamp(3.1rem,6.2vw,6.35rem);letter-spacing:-.045em;line-height:1.02
 }
 .bridge-lead{margin-top:2rem}
 .bridge-next{max-width:40rem;margin:2.2rem auto 0;font:400 1.2rem/1.75 var(--text);color:var(--soft);text-wrap:pretty}
+.bridge-next+.bridge-next{margin-top:1.15rem}
 .bridge-next strong{color:var(--ink);font-weight:400}
 .bridge-next em{color:var(--gold)}
 .table-guide{text-align:center;max-width:42rem;margin:0 auto 1.6rem;text-wrap:balance}
 .next{margin:5.5rem auto 4rem;text-align:center}
 .next a{display:block;margin-top:.5rem;font:500 clamp(1.85rem,3.25vw,3.2rem)/1.2 var(--serif);text-decoration:none}
 .next a span{color:var(--gold)}
-.nearby{max-width:39rem;margin:clamp(3.6rem,7vw,6.6rem) auto 0;text-align:center;text-wrap:balance}
-.nearby h3{font:500 clamp(2.35rem,4.3vw,3.35rem)/1.1 var(--serif);letter-spacing:-.025em}
+.nearby{max-width:54rem;margin:clamp(3.6rem,7vw,6.6rem) auto 0;text-align:center;text-wrap:balance}
+.nearby h3{font:500 clamp(2.35rem,4.3vw,3.35rem)/1.1 var(--serif);letter-spacing:-.025em;max-width:39rem;margin:0 auto}
 .nearby h3 em{color:var(--gold)}
-.nearby p{font:1.21rem/1.6 var(--text);margin:1.2rem auto}
+.nearby>p{font:1.21rem/1.6 var(--text);max-width:39rem;margin:1.2rem auto}
+.hillside-takeaways{margin-top:2.1rem;margin-bottom:1.6rem}
 .nearby .pull{margin:.9em auto;font-style:normal}
 .nearby cite{margin-top:.85rem}
 .nearby a:hover{text-decoration-color:currentColor}
@@ -339,7 +341,7 @@ footer .brand{font-size:1.7rem}
   .coda{padding:0;margin-top:2rem;break-inside:avoid}
   .map-grid{break-inside:avoid;margin:1.2rem auto;padding:.9rem 0;gap:1.2rem}
   .map-grid>div{break-inside:avoid}
-  .map-grid h3{font-size:1.35rem}
+  .map-grid h3,.map-grid h4{font-size:1.35rem}
   .map-grid p:not(.label){font-size:.88rem}
   .bridge-next{font-size:1.05rem;margin-top:1.2rem}
   .next{display:none}

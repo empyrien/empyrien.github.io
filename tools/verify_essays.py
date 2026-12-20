@@ -28,7 +28,7 @@ def settle(page):
 
 def check_walk(page, route):
     ids = page.locator(".scene").evaluate_all("nodes => nodes.map(n => n.id)")
-    assert len(ids) == {DAWNS: 9, BIRTHS: 11, JUSTICE: 4}[route]
+    assert len(ids) == {DAWNS: 9, BIRTHS: 5, JUSTICE: 4}[route]
 
     def selected(i):
         expect(page.locator(".scene.selected")).to_have_id(ids[i])
@@ -94,13 +94,14 @@ def check_walk(page, route):
         page.locator('#differences [href="#light-8"]').click()
         selected(7)
     elif route == BIRTHS:
-        for scene in ["forming", "birth", "sharing", "keepsakes"]:
+        for scene in ["worlds", "limbs", "senses", "threshold", "beyond"]:
             button = page.locator(f'.steps [aria-controls="{scene}"]')
             label = button.locator("span")
             expect(label).to_be_visible()
             assert label.inner_text() in button.get_attribute("aria-label")
             label.click()
             selected(ids.index(scene))
+            expect(page.locator(f"#{scene} .medallion:visible")).to_have_count(2)
         page.locator(".steps button").last.click()
         page.locator("#cite-4").click()
         expect(page.locator("#note-4")).to_be_in_viewport()
