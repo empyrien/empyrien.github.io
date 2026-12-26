@@ -1,8 +1,6 @@
-// Both biblical passages are in the HTML for print and non-scripted readers.
-const explorer = document.querySelector('.explorer');
-const choices = explorer.querySelector('.choices');
-const canvas = explorer.querySelector('.skyline');
-const readings = Array.from(explorer.querySelectorAll('.reading'));
+// Lamech and Peter are both visible. Re-use exactly the same 77 points.
+const canvas = document.querySelector('.skyline');
+const readings = [...document.querySelectorAll('.reading')];
 
 function draw(parent, type, attributes = {}) {
   const el = document.createElementNS('http://www.w3.org/2000/svg', type);
@@ -39,35 +37,21 @@ function constellation() {
 }
 
 const render = constellation();
-const buttons = readings.map((panel, i) => {
-  const button = document.createElement('button');
-  button.type = 'button';
-  button.textContent = panel.dataset.label;
-  button.setAttribute('aria-controls', panel.id);
-  button.addEventListener('click', () => {
-    chooseReading(i);
-    history.replaceState(null, '', '#'+panel.id);
-  });
-  choices.append(button);
-  return button;
+canvas.hidden = false;
+let current = -1;
+function lightReading(index) {
+  if (current === index) return;
+  current = index;
+  render(index);
+}
+function followText() {
+  const second = readings[1].getBoundingClientRect();
+  lightReading(Number(second.top + second.height * .35 < innerHeight * .65));
+}
+readings.forEach((passage,index) => {
+  passage.addEventListener('pointerenter', () => lightReading(index));
+  passage.addEventListener('focusin', () => lightReading(index));
 });
-
-function chooseReading(i) {
-  render(i);
-  readings.forEach((el,n) => {
-    el.hidden = n !== i;
-    buttons[n].setAttribute('aria-pressed',String(n === i));
-  });
-  updateHeader();
-}
-function followFragment() {
-  const panel = document.getElementById(location.hash.slice(1))?.closest('.reading');
-  if (!panel) return;
-  chooseReading(readings.indexOf(panel));
-  explorer.scrollIntoView({block:'center',behavior:'instant'});
-}
-
-choices.hidden = canvas.hidden = false;
-chooseReading(0);
-followFragment();
-window.addEventListener('hashchange', followFragment);
+followText();
+window.addEventListener('scroll', followText, {passive:true});
+window.addEventListener('resize', followText);

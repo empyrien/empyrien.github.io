@@ -24,14 +24,13 @@
   }
   buttons.forEach((button, index) => button.addEventListener('click', () => {
     choose(index);
-    history.replaceState(null, '', index ? '#kindness' : '#teachings');
+    history.replaceState(null, '', index ? '#kindness' : '#differences');
   }));
   const follow = () => {
     if (location.hash === '#kindness' || location.hash === '#differences') {
       choose(Number(location.hash === '#kindness'));
       controls.scrollIntoView({behavior:'instant',block:'start'});
     }
-    if (location.hash === '#teachings') choose(0);
   };
   controls.hidden = false;
   choose(0);

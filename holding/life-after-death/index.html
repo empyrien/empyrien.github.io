@@ -1,17 +1,17 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="life-after-death">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#041520">
   <title>Life after Death · A Bahá’í Perspective · Empyrien</title>
-  <meta name="description" content="Compare life in the womb with life on earth side by side. How does this life build spiritual capacities for the next world, and where is that world?">
+  <meta name="description" content="Imagine explaining the sea to a child still in the womb. What might birth teach us about death? A Bahá’í reflection on the life of the soul.">
   <link rel="canonical" href="https://www.empyrien.com/life-after-death/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Empyrien">
   <meta property="og:title" content="Life after Death · A Bahá’í Perspective">
-  <meta property="og:description" content="Compare life in the womb with life on earth side by side. What is the soul developing for the next world, and where is it?">
+  <meta property="og:description" content="Imagine explaining the sea to a child still in the womb. What might birth teach us about death? A Bahá’í reflection on the life of the soul.">
   <meta property="og:url" content="https://www.empyrien.com/life-after-death/">
   <meta property="og:image" content="https://www.empyrien.com/life-after-death/horizon.jpg">
   <meta property="og:image:alt" content="A woman in gold looks out over the sea as an arc of light rises on the horizon.">
@@ -20,31 +20,35 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/cormorant-i.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="horizon.jpg" as="image">
-  <link rel="stylesheet" href="life.css">
-  <link rel="stylesheet" href="/walk.css">
-  <script src="/reader.js" defer></script>
-  <script src="/walk.js" defer></script>
-  <script src="life.js?v=3" defer></script>
+  <link rel="stylesheet" href="life.css?v=4">
+  <link rel="stylesheet" href="/essays.css?v=4">
+  <link rel="stylesheet" href="/walk.css?v=4">
+  <script src="/reader.js?v=4" defer></script>
+  <script src="/walk.js?v=4" defer></script>
+  <script src="life.js?v=4" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#preface">Skip to the essay</a>
   <header class="mast">
     <a class="brand" href="/" aria-label="Empyrien home"><svg class="seal" viewBox="-100 -100 200 200" fill="none" stroke="currentColor" stroke-width="5.2" stroke-linejoin="round" aria-hidden="true"><path d="M0 -86 84.69 -14.93 29.41 80.81 -74.48 43 -55.28 -65.88 55.28 -65.88 74.48 43 -29.41 80.81 -84.69 -14.93Z"/><path d="M0 -86 29.41 80.81 -55.28 -65.88 74.48 43 -84.69 -14.93 84.69 -14.93 -74.48 43 55.28 -65.88 -29.41 80.81Z"/></svg>Empyrien</a>
+    <a class="running-title" href="#top">Life after Death</a>
     <nav aria-label="Reading tools">
       <a class="sources-link" href="#sources"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1Zm0 0v14"/></svg>Sources</a>
       <details id="contents">
         <summary>Chapters <span class="menu-icon"></span></summary>
         <div class="contents-list">
-          <a href="#top"><i>✦</i>Life after Death</a>
-          <a href="#preface"><i>§</i>What we can know</a>
-          <a href="#womb"><i>I</i>The womb mirror</a>
-          <a href="#limbs"><i>·</i>Capacities &amp; senses</a>
-          <a href="#threshold"><i>·</i>Death as a second birth</a>
-          <a href="#kingdoms"><i>II</i>Where is the next world?</a>
-          <a href="#soul"><i>III</i>Life in the next world</a>
-          <a href="#cosmology"><i>IV</i>Bahá’í cosmology</a>
-          <a href="#sources"><i>✧</i>Sources &amp; further reading</a>
+          <a class="book-title" href="#top">Life after Death</a>
+          <a href="#preface">The child’s question</a>
+          <a href="#womb">Two births</a>
+          <a href="#evidence">Where the analogy ends</a>
+          <a href="#kingdoms">The hillside</a>
+          <a href="#soul">After someone dies</a>
+          <a href="#cosmology">Five names for the worlds of God</a>
+          <a href="#return">A word on the page</a>
+          <a href="#sources">Sources &amp; further reading</a>
+          <p class="label">Other essays</p>
+          <a href="/evolving-justice/">Evolving Justice <span aria-hidden="true">↗</span></a>
+          <a href="/progressive-revelation/">Progressive Revelation <span aria-hidden="true">↗</span></a>
         </div>
       </details>
     </nav>
@@ -53,242 +57,183 @@
 
   <main>
     <div class="cover">
-      <img class="panorama" src="horizon.jpg" alt="" width="1751" height="898" fetchpriority="high">
+      <img class="panorama" src="sea.webp" srcset="sea-sm.webp 900w, sea.webp 1536w" sizes="(max-width: 760px) 125vw, 100vw" width="1536" height="1024" alt="At the mouth of a cave a girl holds a shell to her ear. Beyond her, a white sail crosses the sunlit sea." fetchpriority="high">
       <div class="cover-copy">
-        <p class="label ornament">A Bahá’í perspective</p>
-        <h1>Life <em>after</em> Death</h1>
-        <p class="invitation">In the womb, we grow eyes for this world. What are we growing here?</p>
+        <p class="label">Life after Death</p>
+        <h1>How would you<br> describe <em>the sea?</em></h1>
+        <p class="situation">Imagine you could speak to a child still in the womb. Where would you begin?</p>
+        <div class="answers">
+          <details class="reply" data-return="You began with blue. Years later, a child is sounding out that very word. You know it. You wait.">
+            <summary>With the colour blue<span class="change">Change</span><span class="arrow" aria-hidden="true"></span></summary>
+            <div class="follow-up">
+              <p>“Blue like the sky,” you say. Then you remember. She has never seen the sky either.</p>
+              <h2>What is she growing that will one day let her see <em>both?</em></h2>
+              <a class="read-on" href="#preface">Stay with the child <span aria-hidden="true">↓</span></a>
+            </div>
+          </details>
+          <details class="reply" data-return="You began with a sound. Years later, a child is sounding out a word. You could finish it for her. You wait.">
+            <summary>With the sound of waves<span class="change">Change</span><span class="arrow" aria-hidden="true"></span></summary>
+            <div class="follow-up">
+              <p>You make the sound of water breaking on the shore. She hears your voice rise and fall.</p>
+              <h2>How much of the ocean can fit into <em>a sound?</em></h2>
+              <a class="read-on" href="#preface">Stay with the child <span aria-hidden="true">↓</span></a>
+            </div>
+          </details>
+          <details class="reply" data-return="You began in silence. Years later, a child is struggling to read a word. You could say it for her. You wait.">
+            <summary>I don’t think I could<span class="change">Change</span><span class="arrow" aria-hidden="true"></span></summary>
+            <div class="follow-up">
+              <p>Suppose every description fails. The child concludes there can be no such place.</p>
+              <h2>What does your silence tell her about <em>the sea?</em></h2>
+              <a class="read-on" href="#preface">Stay with the child <span aria-hidden="true">↓</span></a>
+            </div>
+          </details>
+        </div>
+        <a class="read-on skip-dialogue" href="#preface">Read on <span aria-hidden="true">↓</span></a>
       </div>
-      <a class="begin label" href="#preface">Begin reading<svg viewBox="0 0 20 28" aria-hidden="true"><path d="M10 1v24M3 18l7 7 7-7"/></svg></a>
     </div>
 
     <article>
-      <section class="intro pane" id="preface" aria-labelledby="intro-title">
-        <h2 class="label ornament" id="intro-title">What we can know</h2>
-        <blockquote>
-          <p>“Its teachings revolve around the fundamental principle that religious truth is not absolute but relative, that Divine Revelation is progressive, not final.”</p>
-          <cite>Shoghi Effendi, the Guardian <span>·</span> The World Order of Bahá’u’lláh&#8288;<sup><a class="note" id="cite-1" aria-label="Source 1" href="#note-1">1</a></sup></cite>
-        </blockquote>
+      <section class="pane hinge" id="preface" aria-labelledby="intro-title">
         <div class="prose">
-          <p>Why begin an essay on life after death with <a href="/progressive-revelation/">progressive revelation</a>? Because scripture speaks to each age in language it can understand.&#8288;<sup><a class="note" id="cite-2" aria-label="Source 2" href="#note-2">2</a></sup> Earlier faiths often pictured the afterlife in vivid physical symbols—gardens, feasts or fire. As humanity matures,&#8288;<sup><a class="note" id="cite-3" aria-label="Source 3" href="#note-3">3</a></sup> the Bahá’í Writings look past literal geography to describe the reality of the soul.</p>
-          <p>Even so, a non-physical world cannot be mapped directly with physical senses. Instead, Bahá’u’lláh and ‘Abdu’l‑Bahá guide us through <strong>three connected metaphors</strong>—each answering a distinct question:</p>
-        </div>
-        <div class="map-grid three" aria-label="Three metaphors in this essay">
-          <div>
-            <p class="label">I · The womb mirror</p>
-            <h3>How this life prepares us</h3>
-            <p>Side by side: just as the womb grows physical organs for earth, earthly life grows <strong>spiritual capacities</strong> for the next world.</p>
-          </div>
-          <div>
-            <p class="label">II · Four kingdoms</p>
-            <h3>Where the next world is</h3>
-            <p>Not out in space, but <strong>within this world</strong>—unseen the way a deer is unseen by a pine tree standing beside it.</p>
-          </div>
-          <div>
-            <p class="label">IV · Sun &amp; five realms</p>
-            <h3>How it all fits</h3>
-            <p>One map of <strong>five realms</strong> linking this earth, the world of souls, God’s Messengers and the unknowable Source.</p>
-          </div>
-        </div>
-        <div class="prose bridge-lead">
-          <p>‘Abdu’l‑Bahá starts with a comparison every one of us has already lived through: hold life in the womb directly beside life on earth, step for step.</p>
+          <p class="label">Before birth</p>
+          <h2 id="intro-title">She can’t picture the sea.<br> <em>Her eyes are forming anyway.</em></h2>
+          <p>Now change places with her. Someone tries to tell you what life is like after death. Every word they use comes from a world you already know.</p>
+          <p>‘Abdu’l‑Bahá offers an analogy. The womb is where the child grows the body she will use here. What if this life does the same for the soul?</p>
+          <details class="aside-note">
+            <summary>Why do religious teachings use images?</summary>
+            <div>
+              <p>You might compare the rhythm of the waves to a heartbeat. The comparison works because it begins with something familiar. It also leaves most of the ocean out.</p>
+              <p>Bahá’ís understand <a href="/progressive-revelation/">revelation</a> as an ongoing conversation between God and humanity.&#8288;<sup><a class="note" id="cite-1" aria-label="Source 1" href="#note-1">1</a></sup> Each age receives as much as it can take in.&#8288;<sup><a class="note" id="cite-2" aria-label="Source 2" href="#note-2">2</a></sup> As our understanding grows,&#8288;<sup><a class="note" id="cite-3" aria-label="Source 3" href="#note-3">3</a></sup> a garden, a flame or a birth can tell us something new.</p>
+            </div>
+          </details>
         </div>
       </section>
 
-      <section class="walk life-walk pair-walk" id="womb" aria-labelledby="womb-title">
+      <section class="walk pair-walk" id="womb" aria-labelledby="womb-title">
         <div class="stage">
           <div class="walk-top">
-            <h2 class="label" id="womb-title">I &nbsp; · &nbsp; The womb mirror</h2>
-            <div class="walk-tools">
-              <button type="button" class="all-scenes" aria-pressed="false" hidden>Show all</button>
-              <a href="#kingdoms">Where is it? <span aria-hidden="true">↓</span></a>
-            </div>
+            <h2 class="label" id="womb-title">Two births · An analogy</h2>
+            <button type="button" class="all-scenes" aria-pressed="false" hidden>Show all</button>
           </div>
-          <div class="walk-body">
-            <div class="scenes">
-              <section class="scene" id="worlds" data-name="Two confined worlds" data-milestone="Two worlds">
-                <header class="pair-head">
-                  <p class="label">Parallel 01 · Why we can’t picture it</p>
-                  <h3>Two confined <em>worlds</em></h3>
-                  <p class="pair-thesis">Inside a smaller world, you have no way to imagine the vaster reality outside it.</p>
-                </header>
-                <div class="pair-sides">
-                  <div class="side womb-side">
-                    <div class="medallion">
-                      <img src="story/forming.webp" srcset="story/forming-sm.webp 640w, story/forming.webp 1120w" sizes="(max-width: 760px) 34vw, 240px" width="1120" height="1120" alt="An early embryo curls in a sea of amber light." decoding="async">
-                    </div>
-                    <div class="side-copy">
-                      <p class="side-tag">In the womb</p>
-                      <h4>Enclosed in darkness</h4>
-                      <p>Warm, quiet and bounded. An unborn child knows no sky, colour or sea—the womb feels like the entire universe.</p>
-                    </div>
-                  </div>
-                  <div class="mirror-axis" aria-hidden="true"><span>≈</span></div>
-                  <div class="side life-side">
-                    <div class="medallion">
-                      <img src="story/patience.webp" srcset="story/patience-sm.webp 640w, story/patience.webp 1120w" sizes="(max-width: 760px) 34vw, 240px" width="1120" height="1120" alt="A teacher and pupil sit in a sunlit room whose arched window opens onto a distant blue sea." decoding="async">
-                    </div>
-                    <div class="side-copy">
-                      <p class="side-tag">In this life</p>
-                      <h4>Enclosed in space &amp; time</h4>
-                      <p>Bahá’u’lláh compares all of earthly life to a womb. Bound to physical senses, we cannot picture a spiritual world directly either.</p>
-                    </div>
-                  </div>
+          <div class="scenes">
+            <section class="scene" id="worlds" data-name="Worlds">
+              <h3>What can she <em>imagine?</em></h3>
+              <div class="pair-sides">
+                <div class="side">
+                  <div class="medallion"><img src="story/forming.webp" srcset="story/forming-sm.webp 640w, story/forming.webp 1120w" sizes="(max-width: 760px) 36vw, 288px" width="1120" height="1120" alt="An early embryo curls in a sea of amber light." loading="lazy" decoding="async"></div>
+                  <h4 class="side-tag">In the womb</h4>
+                  <p>The child has never stood on a shore. How could she picture a sea that stretches past the horizon?</p>
                 </div>
-              </section>
-
-              <section class="scene" id="limbs" data-name="Tools before they’re needed" data-milestone="Capacities">
-                <header class="pair-head">
-                  <p class="label">Parallel 02 · Why we grow virtues here</p>
-                  <h3>Tools for the <em>world ahead</em></h3>
-                  <p class="pair-thesis">Both worlds ask us to develop capacities whose true purpose only becomes clear after we leave.</p>
-                </header>
-                <div class="pair-sides">
-                  <div class="side womb-side">
-                    <div class="medallion">
-                      <img src="story/hands.webp" srcset="story/hands-sm.webp 640w, story/hands.webp 1120w" sizes="(max-width: 760px) 34vw, 240px" width="1120" height="1120" alt="A small hand reaches towards the light, fingers spread." decoding="async">
-                    </div>
-                    <div class="side-copy">
-                      <p class="side-tag">Womb · Physical limbs</p>
-                      <h4>Hands with nothing to hold</h4>
-                      <p>Fingers, legs and lungs form in fluid where they serve no real use yet—built entirely for the day she enters open air.</p>
-                    </div>
-                  </div>
-                  <div class="mirror-axis" aria-hidden="true"><span>≈</span></div>
-                  <div class="side life-side">
-                    <div class="medallion">
-                      <img src="story/sharing.webp" srcset="story/sharing-sm.webp 640w, story/sharing.webp 1120w" sizes="(max-width: 760px) 34vw, 240px" width="1120" height="1120" alt="A girl breaks bread and offers a piece to a boy." decoding="async">
-                    </div>
-                    <div class="side-copy">
-                      <p class="side-tag">This life · Spiritual limbs</p>
-                      <h4>Generosity, courage &amp; patience</h4>
-                      <p>You can survive physically without sharing bread, telling the truth or staying steady in a storm. Yet those choices grow the soul’s own limbs.</p>
-                    </div>
-                  </div>
+                <span class="mirror-axis" aria-hidden="true">≈</span>
+                <div class="side">
+                  <div class="medallion"><img src="story/patience.webp" srcset="story/patience-sm.webp 640w, story/patience.webp 1120w" sizes="(max-width: 760px) 36vw, 288px" width="1120" height="1120" alt="A teacher and pupil sit in a sunlit room whose arched window opens onto a distant blue sea." loading="lazy" decoding="async"></div>
+                  <h4 class="side-tag">In this life</h4>
+                  <p>She grows up to be a teacher. A pupil asks what happens when we die. Now it’s the teacher who can’t picture what lies ahead.</p>
                 </div>
-              </section>
-
-              <section class="scene" id="senses" data-name="Senses for unseen light" data-milestone="Senses">
-                <header class="pair-head">
-                  <p class="label">Parallel 03 · How virtues work after death</p>
-                  <h3>Senses for <em>unseen light</em></h3>
-                  <p class="pair-thesis">Spiritual virtues are not scores for a courtroom—they are the inner senses by which the soul perceives the next world.</p>
-                </header>
-                <div class="pair-sides">
-                  <div class="side womb-side">
-                    <div class="medallion">
-                      <img src="story/listening.webp" srcset="story/listening-sm.webp 640w, story/listening.webp 1120w" sizes="(max-width: 760px) 34vw, 240px" width="1120" height="1120" alt="A close view of an unborn child’s ear, cheek and closed eyelid in warm light." decoding="async">
-                    </div>
-                    <div class="side-copy">
-                      <p class="side-tag">Womb · Physical senses</p>
-                      <h4>Eyes forming in the dark</h4>
-                      <p>Eyes develop before a single ray of daylight reaches them. Without them, a child would arrive in morning light unable to see a face.</p>
-                    </div>
-                  </div>
-                  <div class="mirror-axis" aria-hidden="true"><span>≈</span></div>
-                  <div class="side life-side">
-                    <div class="medallion">
-                      <img src="story/bedside.webp" srcset="story/bedside-sm.webp 640w, story/bedside.webp 1120w" sizes="(max-width: 760px) 34vw, 240px" width="1120" height="1120" alt="At dusk, an elderly woman with closed eyes smiles as a younger woman reads aloud at her bedside." decoding="async">
-                    </div>
-                    <div class="side-copy">
-                      <p class="side-tag">This life · Spiritual senses</p>
-                      <h4>Love &amp; perception endure</h4>
-                      <p>As physical sight dims with age, love and truthfulness stand whole. Like eyes for daylight, spiritual qualities are how the soul perceives God’s world.</p>
-                    </div>
-                  </div>
+              </div>
+            </section>
+            <section class="scene" id="limbs" data-name="Hands">
+              <h3>What does it take <em>to share?</em></h3>
+              <div class="pair-sides">
+                <div class="side">
+                  <div class="medallion"><img src="story/hands.webp" srcset="story/hands-sm.webp 640w, story/hands.webp 1120w" sizes="(max-width: 760px) 36vw, 288px" width="1120" height="1120" alt="A small hand reaches towards the light, fingers spread." loading="lazy" decoding="async"></div>
+                  <h4 class="side-tag">In the womb</h4>
+                  <p>Long before she holds a loaf of bread, the fingers that will break it are taking shape.</p>
                 </div>
-              </section>
-
-              <section class="scene" id="threshold" data-name="Loss from inside, birth from outside" data-milestone="Threshold">
-                <header class="pair-head">
-                  <p class="label">Parallel 04 · What death actually is</p>
-                  <h3>Loss from inside, <em>birth</em> from outside</h3>
-                  <p class="pair-thesis">Leaving a smaller world looks like an ending from within—and a beginning from beyond.</p>
-                </header>
-                <div class="pair-sides">
-                  <div class="side womb-side">
-                    <div class="medallion">
-                      <img src="story/birth.webp" srcset="story/birth-sm.webp 640w, story/birth.webp 1120w" sizes="(max-width: 760px) 34vw, 240px" width="1120" height="1120" alt="A newborn baby wrapped in gold looks up and grasps a parent’s finger." decoding="async">
-                    </div>
-                    <div class="side-copy">
-                      <p class="side-tag">First birth · Leaving womb</p>
-                      <h4>The shelter stays behind</h4>
-                      <p>Everything that nourished her inside the womb is left behind. Yet she does not vanish—she draws her first breath and meets her mother’s face.</p>
-                    </div>
-                  </div>
-                  <div class="mirror-axis" aria-hidden="true"><span>≈</span></div>
-                  <div class="side life-side">
-                    <div class="medallion">
-                      <img src="story/keepsakes.webp" srcset="story/keepsakes-sm.webp 640w, story/keepsakes.webp 1120w" sizes="(max-width: 760px) 34vw, 240px" width="1120" height="1120" alt="A gold shawl hangs on an empty chair beside a window overlooking the sea. A shell and blue ribbon rest on two books." decoding="async">
-                    </div>
-                    <div class="side-copy">
-                      <p class="side-tag">Second birth · Leaving body</p>
-                      <h4>The body stays behind</h4>
-                      <p>At death, the physical body, shawl, books and shell remain here. What looks like an empty chair from our side is the soul stepping free.</p>
-                    </div>
-                  </div>
+                <span class="mirror-axis" aria-hidden="true">≈</span>
+                <div class="side">
+                  <div class="medallion"><img src="story/sharing.webp" srcset="story/sharing-sm.webp 640w, story/sharing.webp 1120w" sizes="(max-width: 760px) 36vw, 288px" width="1120" height="1120" alt="A girl breaks bread and offers a piece to a boy." loading="lazy" decoding="async"></div>
+                  <h4 class="side-tag">In this life</h4>
+                  <p>She notices a boy watching her eat. She breaks the loaf and gives him the larger piece. What else is taking shape as she learns to share?</p>
                 </div>
-              </section>
-
-              <section class="scene" id="beyond" data-name="What was formed unfolds" data-milestone="Unfolding">
-                <header class="pair-head">
-                  <p class="label">Parallel 05 · Where growth continues</p>
-                  <h3>What was formed <em>unfolds</em></h3>
-                  <p class="pair-thesis">Every capacity quietly built in confinement finally meets the boundless reality it was made for.</p>
-                </header>
-                <div class="pair-sides">
-                  <div class="side womb-side">
-                    <div class="medallion">
-                      <img src="story/sea.webp" srcset="story/sea-sm.webp 640w, story/sea.webp 1120w" sizes="(max-width: 760px) 34vw, 240px" width="1120" height="1120" alt="A girl in a gold dress holds a shell to her ear at the edge of a wide blue sea." decoding="async">
-                    </div>
-                    <div class="side-copy">
-                      <p class="side-tag">After birth · This earth</p>
-                      <h4>A whole ocean opens</h4>
-                      <p>Eyes and ears shaped in nine quiet months open onto faces, music, sunlight and a vast sea no embryo could ever guess.</p>
-                    </div>
-                  </div>
-                  <div class="mirror-axis" aria-hidden="true"><span>≈</span></div>
-                  <div class="side life-side">
-                    <div class="medallion">
-                      <img src="story/beyond.webp" srcset="story/beyond-sm.webp 640w, story/beyond.webp 1120w" sizes="(max-width: 760px) 34vw, 240px" width="1120" height="1120" alt="A sweep of golden light over the sea recalls the curve of the womb." decoding="async">
-                    </div>
-                    <div class="side-copy">
-                      <p class="side-tag">After death · Next world</p>
-                      <h4>Endless spiritual growth</h4>
-                      <p>Love, courage, generosity and wisdom open onto a boundless spiritual world—where the soul recognises loved ones and keeps growing forever.&#8288;<sup><a class="note" id="cite-4" aria-label="Source 4" href="#note-4">4</a></sup></p>
-                    </div>
-                  </div>
+              </div>
+            </section>
+            <section class="scene" id="senses" data-name="Senses">
+              <h3>What can a voice <em>carry?</em></h3>
+              <div class="pair-sides">
+                <div class="side">
+                  <div class="medallion"><img src="story/listening.webp" srcset="story/listening-sm.webp 640w, story/listening.webp 1120w" sizes="(max-width: 760px) 36vw, 288px" width="1120" height="1120" alt="A close view of an unborn child’s ear, cheek and closed eyelid in warm light." loading="lazy" decoding="async"></div>
+                  <h4 class="side-tag">In the womb</h4>
+                  <p>An ear takes shape. One day she will know a friend by the sound of a single word.</p>
                 </div>
-              </section>
-            </div>
+                <span class="mirror-axis" aria-hidden="true">≈</span>
+                <div class="side">
+                  <div class="medallion"><img src="story/bedside.webp" srcset="story/bedside-sm.webp 640w, story/bedside.webp 1120w" sizes="(max-width: 760px) 36vw, 288px" width="1120" height="1120" alt="At dusk, an elderly woman with closed eyes smiles as a younger woman reads aloud at her bedside." loading="lazy" decoding="async"></div>
+                  <h4 class="side-tag">In this life</h4>
+                  <p>The teacher is old now. A former pupil reads aloud by her bed. She hears the words. How does she recognise the love in them?</p>
+                </div>
+              </div>
+            </section>
+            <section class="scene" id="threshold" data-name="Leaving">
+              <h3>What stays <em>behind?</em></h3>
+              <div class="pair-sides">
+                <div class="side">
+                  <div class="medallion"><img src="story/birth.webp" srcset="story/birth-sm.webp 640w, story/birth.webp 1120w" sizes="(max-width: 760px) 36vw, 288px" width="1120" height="1120" alt="A newborn baby wrapped in gold looks up and grasps a parent’s finger." loading="lazy" decoding="async"></div>
+                  <h4 class="side-tag">At birth</h4>
+                  <p>She leaves the shelter that sustained her. For the first time she draws breath.</p>
+                </div>
+                <span class="mirror-axis" aria-hidden="true">≈</span>
+                <div class="side">
+                  <div class="medallion"><img src="story/keepsakes.webp" srcset="story/keepsakes-sm.webp 640w, story/keepsakes.webp 1120w" sizes="(max-width: 760px) 36vw, 288px" width="1120" height="1120" alt="A gold shawl hangs on an empty chair beside a window overlooking the sea. A shell and blue ribbon rest on two books." loading="lazy" decoding="async"></div>
+                  <h4 class="side-tag">At death</h4>
+                  <p>The teacher’s chair is empty. Her books, shawl and shell are still here. If this is a second birth, what has she taken with her?</p>
+                </div>
+              </div>
+            </section>
+            <section class="scene" id="beyond" data-name="Beyond">
+              <h3>What was she <em>growing?</em></h3>
+              <div class="pair-sides">
+                <div class="side">
+                  <div class="medallion"><img src="story/sea.webp" srcset="story/sea-sm.webp 640w, story/sea.webp 1120w" sizes="(max-width: 760px) 36vw, 288px" width="1120" height="1120" alt="A girl in a gold dress holds a shell to her ear at the edge of a wide blue sea." loading="lazy" decoding="async"></div>
+                  <h4 class="side-tag">After birth</h4>
+                  <p>The eyes that formed before she knew the word “blue” open one day on the sea.</p>
+                </div>
+                <span class="mirror-axis" aria-hidden="true">≈</span>
+                <div class="side">
+                  <div class="medallion"><img src="story/beyond.webp" srcset="story/beyond-sm.webp 640w, story/beyond.webp 1120w" sizes="(max-width: 760px) 36vw, 288px" width="1120" height="1120" alt="A sweep of golden light over the sea recalls the curve of the womb." loading="lazy" decoding="async"></div>
+                  <h4 class="side-tag">After death</h4>
+                  <p>Bahá’u’lláh teaches that her soul lives on and continues to grow. What might love let her perceive there?&#8288;<sup><a class="note" id="cite-4" aria-label="Source 4" href="#note-4">4</a></sup></p>
+                </div>
+              </div>
+            </section>
           </div>
-          <div class="walk-bottom">
-            <div class="steps" role="group" aria-label="Five parallels between two births" hidden></div>
-            <div class="walk-nav" hidden>
-              <button type="button" class="previous" aria-label="Previous parallel"><svg viewBox="0 0 28 20" aria-hidden="true"><path d="M26 10H2m8-8-8 8 8 8"/></svg></button>
-              <span class="counter"><span class="current-number">01</span> <span aria-hidden="true">/</span> <span class="count"></span></span>
-              <button type="button" class="forward" aria-label="Next parallel"><svg viewBox="0 0 28 20" aria-hidden="true"><path d="M2 10h24m-8-8 8 8-8 8"/></svg></button>
+          <div class="walk-bottom" hidden>
+            <div class="steps" role="group" aria-label="Choose a parallel"></div>
+            <div class="walk-nav">
+              <button type="button" class="previous" aria-label="Previous"><span class="arrow" aria-hidden="true"></span></button>
+              <span class="counter"><span class="current-number">01</span> / <span class="count"></span></span>
+              <button type="button" class="forward">Next <span class="arrow" aria-hidden="true"></span></button>
+              <a class="onward" href="#bread" hidden>Half a loaf <span aria-hidden="true">↓</span></a>
             </div>
+            <span class="scene-status sr-only" role="status" aria-atomic="true"></span>
           </div>
-          <p class="walk-help" hidden>Scroll or choose a parallel <span aria-hidden="true">↓</span></p>
         </div>
       </section>
 
-      <div class="bridge-thought">
-        <p class="turn">The womb prepares the body for this life.&#8288;<sup><a class="note" id="cite-5" aria-label="Source 5" href="#note-5">5</a></sup><br> This life prepares the soul for the next.&#8288;<sup><a class="note" id="cite-6" aria-label="Source 6" href="#note-6">6</a></sup></p>
-        <p class="bridge-next">This parallel shows <strong>why spiritual virtues matter</strong>: they are developmental, not a tally for a cosmic courtroom. Just as a child born without eyes would enter daylight unable to see, a soul that neglects love, truthfulness and generosity enters a spiritual world under-developed—though God’s mercy still opens the way to progress.</p>
-        <p class="bridge-next">Notice one more thing about the womb: while the child was inside, the wider world wasn’t millions of miles away—it was right on the other side of a thin wall, unseen only because her eyes weren’t open yet. That brings us to the next question: <em>where is the next world—and why can’t we see it right now?</em></p>
-      </div>
+      <section class="pause" id="bread" aria-labelledby="bread-title">
+        <p>When the teacher was little, she broke a loaf in two and gave the larger piece to a hungry boy.</p>
+        <h2 id="bread-title">Her hands took shape in the womb.<br> <em>Her generosity took shape at the table.</em></h2>
+        <p>By morning the bread was gone. Was her generosity gone too?</p>
+      </section>
+
+      <section class="pane objection" id="evidence" aria-labelledby="evidence-title">
+        <div class="prose">
+          <p class="label">Where the analogy ends</p>
+          <h2 id="evidence-title">“But we’ve seen a child <em>born.</em>”</h2>
+          <p>We can stand on the shore and watch her run into the water. We can’t stand on the other side of death and watch what happens there.</p>
+          <p>The analogy can’t prove that a soul survives death. But suppose we had ruled out everything we couldn’t picture before birth. <strong>We’d have ruled out the sea.</strong>&#8288;<sup><a class="note" id="cite-5" aria-label="Source 5" href="#note-5">5</a></sup></p>
+          <p>Bahá’ís trust Bahá’u’lláh’s teaching that the soul lives on. In this view, love, courage and generosity are capacities we develop here and carry with us. Their full use may be as hard to picture now as sight was before birth.&#8288;<sup><a class="note" id="cite-6" aria-label="Source 6" href="#note-6">6</a></sup></p>
+        </div>
+      </section>
 
       <section class="earth pane" id="kingdoms" aria-labelledby="earth-title">
         <div class="heading">
-          <p class="label chapter">II</p>
-          <h2 id="earth-title">Where is the <em>next world?</em></h2>
-          <p class="lead">Not far away in space—hidden right beside us, the way a higher kingdom is hidden from a lower one.</p>
+          <p class="label">Where is the next world?</p>
+          <h2 id="earth-title">How far is the deer<br> <em>from the pine?</em></h2>
         </div>
         <div class="landscape">
           <figure class="plate">
-            <img src="kingdoms.jpg" loading="lazy" width="1122" height="1402" alt="A crystal below a pine. A deer and a woman in gold face each other across the water.">
+            <img src="kingdoms.jpg" fetchpriority="low" width="1122" height="1402" alt="A crystal below a pine. A deer and a woman in gold face each other across the water.">
             <div class="pins" hidden>
               <button aria-label="1. Mineral" aria-controls="mineral">1</button>
               <button aria-label="2. Plant" aria-controls="plant">2</button>
@@ -297,214 +242,195 @@
             </div>
           </figure>
           <div class="field">
-            <p>Asked where souls go after death, ‘Abdu’l‑Bahá does not point up into the sky. He points to four kingdoms sharing this one hillside.&#8288;<sup><a class="note" id="cite-7" aria-label="Source 7" href="#note-7">7</a></sup> Notice the same rule at every step: <em>each lower kingdom lives right inside the world of the one above it, yet lacks the senses to know it is there.</em></p>
+            <p>They could be touching. Would moving any closer let the pine see the deer? ‘Abdu’l‑Bahá asks us to think about four kingdoms sharing one place.&#8288;<sup><a class="note" id="cite-7" aria-label="Source 7" href="#note-7">7</a></sup></p>
             <div class="list">
-              <details id="mineral" open>
-                <summary><span>01</span>Mineral <small>Blind to the plant</small></summary>
-                <p>The crystal has physical form and cohesion—nothing more. A pine tree is growing inches above it, yet the mineral world has no way to detect life or growth.</p>
+              <details id="mineral">
+                <summary><span>01</span>Crystal <small>Mineral</small></summary>
+                <p>Roots wrap around a stone. The stone shares their place in the soil. It has no experience of putting out a new shoot in spring.</p>
               </details>
-              <details id="plant">
-                <summary><span>02</span>Plant <small>Blind to the animal</small></summary>
-                <p>The pine shares mineral matter and adds growth, turning towards sunlight. Yet without eyes or ears, the deer standing right beneath its branches is completely invisible to it.</p>
+              <details id="plant" open>
+                <summary><span>02</span>Pine <small>Plant</small></summary>
+                <p>The pine grows towards the light. The deer can stand in its shade all afternoon without the tree ever seeing its face.</p>
               </details>
               <details id="animal">
-                <summary><span>03</span>Animal <small>Blind to the human mind</small></summary>
-                <p>The deer adds sight, hearing and movement—watching the traveller across the water. Yet it cannot enter the ideas, memories or moral choices inside her mind.</p>
+                <summary><span>03</span>Deer <small>Animal</small></summary>
+                <p>The deer can see a woman across the water. Can it see that she has come here to remember someone?</p>
               </details>
               <details id="human">
-                <summary><span>04</span>Human <small>Blind (for now) to the next world</small></summary>
-                <p>The traveller shares the physical world of all three and adds a rational soul—able to wonder what the deer perceives and imagine unseen realities. Yet while bound to physical eyes, she stands before the next world the way the pine stands before the deer: surrounded by a reality she cannot directly see.</p>
+                <summary><span>04</span>Traveller <small>Human</small></summary>
+                <p>She can reflect on all three. What reason has she to suppose that everything real must fall within the reach of her own senses?</p>
               </details>
             </div>
           </div>
         </div>
         <div class="nearby">
-          <h3>What the hillside shows about <em>life after death</em></h3>
           <blockquote class="pull">“that world is within this world.”<cite>‘Abdu’l‑Bahá <span>·</span> <a href="https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/7#651138611">Selections, no. 163</a></cite></blockquote>
-          <div class="map-grid two hillside-takeaways" aria-label="Two takeaways from the four kingdoms">
-            <div>
-              <p class="label">1 · Where the next world is</p>
-              <h4>Close, not distant</h4>
-              <p>The deer is not in another galaxy from the pine—it stands beside it on the same ground. Likewise, the next world is not up past the clouds; it surrounds and permeates this world right now, separated from us by perception rather than distance.</p>
-            </div>
-            <div>
-              <p class="label">2 · Why the human soul survives</p>
-              <h4>A lamp inside glass</h4>
-              <p>Minerals, plants and animals belong wholly to physical composition—when their elements scatter, they dissolve. The human soul uses the body as an instrument: Bahá’u’lláh compares it to the <strong>light of a lamp</strong>. Illness may cloud the glass and death breaks the lantern, yet the soul’s light shines on undiminished.&#8288;<sup><a class="note" id="cite-8" aria-label="Source 8" href="#note-8">8</a></sup></p>
-            </div>
-          </div>
-          <a class="realm-link" href="#nasut">See where this hillside (Násút) and the next world (Malakút) sit in Bahá’í cosmology <span aria-hidden="true">↓</span></a>
+          <p>If the difference is what we can perceive, measuring the distance in miles will never tell us how close we are.</p>
+          <a class="realm-link" href="#nasut">Find the hillside in Bahá’í cosmology <span aria-hidden="true">↓</span></a>
         </div>
       </section>
 
-      <section class="beyond pane" id="soul" aria-labelledby="soul-title">
-        <div class="heading">
-          <p class="label chapter">III</p>
-          <h2 id="soul-title">Life in the <em>next world</em></h2>
-          <p class="lead">Putting the womb and the hillside together: what can we glimpse of the soul’s life beyond death?</p>
-        </div>
+      <section class="pane" id="soul" aria-labelledby="soul-title">
         <div class="prose">
-          <p>Just as awareness deepens across the four kingdoms on the hillside, souls in the next world also differ in how deeply they perceive spiritual reality—shaped by the capacities they cultivated here. Even so, the soul does not lose its identity: Bahá’u’lláh describes souls who recognise one another and delight in each other’s company.&#8288;<sup><a class="note" id="cite-9" aria-label="Source 9" href="#note-9">9</a></sup></p>
-          <h3>How far can a soul grow?</h3>
-          <p>A crystal does not turn into a tree, and a human soul does not turn into a different creature or dissolve into God. The soul remains distinctly human—yet unlike physical height or lifespan, its growth in love, wisdom and spiritual perception has no ceiling.&#8288;<sup><a class="note" id="cite-10" aria-label="Source 10" href="#note-10">10</a></sup></p>
-          <h3>What “wealth” and “nearness” mean</h3>
-          <blockquote class="pull">“The wealth of the next world consists in nearness to God.”<cite>‘Abdu’l‑Bahá <span>·</span> Some Answered Questions&#8288;<sup><a class="note" id="cite-11" aria-label="Source 11" href="#note-11">11</a></sup></cite></blockquote>
-          <p>Both words are metaphors. In this world, wealth means possessions—the shawl, books and shell left on the empty chair. In the next world, <strong>wealth</strong> stands for spiritual capacity. Likewise, <strong>nearness</strong> to God—and what older scriptures called heaven—is not a physical address in time or space.&#8288;<sup><a class="note" id="cite-12" aria-label="Source 12" href="#note-12">12</a></sup> It is a spiritual condition: reflecting qualities like love, justice and truthfulness draws us near, while turning away from them creates distance.</p>
-          <h3>Can we still help one another?</h3>
-          <p>Because the next world is not separated from ours by physical distance, love does not end at death. A soul continues to progress through God’s grace, through our prayers and through acts of generosity offered in its name&#8288;<sup><a class="note" id="cite-13" aria-label="Source 13" href="#note-13">13</a></sup>—such as helping a child learn to read in memory of someone we loved.</p>
-          <details class="gentle">
-            <summary>What of a life that ends before birth or childhood?</summary>
-            <p>If this world is where the soul develops spiritual capacities, what happens when a child dies before birth or before reaching maturity? ‘Abdu’l‑Bahá reassures us that such souls are never deprived: they grow and attain maturity under God’s direct care and mercy in the next world.&#8288;<sup><a class="note" id="cite-14" aria-label="Source 14" href="#note-14">14</a></sup></p>
-          </details>
+          <p class="label">After someone dies</p>
+          <h2 id="soul-title">Can I still do something <em>for her?</em></h2>
+          <p>After the teacher dies, her former pupil takes home the book she used to read aloud at her bedside. She opens it with a child who is struggling to read. They sit together as she and her teacher once did.</p>
+          <p>Who benefits from that hour? The child, certainly. The pupil, perhaps. The Bahá’í writings include a third person. An act of kindness offered in the teacher’s name can help her soul to grow. So can prayer and the grace of God.&#8288;<sup><a class="note" id="cite-13" aria-label="Source 13" href="#note-13">13</a></sup></p>
+          <div class="questions">
+            <details class="aside-note">
+              <summary>What if illness changed the person I knew?</summary>
+              <div><p>Bahá’u’lláh compares the soul to a light. Something can come between us and a lamp, dimming what reaches us while the flame burns as brightly as ever. He says that illness leaves the soul itself untouched.&#8288;<sup><a class="note" id="cite-8" aria-label="Source 8" href="#note-8">8</a></sup></p></div>
+            </details>
+            <details class="aside-note">
+              <summary>Will we recognise one another?</summary>
+              <div><p>Bahá’u’lláh describes souls in close fellowship, aware of one another’s character and condition. He also speaks of differences in awareness. The passage gives grounds for hope while leaving the circumstances of any particular reunion a mystery.&#8288;<sup><a class="note" id="cite-9" aria-label="Source 9" href="#note-9">9</a></sup></p></div>
+            </details>
+            <details class="aside-note">
+              <summary>What does it mean for a soul to grow?</summary>
+              <div>
+                <p>The soul remains itself. ‘Abdu’l‑Bahá describes its capacity to grow as limitless.&#8288;<sup><a class="note" id="cite-10" aria-label="Source 10" href="#note-10">10</a></sup> He writes, “The wealth of the next world consists in nearness to God.”&#8288;<sup><a class="note" id="cite-11" aria-label="Source 11" href="#note-11">11</a></sup></p>
+                <p>Think of two people sitting side by side after a quarrel. One tells the truth. The other begins to listen. Neither moves an inch, yet they draw closer. Nearness to God, too, describes a spiritual condition.&#8288;<sup><a class="note" id="cite-12" aria-label="Source 12" href="#note-12">12</a></sup></p>
+              </div>
+            </details>
+            <details class="aside-note">
+              <summary>What about a child who dies before birth?</summary>
+              <div><p>How could a child have had time to acquire all these capacities? ‘Abdu’l‑Bahá says that children who die before birth or before reaching maturity remain in God’s care and receive His mercy.&#8288;<sup><a class="note" id="cite-14" aria-label="Source 14" href="#note-14">14</a></sup></p></div>
+            </details>
+          </div>
         </div>
       </section>
-      <section class="cosmos pane" id="cosmology" aria-labelledby="cosmos-title">
-        <div class="heading">
-          <p class="label chapter">IV</p>
-          <h2 id="cosmos-title">Bahá’í <em>cosmology</em></h2>
-          <p class="lead">“Know thou of a truth that the worlds of God are countless in their number, and infinite in their range.”</p>
-          <cite>Bahá’u’lláh <span>·</span> Gleanings, LXXIX&#8288;<sup><a class="note" id="cite-15" aria-label="Source 15" href="#note-15">15</a></sup></cite>
-        </div>
-        <div class="prose">
-          <p>So far we have traced two worlds: this earthly life and the next. How do they fit alongside God and the Messengers who guide humanity? ‘Abdu’l‑Bahá brings the whole universe into one simple metaphor—<strong>the sun, its light and all that receives its rays</strong>:&#8288;<sup><a class="note" id="cite-16" aria-label="Source 16" href="#note-16">16</a></sup></p>
-        </div>
-        <div class="map-grid three cosmos-key" aria-label="The sun metaphor mapped to the five realms">
-          <div>
-            <p class="label">The sun itself</p>
-            <h3>God</h3>
-            <p>Utterly beyond creation—God never shrinks into a physical object or creature. Named <a href="#hahut">Háhút</a> below.</p>
+
+      <details class="study cosmos" id="cosmology">
+        <summary><span id="cosmos-title"><span class="label">Further study</span>Five names for the worlds of God</span></summary>
+        <div class="study-body">
+          <blockquote class="pull">“Know thou of a truth that the worlds of God are countless in their number, and infinite in their range.”<cite>Bahá’u’lláh <span>·</span> Gleanings, LXXIX&#8288;<sup><a class="note" id="cite-15" aria-label="Source 15" href="#note-15">15</a></sup></cite></blockquote>
+          <div class="prose">
+            <p>How can one sun light a whole hillside and still be in the sky? ‘Abdu’l‑Bahá uses the sun, its rays and all that receives their light to picture God, the Kingdom and creation.&#8288;<sup><a class="note" id="cite-16" aria-label="Source 16" href="#note-16">16</a></sup></p>
+            <p>In the <i>Tablet of All Food</i>, Bahá’u’lláh considers the meanings of “food” in Qur’án 3:93. What sustains each world? The answer takes us from everyday bread to the divine Word.&#8288;<sup><a class="note" id="cite-17" aria-label="Source 17" href="#note-17">17</a></sup></p>
+            <p>This diagram brings those two images together. The five names express relationships with God. A soul remains human throughout its growth. The names, colours&#8288;<sup><a class="note" id="cite-18" aria-label="Source 18" href="#note-18">18</a></sup> and stages of creation&#8288;<sup><a class="note" id="cite-19" aria-label="Source 19" href="#note-19">19</a></sup> below follow one reading among several.</p>
           </div>
-          <div>
-            <p class="label">The sunlight</p>
-            <h3>The Kingdom &amp; Messengers</h3>
-            <p>God’s attributes and guidance radiating outwards without the sun ever leaving the sky: <a href="#lahut">Láhút</a> (one light) and <a href="#jabarut">Jabarút</a> (distinct missions).</p>
-          </div>
-          <div>
-            <p class="label">What receives the rays</p>
-            <h3>Creation</h3>
-            <p>Every world that reflects that light according to its capacity: <a href="#malakut">Malakút</a> (the next world of souls) and <a href="#nasut">Násút</a> (this physical earth and its four kingdoms).</p>
-          </div>
-        </div>
-        <div class="prose">
-          <h3>Five names for the worlds of God</h3>
-          <p>In the <i>Tablet of All Food</i>, Bahá’u’lláh expands that sun-and-light picture into <strong>five realms</strong> while unpacking the word <i>food</i> in Qur’án 3:93.&#8288;<sup><a class="note" id="cite-17" aria-label="Source 17" href="#note-17">17</a></sup> Here “food” itself is a metaphor: just as bread nourishes the body in the physical world, divine grace sustains existence at every level—from earthly sustenance up to the revelation of God’s Word.</p>
-          <p><strong>How to read this map:</strong> these five names are not physical floors stacked in space, and <em>not</em> a ladder a human soul climbs to become God. They express five relationships with God—placing the hillside (<a href="#nasut">Násút</a>), the next world (<a href="#malakut">Malakút</a>) and the Messengers (<a href="#jabarut">Jabarút</a> and <a href="#lahut">Láhút</a>) inside one coherent whole.</p>
-          <p class="aside">The Tablet’s imagery appears below alongside scholarly interpretations of the realms&#8288;<sup><a class="note" id="cite-18" aria-label="Source 18" href="#note-18">18</a></sup> and stages of creation.&#8288;<sup><a class="note" id="cite-19" aria-label="Source 19" href="#note-19">19</a></sup></p>
-        </div>
-        <div class="cosmograph" data-realm="3">
-          <figure class="sky" aria-hidden="true">
-            <div class="instrument">
-              <svg viewBox="-250 -250 500 500" fill="none" stroke="currentColor" stroke-width=".8">
-                <defs>
-                  <path id="point" d="M0 -9Q.65 -.65 7 0Q.65 .65 0 9Q-.65 .65 -7 0Q-.65 -.65 0 -9" stroke="none" fill="currentColor"/>
-                  <g id="compass"><path d="M0 -239v18M-5 -225 0 -211 5 -225"/><use href="#point" y="-224"/></g>
-                  <g id="quarters"><use href="#compass"/><use href="#compass" transform="rotate(90)"/><use href="#compass" transform="rotate(180)"/><use href="#compass" transform="rotate(270)"/></g>
-                  <ellipse id="lens" rx="180" ry="80"/>
-                </defs>
-                <g opacity=".66"><circle r="223"/><circle r="218"/><circle r="202" stroke-dasharray="1 4.29" stroke-width="9"/><circle r="190"/></g>
-                <use href="#quarters"/>
-                <use href="#quarters" transform="scale(.93) rotate(45)"/>
-                <g class="petals">
-                  <use href="#lens"/><use href="#lens" transform="rotate(20)"/><use href="#lens" transform="rotate(40)"/><use href="#lens" transform="rotate(60)"/><use href="#lens" transform="rotate(80)"/><use href="#lens" transform="rotate(100)"/><use href="#lens" transform="rotate(120)"/><use href="#lens" transform="rotate(140)"/><use href="#lens" transform="rotate(160)"/>
-                </g>
-                <circle r="71" stroke-dasharray="1 4" opacity=".75"/><circle r="64" opacity=".6"/>
-                <use href="#point" transform="translate(0 -179) scale(1.4)"/><use href="#point" transform="translate(0 179) scale(1.4)"/>
-              </svg>
-              <span class="inscription" dir="rtl" lang="ar">الملكوت</span>
+          <div class="cosmograph" data-realm="3">
+            <figure class="sky" aria-hidden="true">
+              <div class="instrument">
+                <svg viewBox="-250 -250 500 500" fill="none" stroke="currentColor" stroke-width=".8">
+                  <defs>
+                    <path id="point" d="M0 -9Q.65 -.65 7 0Q.65 .65 0 9Q-.65 .65 -7 0Q-.65 -.65 0 -9" stroke="none" fill="currentColor"/>
+                    <g id="compass"><path d="M0 -239v18M-5 -225 0 -211 5 -225"/><use href="#point" y="-224"/></g>
+                    <g id="quarters"><use href="#compass"/><use href="#compass" transform="rotate(90)"/><use href="#compass" transform="rotate(180)"/><use href="#compass" transform="rotate(270)"/></g>
+                    <ellipse id="lens" rx="180" ry="80"/>
+                  </defs>
+                  <g opacity=".66"><circle r="223"/><circle r="218"/><circle r="202" stroke-dasharray="1 4.29" stroke-width="9"/><circle r="190"/></g>
+                  <use href="#quarters"/>
+                  <use href="#quarters" transform="scale(.93) rotate(45)"/>
+                  <g class="petals">
+                    <use href="#lens"/><use href="#lens" transform="rotate(20)"/><use href="#lens" transform="rotate(40)"/><use href="#lens" transform="rotate(60)"/><use href="#lens" transform="rotate(80)"/><use href="#lens" transform="rotate(100)"/><use href="#lens" transform="rotate(120)"/><use href="#lens" transform="rotate(140)"/><use href="#lens" transform="rotate(160)"/>
+                  </g>
+                  <circle r="71" stroke-dasharray="1 4" opacity=".75"/><circle r="64" opacity=".6"/>
+                  <use href="#point" transform="translate(0 -179) scale(1.4)"/><use href="#point" transform="translate(0 179) scale(1.4)"/>
+                </svg>
+                <span class="inscription" dir="rtl" lang="ar">الملكوت</span>
+              </div>
+            </figure>
+            <div class="list realms">
+              <details id="hahut">
+                <summary><span aria-hidden="true"></span><b>Háhút <i>The sun itself · God’s unknowable Essence</i></b><small dir="rtl" lang="ar">الهاهوت</small></summary>
+                <div class="meaning">
+                  <p>God in His innermost Reality is beyond the reach of any created mind—just as no mirror can draw the physical sun down from the sky. Even a single letter cannot disclose that Essence.</p>
+                  <dl>
+                    <div><dt>Names</dt><dd>The Hidden Treasure, the Hidden Mystery, the Absolute Unknown and Primal Oneness.</dd></div>
+                    <div><dt>Colour and stage of creation</dt><dd>Neither is assigned here.</dd></div>
+                  </dl>
+                </div>
+              </details>
+              <details id="lahut">
+                <summary><span aria-hidden="true"></span><b>Láhút <i>The sunlight at its source · The Manifestations in unity</i></b><small dir="rtl" lang="ar">اللاهوت</small></summary>
+                <div class="meaning">
+                  <p>Here the names and attributes of God first shine forth. In this station all the Manifestations of God speak as one single light—many dawns, <a href="/progressive-revelation/#messengers">one sun</a>.</p>
+                  <dl>
+                    <div><dt>Compare the Kitáb-i-Íqán</dt><dd><a href="https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-iqan/6#611901660">“the station of pure abstraction and essential unity”</a></dd></div>
+                    <div><dt>The divine Word</dt><dd>The Holy Spirit, the Word of God (Logos), the Primal or Divine Will and the First Intellect, also called the First Intelligence.</dd></div>
+                    <div><dt>Images of the realm</dt><dd>The All-Glorious Horizon, the Heavenly Court and the Throne of God.</dd></div>
+                    <div><dt>The universal Manifestation</dt><dd>The Burning Bush and the voice on Sinai, the Divine Lote Tree, the Ancient Beauty, the Alpha and the Omega, the First and the Last. Other titles include the Most Exalted Pen, the Tongue of Grandeur and the Lord of Lords.</dd></div>
+                    <div><dt>Images of inspiration</dt><dd>The Divine Dove, Gabriel, the Maid of Heaven and the Mystical Nightingale.</dd></div>
+                    <div><dt>Colour</dt><dd>Snow white</dd></div>
+                    <div><dt>Stage of creation</dt><dd>Will <i>(mashíyyat)</i></dd></div>
+                  </dl>
+                </div>
+              </details>
+              <details id="jabarut">
+                <summary><span aria-hidden="true"></span><b>Jabarút <i>The rays reaching each age · Distinct missions</i></b><small dir="rtl" lang="ar">الجبروت</small></summary>
+                <div class="meaning">
+                  <p>Here that single light takes distinct historical form. Each Messenger has a unique identity and prescribed mission through which God’s guidance reaches humanity in a given era.</p>
+                  <dl>
+                    <div><dt>Compare the Kitáb-i-Íqán</dt><dd><a href="https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-iqan/7#024442778">“a distinct individuality, a definitely prescribed mission”</a></dd></div>
+                    <div><dt>Among the Messengers</dt><dd>Adam, Noah, Abraham, Moses, Zoroaster, Jesus, Muḥammad, the Báb and Bahá’u’lláh.</dd></div>
+                    <div><dt>Names</dt><dd>The All-Highest Paradise and the realm of divine command or decree.</dd></div>
+                    <div><dt>Images of revelation</dt><dd>The Mother Book represents eternal spiritual laws. The Preserved Tablet holds divine decrees and knowledge of past and future. The divine Pen writes upon it.</dd></div>
+                    <div><dt>Colour</dt><dd>Golden yellow</dd></div>
+                    <div><dt>Stage of creation</dt><dd>Purpose or determination <i>(irádih)</i></dd></div>
+                  </dl>
+                </div>
+              </details>
+              <details id="malakut" open>
+                <summary><span aria-hidden="true"></span><b>Malakút <i>The next world · The realm of souls</i></b><small dir="rtl" lang="ar">الملكوت</small></summary>
+                <div class="meaning">
+                  <p>In this reading, Malakút names the unseen world of souls, the Abhá Kingdom, where growth continues after death. The Concourse on High includes the souls of prophets, martyrs and saints.</p>
+                  <dl>
+                    <div><dt>Names</dt><dd>The angelic realm and the All-Glorious Paradise.</dd></div>
+                    <div><dt>A glimpse in this life</dt><dd>Bahá’u’lláh describes people whose daily trade never distracts them from the remembrance of God.</dd></div>
+                    <div><dt>Colour</dt><dd>Green</dd></div>
+                    <div><dt>Stage of creation</dt><dd>Destiny or predestination <i>(qadar)</i></dd></div>
+                  </dl>
+                </div>
+              </details>
+              <details id="nasut">
+                <summary><span aria-hidden="true"></span><b>Násút <i>This physical world · The womb and the hillside</i></b><small dir="rtl" lang="ar">الناسوت</small></summary>
+                <div class="meaning">
+                  <p>Our earthly world—the womb where the soul develops its capacities, and the single hillside shared by the crystal, pine, deer and traveller. Bahá’u’lláh evokes it in the image of a crimson land.</p>
+                  <dl>
+                    <div><dt>The four kingdoms</dt><dd><a href="#mineral">Mineral</a> · <a href="#plant">Plant</a> · <a href="#animal">Animal</a> · <a href="#human">Human</a></dd></div>
+                    <div><dt>Our place in two worlds</dt><dd>Our bodies belong to this physical realm. Even here, our souls can turn towards <a href="#malakut">Malakút</a> through the choices we make.</dd></div>
+                    <div><dt>Colour</dt><dd>Crimson</dd></div>
+                    <div><dt>Stage of creation</dt><dd>Fate or decree <i>(qaḍá’)</i>, followed by implementation and record</dd></div>
+                  </dl>
+                  <a class="hillside" href="#kingdoms"><img src="kingdoms.jpg" width="1122" height="1402" loading="lazy" alt="">Return to the hillside <span aria-hidden="true">↑</span></a>
+                </div>
+              </details>
             </div>
-          </figure>
-          <div class="list realms">
-            <details id="hahut">
-              <summary><span aria-hidden="true"></span><b>Háhút <i>The sun itself · God’s unknowable Essence</i></b><small dir="rtl" lang="ar">الهاهوت</small></summary>
-              <div class="meaning">
-                <p>God in His innermost Reality is beyond the reach of any created mind—just as no mirror can draw the physical sun down from the sky. Even a single letter cannot disclose that Essence.</p>
-                <dl>
-                  <div><dt>Names</dt><dd>The Hidden Treasure, the Hidden Mystery, the Absolute Unknown and Primal Oneness.</dd></div>
-                  <div><dt>Colour and stage of creation</dt><dd>Neither is assigned here.</dd></div>
-                </dl>
-              </div>
-            </details>
-            <details id="lahut">
-              <summary><span aria-hidden="true"></span><b>Láhút <i>The sunlight at its source · The Manifestations in unity</i></b><small dir="rtl" lang="ar">اللاهوت</small></summary>
-              <div class="meaning">
-                <p>Here the names and attributes of God first shine forth. In this station all the Manifestations of God speak as one single light—many dawns, <a href="/progressive-revelation/#messengers">one sun</a>.</p>
-                <dl>
-                  <div><dt>Compare the Kitáb-i-Íqán</dt><dd><a href="https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-iqan/6#611901660">“the station of pure abstraction and essential unity”</a></dd></div>
-                  <div><dt>The divine Word</dt><dd>The Holy Spirit, the Word of God (Logos), the Primal or Divine Will and the First Intellect, also called the First Intelligence.</dd></div>
-                  <div><dt>Images of the realm</dt><dd>The All-Glorious Horizon, the Heavenly Court and the Throne of God.</dd></div>
-                  <div><dt>The universal Manifestation</dt><dd>The Burning Bush and the voice on Sinai, the Divine Lote Tree, the Ancient Beauty, the Alpha and the Omega, the First and the Last. Other titles include the Most Exalted Pen, the Tongue of Grandeur and the Lord of Lords.</dd></div>
-                  <div><dt>Images of inspiration</dt><dd>The Divine Dove, Gabriel, the Maid of Heaven and the Mystical Nightingale.</dd></div>
-                  <div><dt>Colour</dt><dd>Snow white</dd></div>
-                  <div><dt>Stage of creation</dt><dd>Will <i>(mashíyyat)</i></dd></div>
-                </dl>
-              </div>
-            </details>
-            <details id="jabarut">
-              <summary><span aria-hidden="true"></span><b>Jabarút <i>The rays reaching each age · Distinct missions</i></b><small dir="rtl" lang="ar">الجبروت</small></summary>
-              <div class="meaning">
-                <p>Here that single light takes distinct historical form. Each Messenger has a unique identity and prescribed mission through which God’s guidance reaches humanity in a given era.</p>
-                <dl>
-                  <div><dt>Compare the Kitáb-i-Íqán</dt><dd><a href="https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-iqan/7#024442778">“a distinct individuality, a definitely prescribed mission”</a></dd></div>
-                  <div><dt>Among the Messengers</dt><dd>Adam, Noah, Abraham, Moses, Zoroaster, Jesus, Muḥammad, the Báb and Bahá’u’lláh.</dd></div>
-                  <div><dt>Names</dt><dd>The All-Highest Paradise and the realm of divine command or decree.</dd></div>
-                  <div><dt>Images of revelation</dt><dd>The Mother Book represents eternal spiritual laws. The Preserved Tablet holds divine decrees and knowledge of past and future. The divine Pen writes upon it.</dd></div>
-                  <div><dt>Colour</dt><dd>Golden yellow</dd></div>
-                  <div><dt>Stage of creation</dt><dd>Purpose or determination <i>(irádih)</i></dd></div>
-                </dl>
-              </div>
-            </details>
-            <details id="malakut" open>
-              <summary><span aria-hidden="true"></span><b>Malakút <i>The next world · The realm of souls</i></b><small dir="rtl" lang="ar">الملكوت</small></summary>
-              <div class="meaning">
-                <p>This is the unseen world of Chapters I–III—the Abhá Kingdom into which souls are born at death and continue to grow without end. The Concourse on High includes the souls of prophets, martyrs and saints.</p>
-                <dl>
-                  <div><dt>Names</dt><dd>The angelic realm and the All-Glorious Paradise.</dd></div>
-                  <div><dt>A glimpse in this life</dt><dd>Because this world is within our own, our hearts can touch it already: Bahá’u’lláh describes people whose daily trade never distracts them from the remembrance of God.</dd></div>
-                  <div><dt>Colour</dt><dd>Green</dd></div>
-                  <div><dt>Stage of creation</dt><dd>Destiny or predestination <i>(qadar)</i></dd></div>
-                </dl>
-              </div>
-            </details>
-            <details id="nasut">
-              <summary><span aria-hidden="true"></span><b>Násút <i>This physical world · The womb and the hillside</i></b><small dir="rtl" lang="ar">الناسوت</small></summary>
-              <div class="meaning">
-                <p>Our earthly world—the womb where the soul develops its capacities, and the single hillside shared by the crystal, pine, deer and traveller. Bahá’u’lláh evokes it in the image of a crimson land.</p>
-                <dl>
-                  <div><dt>The four kingdoms</dt><dd><a href="#mineral">Mineral</a> · <a href="#plant">Plant</a> · <a href="#animal">Animal</a> · <a href="#human">Human</a></dd></div>
-                  <div><dt>Our place in two worlds</dt><dd>Our bodies belong to this physical realm. Even here, our souls can turn towards <a href="#malakut">Malakút</a> through the choices we make.</dd></div>
-                  <div><dt>Colour</dt><dd>Crimson</dd></div>
-                  <div><dt>Stage of creation</dt><dd>Fate or decree <i>(qaḍá’)</i>, followed by implementation and record</dd></div>
-                </dl>
-                <a class="hillside" href="#kingdoms"><img src="kingdoms.jpg" width="1122" height="1402" loading="lazy" alt="">Return to the hillside <span aria-hidden="true">↑</span></a>
-              </div>
-            </details>
           </div>
         </div>
-        <div class="prose">
-          <p>Taken together, all three analogies leave us with one quiet assurance: these realms map relationships with God, not coordinates on a chart. The exact journey each soul takes after death remains a mystery—just as the ocean remains a mystery inside the womb.</p>
+      </details>
+
+      <section class="coda" id="return" aria-labelledby="last-question">
+        <img class="panorama" src="horizon.jpg" alt="" width="1751" height="898" loading="lazy">
+        <div>
+          <p class="reprise">Now it’s your turn to sit beside a child. She is struggling with a word. You could say it for her. You wait.</p>
+          <h2 id="last-question">She is learning to read.<br> <em>What is growing in you?</em></h2>
+          <a class="revisit" href="#top">Revisit the first question <span aria-hidden="true">↑</span></a>
         </div>
-        <div class="coda">
-          <div class="sunset" aria-hidden="true"></div>
-          <p>The child has never seen the dawn.<br><em>Still, the eyes are forming.</em></p>
-        </div>
-        <div class="next"><span class="label">Continue reading</span><a href="/progressive-revelation/">Progressive Revelation <span aria-hidden="true">→</span></a></div>
       </section>
     </article>
+    <nav class="next-essay" aria-label="Next essay">
+      <a href="/evolving-justice/">
+        <span class="label">Evolving Justice</span>
+        <span>What if the child can’t get to school? <span aria-hidden="true">→</span></span>
+      </a>
+    </nav>
 
     <section class="sources pane" id="sources" aria-labelledby="source-title">
       <details class="bibliography">
         <summary><h2 id="source-title">Sources <em>&amp;</em> further reading</h2></summary>
         <p>The paired illustrations are editorial visualisations of ‘Abdu’l‑Bahá’s analogy. The image of the next world is symbolic. See <a href="https://medlineplus.gov/ency/article/002398.htm">MedlinePlus on development before birth</a> and ‘Abdu’l‑Bahá’s comparison in notes 5 and 6.</p>
         <ol>
-          <li id="note-1"><a class="back" title="Return to the text" aria-label="Return to citation 1" href="#cite-1">01 ↑</a><div>Shoghi Effendi, <i>The World Order of Bahá’u’lláh</i> · The Golden Age of the Cause of Bahá’u’lláh<br><a href="https://www.bahai.org/library/authoritative-texts/shoghi-effendi/world-order-bahaullah/5#609410782">The principle of relative religious truth</a></div></li>
-          <li id="note-2"><a class="back" title="Return to the text" aria-label="Return to citation 2" href="#cite-2">02 ↑</a><div>Shoghi Effendi, <i>The World Order of Bahá’u’lláh</i> · Bahá’u’lláh’s analogy of the sun, quoted by the Guardian<br><a href="https://www.bahai.org/library/authoritative-texts/shoghi-effendi/world-order-bahaullah/5#454695715">Revelation and spiritual capacity</a></div></li>
-          <li id="note-3"><a class="back" title="Return to the text" aria-label="Return to citation 3" href="#cite-3">03 ↑</a><div>Shoghi Effendi, <i>The World Order of Bahá’u’lláh</i> · The Unfoldment of World Civilization<br><a href="https://www.bahai.org/library/authoritative-texts/shoghi-effendi/world-order-bahaullah/10#900173799">Humanity’s Coming of Age</a></div></li>
-          <li id="note-4"><a class="back" title="Return to the text" aria-label="Return to citation 4" href="#cite-4">04 ↑</a><div>Bahá’u’lláh, <i>Gleanings from the Writings of Bahá’u’lláh</i> · LXXXI<br><a href="https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/4#098486368">The soul’s survival and the child in the womb</a></div></li>
-          <li id="note-5"><a class="back" title="Return to the text" aria-label="Return to citation 5" href="#cite-5">05 ↑</a><div>‘Abdu’l‑Bahá, <i>Additional Tablets, Extracts and Talks</i> · Extract from a talk<br><a href="https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-tablets-extracts-talks/647998761/1#755619432">The faculties we acquire before birth</a></div></li>
-          <li id="note-6"><a class="back" title="Return to the text" aria-label="Return to citation 6" href="#cite-6">06 ↑</a><div>‘Abdu’l‑Bahá, <i>Additional Tablets, Extracts and Talks</i> · Extract from a Tablet<br><a href="https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-tablets-extracts-talks/978877077/1#493469311">What the womb cannot disclose</a></div></li>
-          <li id="note-7"><a class="back" title="Return to the text" aria-label="Return to citation 7" href="#cite-7">07 ↑</a><div>‘Abdu’l‑Bahá, <i>Some Answered Questions</i> · 64.1–2<br><a href="https://www.bahai.org/library/authoritative-texts/abdul-baha/some-answered-questions/11#376816491">Material form, growth, sensation and mind</a><br>‘Abdu’l‑Bahá, <i>Selections from the Writings of ‘Abdu’l‑Bahá</i> · 163<br><a href="https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/7#228853520">Where do souls go?</a> &nbsp;·&nbsp; <a href="https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/7#895722962">The four kingdoms as an analogy</a></div></li>
-          <li id="note-8"><a class="back" title="Return to the text" aria-label="Return to citation 8" href="#cite-8">08 ↑</a><div>Bahá’u’lláh, <i>Gleanings from the Writings of Bahá’u’lláh</i> · LXXX<br><a href="https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/4#240578767">The soul and infirmities of the body</a></div></li>
-          <li id="note-9"><a class="back" title="Return to the text" aria-label="Return to citation 9" href="#cite-9">09 ↑</a><div>Bahá’u’lláh, <i>Gleanings from the Writings of Bahá’u’lláh</i> · LXXXVI<br><a href="https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/5#090148159">Awareness of one another and differences of station</a> &nbsp;·&nbsp; <a href="https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/5#469288886">The passage on degrees of awareness</a></div></li>
+          <li id="note-1"><a class="back" title="Return to the text" aria-label="Return to citation 01" href="#cite-1">01 ↑</a><div>Shoghi Effendi, <i>The World Order of Bahá’u’lláh</i> · The Golden Age of the Cause of Bahá’u’lláh<br><a href="https://www.bahai.org/library/authoritative-texts/shoghi-effendi/world-order-bahaullah/5#609410782">The principle of relative religious truth</a></div></li>
+          <li id="note-2"><a class="back" title="Return to the text" aria-label="Return to citation 02" href="#cite-2">02 ↑</a><div>Shoghi Effendi, <i>The World Order of Bahá’u’lláh</i> · Bahá’u’lláh’s analogy of the sun, quoted by the Guardian<br><a href="https://www.bahai.org/library/authoritative-texts/shoghi-effendi/world-order-bahaullah/5#454695715">Revelation and spiritual capacity</a></div></li>
+          <li id="note-3"><a class="back" title="Return to the text" aria-label="Return to citation 03" href="#cite-3">03 ↑</a><div>Shoghi Effendi, <i>The World Order of Bahá’u’lláh</i> · The Unfoldment of World Civilization<br><a href="https://www.bahai.org/library/authoritative-texts/shoghi-effendi/world-order-bahaullah/10#900173799">Humanity’s Coming of Age</a></div></li>
+          <li id="note-4"><a class="back" title="Return to the text" aria-label="Return to citation 04" href="#cite-4">04 ↑</a><div>Bahá’u’lláh, <i>Gleanings from the Writings of Bahá’u’lláh</i> · LXXXI<br><a href="https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/4#098486368">The soul’s survival and the child in the womb</a></div></li>
+          <li id="note-5"><a class="back" title="Return to the text" aria-label="Return to citation 05" href="#cite-5">05 ↑</a><div>‘Abdu’l‑Bahá, <i>Additional Tablets, Extracts and Talks</i> · Extract from a talk<br><a href="https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-tablets-extracts-talks/647998761/1#755619432">The faculties we acquire before birth</a></div></li>
+          <li id="note-6"><a class="back" title="Return to the text" aria-label="Return to citation 06" href="#cite-6">06 ↑</a><div>‘Abdu’l‑Bahá, <i>Additional Tablets, Extracts and Talks</i> · Extract from a Tablet<br><a href="https://www.bahai.org/library/authoritative-texts/abdul-baha/additional-tablets-extracts-talks/978877077/1#493469311">What the womb cannot disclose</a></div></li>
+          <li id="note-7"><a class="back" title="Return to the text" aria-label="Return to citation 07" href="#cite-7">07 ↑</a><div>‘Abdu’l‑Bahá, <i>Some Answered Questions</i> · 64.1–2<br><a href="https://www.bahai.org/library/authoritative-texts/abdul-baha/some-answered-questions/11#376816491">Material form, growth, sensation and mind</a><br>‘Abdu’l‑Bahá, <i>Selections from the Writings of ‘Abdu’l‑Bahá</i> · 163<br><a href="https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/7#228853520">Where do souls go?</a> &nbsp;·&nbsp; <a href="https://www.bahai.org/library/authoritative-texts/abdul-baha/selections-writings-abdul-baha/7#895722962">The four kingdoms as an analogy</a></div></li>
+          <li id="note-8"><a class="back" title="Return to the text" aria-label="Return to citation 08" href="#cite-8">08 ↑</a><div>Bahá’u’lláh, <i>Gleanings from the Writings of Bahá’u’lláh</i> · LXXX<br><a href="https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/4#240578767">The soul and infirmities of the body</a></div></li>
+          <li id="note-9"><a class="back" title="Return to the text" aria-label="Return to citation 09" href="#cite-9">09 ↑</a><div>Bahá’u’lláh, <i>Gleanings from the Writings of Bahá’u’lláh</i> · LXXXVI<br><a href="https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/5#090148159">Awareness of one another and differences of station</a> &nbsp;·&nbsp; <a href="https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/5#469288886">The passage on degrees of awareness</a></div></li>
           <li id="note-10"><a class="back" title="Return to the text" aria-label="Return to citation 10" href="#cite-10">10 ↑</a><div>‘Abdu’l‑Bahá, <i>Some Answered Questions</i> · 62.1–3 and 63.2–3<br><a href="https://www.bahai.org/library/authoritative-texts/abdul-baha/some-answered-questions/10#631585321">Why growth can be limitless</a> &nbsp;·&nbsp; <a href="https://www.bahai.org/library/authoritative-texts/abdul-baha/some-answered-questions/11#295272060">Progress within a degree</a></div></li>
           <li id="note-11"><a class="back" title="Return to the text" aria-label="Return to citation 11" href="#cite-11">11 ↑</a><div>‘Abdu’l‑Bahá, <i>Some Answered Questions</i> · 62.4<br><a href="https://www.bahai.org/library/authoritative-texts/abdul-baha/some-answered-questions/10#503426779">Nearness and intercession</a></div></li>
           <li id="note-12"><a class="back" title="Return to the text" aria-label="Return to citation 12" href="#cite-12">12 ↑</a><div>‘Abdu’l‑Bahá, <i>Some Answered Questions</i> · 67.1–2<br><a href="https://www.bahai.org/library/authoritative-texts/abdul-baha/some-answered-questions/11#552379286">Heaven, time and place</a></div></li>

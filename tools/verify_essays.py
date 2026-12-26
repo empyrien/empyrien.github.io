@@ -1,5 +1,6 @@
-"""Browser checks for the three illustrated essays. See README for setup."""
+"""Local checks for the three static illustrated essays. See README for setup."""
 
+import argparse
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -12,7 +13,13 @@ ROOT = Path(__file__).resolve().parents[1] / "holding"
 DAWNS = "progressive-revelation"
 BIRTHS = "life-after-death"
 JUSTICE = "evolving-justice"
+ROUTES = {
+    BIRTHS: ["worlds", "limbs", "senses", "threshold", "beyond"],
+    JUSTICE: ["retaliation", "proportion", "reconciliation", "active-service"],
+    DAWNS: [f"light-{n}" for n in range(1, 10)],
+}
 PHONE = {"width": 390, "height": 844}
+LAPTOP = {"width": 1280, "height": 720}
 DESKTOP = {"width": 1440, "height": 900}
 
 
@@ -26,9 +33,73 @@ def settle(page):
     page.evaluate("() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)))")
 
 
+def visit(page, url):
+    page.goto(url)
+    settle(page)
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), url
+
+
+def check_opening(page):
+    replies = page.locator(".reply")
+    expect(replies).to_have_count(3)
+    ending = page.locator(".reprise")
+    original = ending.inner_text()
+    seen = set()
+    for i in range(3):
+        choice = replies.nth(i)
+        summary = choice.locator("summary")
+        summary.press("Enter") if i == 0 else summary.click()
+        settle(page)
+        expect(page.locator(".reply[open]")).to_have_count(1)
+        expect(choice.locator("h2")).to_be_visible()
+        expect(choice.locator("a")).to_be_in_viewport()
+        expect(ending).to_have_text(choice.get_attribute("data-return"))
+        assert page.evaluate("scrollY < 5"), "Choice moved the top of the painting"
+        seen.add(choice.locator("h2").inner_text())
+        summary.press("Space") if i == 0 else summary.click()
+        expect(ending).to_have_text(original)
+        expect(page.locator(".reply:visible")).to_have_count(3)
+    assert len(seen) == 3
+    replies.last.locator("summary").click()
+    replies.last.locator("a").click()
+    expect(page.locator("#preface h2")).to_be_in_viewport()
+    page.locator("#contents summary").click()
+    expect(page.locator(".contents-list")).to_be_visible()
+    page.keyboard.press("Escape")
+    expect(page.locator(".contents-list")).to_be_hidden()
+    expect(page.locator("#contents summary")).to_be_focused()
+    page.locator(".revisit").click()
+    expect(page.locator(".cover h1")).to_be_in_viewport()
+    expect(page.locator(".reply:visible")).to_have_count(3)
+    expect(page.locator(".reply[open]")).to_have_count(0)
+    expect(ending).to_have_text(original)
+
+
+def check_rule(page):
+    page.locator("#contents summary").click()
+    page.locator('#contents a[href="#rule"]').click()
+    expect(page.locator("#rule-title")).to_be_in_viewport()
+    expect(page.locator("#service-title")).not_to_be_in_viewport()
+    page.locator('#rule a[href="#service"]').click()
+    expect(page.locator("#service-title")).to_be_in_viewport()
+
+
+def check_layers(page, i):
+    # The moving and printed views show exactly the same layers in paint order.
+    still = page.locator(f"#view-{i + 1} > use")
+    visible = page.locator(".valley svg > use")
+    layers = still.evaluate_all("nodes => nodes.map(n => n.getAttribute('href'))")
+    assert visible.evaluate_all(
+        """nodes => nodes.filter(n => getComputedStyle(n).opacity === '1')
+                         .map(n => n.getAttribute('href'))"""
+    ) == layers
+    assert ["#isolation", "#market", "#span", "#train"][i] in layers
+    assert visible.first.evaluate("n => n.getBBox().width") > 1000
+
+
 def check_walk(page, route):
-    ids = page.locator(".scene").evaluate_all("nodes => nodes.map(n => n.id)")
-    assert len(ids) == {DAWNS: 9, BIRTHS: 5, JUSTICE: 4}[route]
+    ids = ROUTES[route]
+    assert page.locator(".scene").evaluate_all("nodes => nodes.map(n => n.id)") == ids
 
     def selected(i):
         expect(page.locator(".scene.selected")).to_have_id(ids[i])
@@ -36,83 +107,98 @@ def check_walk(page, route):
         expect(page.locator(".steps .passed")).to_have_count(i + 1)
         expect(page.locator(".steps [aria-current]")).to_have_attribute("aria-controls", ids[i])
         expect(page.locator(".current-number")).to_have_text(f"{i + 1:02d}")
-        expect(page.locator(".walk-bottom")).to_be_in_viewport(ratio=0.95)
+        expect(page.locator(".scene.selected h3")).to_be_visible()
+        if page.viewport_size["height"] >= 720:
+            expect(page.locator(".walk-bottom")).to_be_in_viewport(ratio=0.95)
         if route == DAWNS:
-            expect(page.locator(".steps small:visible")).to_have_count(i + 1)
+            name = page.locator(".steps [aria-current]").inner_text()
+            assert name in page.locator(".selected .messenger").inner_text()
+            assert page.locator(".day-sky canvas").evaluate("n => n.width > 300 && n.height > 100")
+        if route == BIRTHS:
+            expect(page.locator(".selected .medallion:visible")).to_have_count(2)
         if route == JUSTICE:
-            # Moving and printed views must show the same layers in paint order.
-            still = page.locator(f"#view-{i + 1} > use")
-            visible = page.locator(".valley svg > use")
-            layers = still.evaluate_all("nodes => nodes.map(n => n.getAttribute('href'))")
-            assert visible.evaluate_all(
-                """nodes => nodes.filter(n => getComputedStyle(n).opacity === '1')
-                                 .map(n => n.getAttribute('href'))"""
-            ) == layers
-            assert ["#isolation", "#market", "#span", "#train"][i] in layers
-            assert visible.first.evaluate("n => n.getBBox().width") > 1000
+            check_layers(page, i)
 
-    page.locator(".walk").evaluate("e => e.scrollIntoView()")
+    page.locator("#contents summary").click()
+    page.locator('#contents a[href="#' + page.locator(".walk").get_attribute("id") + '"]').click()
     settle(page)
-    top = page.evaluate("scrollY")
-    travel = page.locator(".walk").evaluate("e => parseFloat(e.style.getPropertyValue('--travel'))")
-    for i in range(len(ids)):
-        page.evaluate("y => scrollTo(0, y)", top + travel * i / (len(ids) - 1))
+    selected(0)
+    expect(page.locator(".previous")).to_be_disabled()
+    for i in range(1, len(ids)):
+        page.locator(".forward").click()
         selected(i)
-    expect(page.locator(".forward")).to_be_disabled()
-    pivot = min(4, len(ids) - 2)
-    page.locator(".steps button").nth(pivot).click()
+        assert page.url.endswith("#" + ids[i]), page.url
+    expect(page.locator(".onward")).to_be_visible()
+    page.locator(".previous").click()
+    selected(len(ids) - 2)
+    for i in range(len(ids)):
+        button = page.locator(f'.steps [aria-controls="{ids[i]}"]')
+        assert button.inner_text() in button.get_attribute("aria-label")
+        button.click()
+        selected(i)
+    page.keyboard.press("Home")
+    selected(0)
     page.keyboard.press("ArrowRight")
-    selected(pivot + 1)
+    selected(1)
+    page.keyboard.press("ArrowLeft")
+    selected(0)
+    page.keyboard.press("End")
+    selected(len(ids) - 1)
+
     page.locator(".all-scenes").click()
     expect(page.locator(".scene:visible:not([inert])")).to_have_count(len(ids))
     if route == JUSTICE:
         expect(page.locator(".valley-still:visible")).to_have_count(4)
         expect(page.locator(".valley")).to_be_hidden()
     page.locator(".all-scenes").click()
-    selected(pivot + 1)
+    settle(page)
+    selected(len(ids) - 1)
     if page.viewport_size == PHONE:
         for size in [{"width": 844, "height": 390}, PHONE]:
             page.set_viewport_size(size)
             settle(page)
-            selected(pivot + 1)
-    # A quick swipe through the end and back must leave a usable deep link.
-    page.evaluate("y => scrollTo(0, y)", top + travel + 120)
-    settle(page)
-    target = min(3, len(ids) - 2)
-    page.evaluate("y => scrollTo(0, y)", top + travel * target / (len(ids) - 1))
-    selected(target)
-    assert page.url.endswith("#" + ids[target]), page.url
+            expect(page.locator(".selected")).to_have_id(ids[-1])
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    # Scrolling past the gallery must never select a different scene.
+    page.locator(".steps button").nth(2).click()
     page.reload()
     settle(page)
-    selected(target)
+    selected(2)
+    page.mouse.wheel(0, 1500)
+    settle(page)
+    assert page.url.endswith("#" + ids[2])
+    expect(page.locator(".scene.selected")).to_have_id(ids[2])
+    # A pasted deep link starts at the scene even if the author scrolled away.
+    permalink = page.url
+    page.goto("about:blank")
+    visit(page, permalink)
+    selected(2)
     if route == DAWNS:
-        page.locator(".walk-tools a").click()
+        page.locator(".steps button").last.click()
+        page.locator(".onward").click()
+        expect(page.locator("#compare[open]")).to_be_visible()
         for group in ["kindness", "differences"]:
             page.locator(f'button[aria-controls="{group}"]').click()
             expect(page.locator("tbody:visible")).to_have_count(1)
             expect(page.locator(f"#{group} th[scope=row]")).to_have_count(9)
+            assert page.url.endswith("#" + group)
         page.locator('#differences [href="#light-8"]').click()
         selected(7)
     elif route == BIRTHS:
-        for scene in ["worlds", "limbs", "senses", "threshold", "beyond"]:
-            button = page.locator(f'.steps [aria-controls="{scene}"]')
-            label = button.locator("span")
-            expect(label).to_be_visible()
-            assert label.inner_text() in button.get_attribute("aria-label")
-            label.click()
-            selected(ids.index(scene))
-            expect(page.locator(f"#{scene} .medallion:visible")).to_have_count(2)
         page.locator(".steps button").last.click()
-        page.locator("#cite-4").click()
-        expect(page.locator("#note-4")).to_be_in_viewport()
-        page.locator("#note-4 .back").click()
-        selected(len(ids) - 1)
+        check_note(page, 4)
+        selected(4)
         check_kingdoms(page)
     else:
-        page.locator("#cite-4").click()
-        expect(page.locator("#note-4")).to_be_in_viewport()
-        page.locator("#note-4 .back").click()
+        check_note(page, 4)
         selected(2)
+
+
+def check_note(page, n):
+    page.locator(f"#cite-{n}").click()
+    expect(page.locator(f"#note-{n}")).to_be_in_viewport()
+    page.locator(f"#note-{n} .back").click()
+    expect(page.locator(f"#cite-{n}")).to_be_in_viewport()
 
 
 def check_kingdoms(page):
@@ -132,50 +218,96 @@ def check_kingdoms(page):
     expect(page.locator("#earth-title")).to_be_in_viewport()
 
 
+def check_plain(browser, base):
+    page = browser.new_page(viewport=PHONE, java_script_enabled=False)
+    for route, ids in ROUTES.items():
+        page.goto(f"{base}/{route}/")
+        expect(page.locator(".scene:visible")).to_have_count(len(ids))
+        page.locator(".reply summary").first.click()
+        expect(page.locator(".follow-up:visible")).to_have_count(1)
+        page.locator(".bibliography summary").click()
+        expect(page.locator("#note-1")).to_be_visible()
+        if route == JUSTICE:
+            assert page.locator(".valley-still use").evaluate_all(
+                "nodes => nodes.every(n => n.getBBox().width > 1000)"
+            )
+            expect(page.locator(".reading:visible")).to_have_count(2)
+        elif route == BIRTHS:
+            page.locator("#cosmology > summary").click()
+            page.locator("#nasut summary").click()
+            expect(page.locator("#nasut .meaning")).to_be_visible()
+        else:
+            page.locator("#compare summary").click()
+            expect(page.locator("tbody:visible")).to_have_count(2)
+    page.close()
+
+
 def check_essays(browser, base):
     issues = []
-    for size in [PHONE, DESKTOP]:
+    for size in [PHONE, LAPTOP, DESKTOP]:
         page = browser.new_page(viewport=size, reduced_motion="reduce")
+        page.set_default_timeout(4500)
         page.on("pageerror", lambda error: issues.append(str(error)))
         page.on("response", lambda r: issues.append(r.url) if r.status >= 400 else None)
-        for route in [DAWNS, BIRTHS, JUSTICE]:
-            page.goto(f"{base}/{route}/")
-            settle(page)
-            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        for route in ROUTES:
+            url = f"{base}/{route}/"
+            print(browser.browser_type.name, size["width"], route, flush=True)
+            visit(page, url)
             assert page.locator('a[href^="#"]').evaluate_all(
                 "links => links.every(a => document.getElementById(a.hash.slice(1)))"
             )
+            assert page.locator("[id]").evaluate_all(
+                "nodes => new Set(nodes.map(n => n.id)).size === nodes.length"
+            )
+            check_opening(page)
             if route == JUSTICE:
+                check_rule(page)
                 expect(page.locator(".spark")).to_have_count(77)
-                page.locator('button[aria-controls="forgiveness"]').click()
-                expect(page.locator("#forgiveness")).to_be_visible()
+                expect(page.locator(".reading:visible")).to_have_count(2)
             check_walk(page, route)
-            page.locator("#cite-1").click()
-            expect(page.locator("#note-1")).to_be_in_viewport()
+            visit(page, url + "#note-1")
             page.locator("#note-1 .back").click()
             expect(page.locator("#cite-1")).to_be_in_viewport()
-            print(route, size["width"], "passed")
+            if size == LAPTOP:
+                total = {BIRTHS: 19, JUSTICE: 10, DAWNS: 13}[route]
+                expect(page.locator(".bibliography li")).to_have_count(total)
+                for n in range(1, total + 1):
+                    # Start at each note, including those in collapsed studies.
+                    visit(page, url + f"#note-{n}")
+                    page.locator(f"#note-{n} .back").click()
+                    expect(page.locator(f"#cite-{n}")).to_be_in_viewport()
+                    check_note(page, n)
+            else:
+                check_note(page, 1)
+            if route == DAWNS:
+                visit(page, url + "#kindness")
+                expect(page.locator("#kindness")).to_be_visible()
+                expect(page.locator("#differences")).to_be_hidden()
+            if route == BIRTHS:
+                visit(page, url + "#nasut")
+                expect(page.locator("#nasut[open] summary")).to_be_in_viewport()
+            assert not issues, issues
         page.close()
-    plain = browser.new_page(viewport=PHONE, java_script_enabled=False)
-    plain.goto(f"{base}/{JUSTICE}/")
-    expect(plain.locator(".scene:visible")).to_have_count(4)
-    assert plain.locator(".valley-still use").evaluate_all(
-        "nodes => nodes.every(n => n.getBBox().width > 1000)"
-    )
-    plain.goto(f"{base}/{BIRTHS}/")
-    plain.locator("#nasut summary").click()
-    expect(plain.locator("#nasut .meaning")).to_be_visible()
-    plain.close()
-    assert not issues, issues
+    check_plain(browser, base)
+    print(browser.browser_type.name, "passed", flush=True)
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--browser", choices=["chromium", "webkit", "both"], default="chromium")
+    args = parser.parse_args()
     handler = partial(StaticFiles, directory=str(ROOT))
     with ThreadingHTTPServer(("127.0.0.1", 0), handler) as server, sync_playwright() as playwright:
         Thread(target=server.serve_forever, daemon=True).start()
-        browser = playwright.chromium.launch()
         try:
-            check_essays(browser, f"http://127.0.0.1:{server.server_port}")
+            engines = [playwright.chromium, playwright.webkit] if args.browser == "both" else [
+                getattr(playwright, args.browser)
+            ]
+            for engine in engines:
+                browser = engine.launch()
+                try:
+                    check_essays(browser, f"http://127.0.0.1:{server.server_port}")
+                finally:
+                    browser.close()
         finally:
-            browser.close()
             server.shutdown()
