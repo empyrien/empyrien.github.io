@@ -2,8 +2,8 @@
   "trailingSlash": true,
   "cleanUrls": true,
   "framework": null,
-  "buildCommand": "",
-  "outputDirectory": "holding",
+  "buildCommand": "mkdir -p published && cp -R holding/index.html holding/404.html holding/favicon.svg holding/robots.txt holding/sitemap.xml holding/codification published/",
+  "outputDirectory": "published",
   "rewrites": [
     {
       "source": "/wordofgod/:rest(.*)",

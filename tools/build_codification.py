@@ -114,7 +114,7 @@ html = f'''<!doctype html>
 </head>
 <body>
 <a class="skip" href="#directory">Skip to entries</a>
-<header><a class="brand" href="/">Empyrien</a><nav aria-label="Explore Empyrien"><a href="/journey/">The Journey</a><a href="/wordofgod/">Research</a></nav></header>
+<header><a class="brand" href="/">Empyrien</a><nav aria-label="Explore Empyrien"><a href="/wordofgod/">Word of God</a></nav></header>
 <main id="main">
   <h1>{title}</h1>
   <p class="intro">What does the Bahá’í Faith offer a world struggling to live and act together? Explore its teachings, the problems they address, and how they connect.</p>

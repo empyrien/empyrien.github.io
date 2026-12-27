@@ -1,6 +1,10 @@
 # empyrien.com
 
-The custom domain serves the homepage, [The Journey](https://www.empyrien.com/journey/), [Progressive Revelation](https://www.empyrien.com/progressive-revelation/), [Evolving Justice](https://www.empyrien.com/evolving-justice/), [Life after Death](https://www.empyrien.com/life-after-death/), [Codification](https://www.empyrien.com/codification/) and the [Visual Gallery](https://www.empyrien.com/gallery/) from `holding/`. The [Word of God research archive](https://www.empyrien.com/wordofgod/) publishes from its [own repository](https://github.com/empyrien/wordofgod). The older GitHub Pages site uses the top-level directories documented below.
+## Temporary publication scope
+
+[Empyrien](https://www.empyrien.com/) currently lists only [Codification](https://www.empyrien.com/codification/) and [Word of God](https://www.empyrien.com/wordofgod/). Vercel copies the public files from `holding/` into `published/` using the command in `vercel.json`. The Word of God archive retains its separate repository and proxy. The GitHub Pages build uses `_config.yml` to exclude the same paused material as well as the older site. `pages-home.html` points its root to Empyrien.
+
+All other sections below are available locally. To resume the previous publication, revert the temporary publication commit, check the navigation and both sitemaps, and review the files that will become public before deploying. The full-site instructions below describe the source tree.
 
 ## Three illustrated essays
 

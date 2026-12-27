@@ -264,10 +264,5 @@ for i, key in enumerate(ORDER):
     page.parent.mkdir(parents=True, exist_ok=True)
     page.write_text(html)
 
-sitemap = OUT / "sitemap.xml"
-lines = [line for line in sitemap.read_text().splitlines()
-         if "www.empyrien.com/gallery/" not in line and "</urlset>" not in line]
-lines.extend(f"  <url><loc>https://www.empyrien.com{url(k)}</loc></url>" for k in ORDER)
-lines.extend(f"  <url><loc>https://www.empyrien.com{study_url(study[0])}</loc></url>" for study in STUDIES)
-sitemap.write_text("\n".join([*lines, "</urlset>", ""]))
+# The gallery is unpublished. A local rebuild must leave the public sitemap alone.
 print(f"Built {len(ORDER)} sphere readings with {5*len(ORDER)} stops.")

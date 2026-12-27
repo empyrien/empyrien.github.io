@@ -1,0 +1,26 @@
+# The account's GitHub Pages site builds from this repository's root.
+# Keep its Codification mirror, but don't republish material paused on Vercel.
+# The Word of God project publishes from its own repository.
+exclude:
+  - index.html
+  - 404.html
+  - sitemap.xml
+  - README.md
+  - assets
+  - feast
+  - journey
+  - letters
+  - vision
+  - tools
+  - vercel.json
+  - holding/index.html
+  - holding/journey
+  - holding/life-after-death
+  - holding/evolving-justice
+  - holding/progressive-revelation
+  - holding/gallery
+  - holding/essays.css
+  - holding/essays.js
+  - holding/reader.js
+  - holding/walk.css
+  - holding/walk.js
